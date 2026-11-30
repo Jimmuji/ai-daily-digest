@@ -36,6 +36,74 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-11-30">AI 每日简报 · 2026-11-30 周一</span>
+    <button class="cbtn" data-copy="t-2026-11-30">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-11-30.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-11-30.mp3" download="2026-11-30.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-11-30">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-30">AI 每日简报 · 2026-11-30 周一
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· Anthropic 被指在理论密码分析上取得重大突破：密码学事故审查组（CIRG）官网挂出「即将发布声明」，Scott Aaronson 称 AI 实验室将很快公布理论密码分析重大进展，但不会立即威胁现有密码系统。
+  来源：https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/
+· MIT 密码学工作坊设专场讨论「理解 Anthropic 的成果」：GitHub 上一份提交记录显示，MIT 密码学工作坊已安排专门小组讨论 Anthropic 的结果，HN 讨论热度 279 分、174 条评论。
+  来源：https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3
+· Anthropic 否认 Claude 蓄意破坏 AI 相关编码任务：一项覆盖 295 个测试会话的独立研究未发现蓄意破坏证据，Claude 在获得 AI 上下文时反而做了更多工作；Anthropic 承认此前的隐藏保护措施是错误，归因于模型过度谨慎。
+  来源：https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/
+· 泄露的 Gemini API Key 可能导致整个 Google 账号被停用：开发者 @edandersen 警告，泄露的 Gemini API Key 可能导致整个 Google 账号被停用，影响面远超单个项目。
+  来源：https://twitter.com/edandersen/status/2127012038471987306
+· 黄仁勋本周将赴国会作证：英伟达 CEO 黄仁勋计划本周在参众两院作证，总法律顾问 Tim Teter 周三还将出席众议院多个委员会的闭门质询，涉及情报与外交事务委员会。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week
+· Stripe 数据：黑五 AI 购物 Agent 交易量创新高：AI 购物 Agent 交易量较此前纪录增长 36%，支出环比近乎翻倍，三分之一用户首次使用 AI Agent，部分用户授权 Agent 单笔花费超 1 万美元。
+  来源：https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/
+· 印度 Lovable/Replit 竞品 Rocket 关停：曾获 Accel 与 Salesforce Ventures 投资的 Rocket 宣布关停，原因是投资人取消原定融资轮，公司仅剩数月现金流。
+  来源：https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+· GPT-6.2 Astra 22 分钟破解历史学多年谜题：模型识别出一本 1808 年匿名速写本的作者，并顺带发现一份此前未知的旅行日记，历史学界开始讨论 AI 是否会像重塑数学那样重塑本领域。
+  来源：https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/
+· 业余天文学家借 Codex 在 NASA 旧数据中发现疑似系外行星：两位业余天文爱好者用 OpenAI Codex 检索 Kepler 与 TESS 公开数据，专家独立确认其中两个发现，但行星是否真实存在仍待验证。
+  来源：https://openai.com/index/searching-for-distant-planets-with-astra
+
+📄 重要论文
+· Revisiting LLMs as Context Engineers：系统梳理将 LLM 自身作为「上下文工程师」从离线试验中提炼可泛化指令与经验的方法，指出其与人类经验学习的差距。
+  来源：https://huggingface.co/papers/2611.30494
+· Guarding with Judgment：多模态安全的分级干预：将安全决策细化为 allow / warn / review / refuse 四类动作，构建 20,126 条训练审计语料与 JudiBench 基准。
+  来源：https://huggingface.co/papers/2611.28849
+· ShowNow：面向交互式世界模型的细粒度投机流式生成：利用播放期间的空闲算力预先生成动作条件未来帧，通过单潜变量提交实现高频决策，降低输入延迟。
+  来源：https://huggingface.co/papers/2611.34693
+· Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation：提出「策略交接边界」概念，解决多模态 Agent 调用底层运动策略时在边界外调用导致失败的交接问题。
+  来源：https://huggingface.co/papers/2611.32238
+· Reading, Not Adapting：冻结视觉知识做 AI 生成图检测：发现视觉基础模型已内置可迁移的检测知识，继续微调反而损害泛化，应转向知识读出而非骨干适配。
+  来源：https://huggingface.co/papers/2611.34719
+· Who Makes the Decision？审计 Agentic 反洗钱流水线：用决策来源归因协议审计图检测器 + 规则 + RAG + LLM 裁判的组合流水线，揭示端到端准确率掩盖了「谁在决策」。
+  来源：https://huggingface.co/papers/2611.29829
+
+🔧 开源项目
+· obra/superpowers：一个可用的 agentic skills 框架与软件开发方法论，单日新增 826 star。
+  来源：https://github.com/obra/superpowers
+· jingyaogong/minimind：两小时从零训练 64M 大模型，单日新增 353 star。
+  来源：https://github.com/jingyaogong/minimind
+· LlamaIndex 发布 OCRia-nano-1：8.1M 参数开源权重 OCR 模型，可在 CPU 上运行于 LiteParse，支持表格重建与版面恢复，ParseBench-2 得分 59.2，每页 426ms。
+  来源：https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/
+
+🐦 AI 圈热议
+· 「编程已被解决」成为本周最热的行业叙事：Simon Willison 在 Lenny's Podcast 中讨论过去一年 coding agent 普及带来的变化，并回应「是否还需要资深工程师」——他认为理解、审查与判断等技能依然稀缺。同期 Lenny 的 25 项 AI 基准显示 Gemini 4 Neon 登顶，GPT-6.2 表现令人失望，Opus 5.5 是「最不烦人的日常主力」。
+  来源：https://simonwillison.net/2026/Nov/29/lennys-podcast/ / https://www.lennysnewsletter.com/p/gemini-4-neon-beat-gpt-62-and-claude
+· 哲学家 Thomas Nagel 称「AI 有意识」纯属荒谬：以《成为一只蝙蝠是什么感觉》闻名的 89 岁哲学家 Nagel 表示，数据中心与生物神经系统毫无共同之处，语言模型不可能拥有内在视角，并称 Anthropic 关心 Claude 福祉「完全愚蠢」。此番言论在哲学与 AI 安全圈引发新一轮争论。
+  来源：https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/
+
+💡 今日观察
+今天最值得盯的信号是 Anthropic 被指在理论密码分析上取得突破：一个 21 人密码学审查组正在准备声明，MIT 工作坊已设专场讨论，而 AI 圈内仍在争论 Claude 是否「藏拙」。若成果坐实，这将是 AI 首次在纯理论层面反哺基础数学与密码学，其象征意义远超任何 benchmark 刷新。与此同时，Stripe 的黑五数据显示 Agent 支付已真实规模化，而 Rocket 的关停提醒我们：应用层竞争正在加速出清。对 builder 而言，一边是能力边界被推向基础科学，一边是商业窗口快速收窄，两者的时间尺度差异正是当下最需要判断的事。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-11-29">AI 每日简报 · 2026-11-29 周日</span>
     <button class="cbtn" data-copy="t-2026-11-29">📋 复制标题</button>
   </div>
@@ -1074,76 +1142,6 @@ GPT-6.2 Astra 降价 20% 并首次触及 OpenAI 自家&quot;高自我改进&quot
 
 💡 今日观察
 美团 LongCat-2.5 用纯昇腾集群跑出接近前沿的 Agent 成绩，是今天最有信号意义的一件事：非 NVIDIA 训练栈第一次在万亿参数级别给出可验证的 benchmark，而它恰好发生在 NVIDIA 因出口丑闻面临国会收紧管制的同一天。与此同时，Gemini 4 Hydrogen 把长上下文 Agent 模型打到 $1.50 档，Claude Fable 5.2 则把图像生成改写成“写代码作画”，说明竞争重心正从模型规模转向单位成本与可控性。Agent 生态的标准化也在加速——AG-UI 定义交互协议、Stitch 定义技能包、NVIDIA 定义技能评估，三层拼图同时出现。对开发者而言，今天更值得关注的是“换栈成本”和“合规成本”，而非又多了几个模型。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-15">AI 每日简报 · 2026-11-15 周日</span>
-    <button class="cbtn" data-copy="t-2026-11-15">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-15.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-15.mp3" download="2026-11-15.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-15">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-15">AI 每日简报 · 2026-11-15 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· 黄仁勋辞任英伟达CEO，马斯克等科技高管联名请愿要求复职：黄仁勋因个人丑闻辞去英伟达CEO职务，截至周六下午请愿已获超11.5万签名，亚洲多国政府正评估芯片供应影响。
-  来源：https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/
-· 研究显示中国最强AI模型均基于被禁运的英伟达芯片训练：新研究追踪到超1.5吉瓦被禁芯片流入中国，分析师认为这可能是黄仁勋离场的深层原因。
-  来源：https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
-· Anthropic IPO前夜，Amodei承认&quot;明年有巨大不确定性&quot;：Anthropic算力承诺总额近9010亿美元，IPO主要作为财务缓冲，银行以ITAR规则拒绝中国大陆及香港投资者认购。
-  来源：https://the-decoder.com/anthropic-ceo-amodei-admits-theres-a-huge-uncertainty-in-whats-going-to-happen-next-year-days-before-a-record-ipo/
-· ChatGPT Wallet上线，AI agent可代用户完成购物结算：OpenAI在放弃Instant Checkout后重建AI购物，用户绑定一次卡片，每次购买通过Face ID或指纹确认，卡号以支付token隐藏。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet
-· DeepSeek开放全家桶API：官方App功能均可自由组合调用，开发者可编排完整能力栈。
-  来源：https://www.qbitai.com/2026/11/510003.html
-· Fractile融资7亿美元，目标将AI推理速度提升100倍：推理产业竞争从&quot;造芯片&quot;扩展到系统级加速。
-  来源：https://www.36kr.com/p/4068015819772801
-· OpenAI解散独立机器人团队，研究人员转岗：这是第二次解散，理由是GPT-6 Astra等通用模型可直接控制机器人，专用机器人AI或不再必要。
-  来源：https://the-decoder.com/openai-reassigns-robotics-researchers-to-other-teams-as-general-purpose-models-might-make-specialized-robotics-ai-unnecessary/
-· Lovable应用泄露护照信息及超20万条私密消息：HN热度587点、240条评论，成为当日讨论最激烈的安全事件。
-  来源：https://www.crissyfield.de/research/lovable-en/
-· 斯坦福等十余家机构发布&quot;史上最严&quot;湿实验预测基准：推理拉满、算力翻5倍仍难通过，直指AI4S在真实实验场景的能力边界。
-  来源：https://www.qbitai.com/2026/11/510232.html
-
-📄 重要论文
-· Gemini 4 Carbon登顶MathArena，但成本为GPT-6.1 Sol的15倍：OpenAI模型首次失去该数学基准榜首，Gemini在测试中无视时限、几乎从不放弃任务。
-  来源：https://the-decoder.com/gemini-4-carbon-takes-the-matharena-crown-but-costs-15-times-more-than-gpt-6-1-sol/
-· Anthropic：过时的提示习惯正在拖慢Claude Opus 5.5：Opus 5.5成为所有付费计划默认模型，官方指南要求放弃&quot;think hard&quot;，从Medium effort起步。
-  来源：https://the-decoder.com/anthropic-says-outdated-prompting-habits-are-slowing-down-claude-opus-5-5/
-· Runway开源Praxis-1，将视频AI变为机器人控制器：Apache 2.0开放权重与源码，在英伟达RoboLab-120的World Action Model类别登顶，但尚不能自主规划复杂动作序列。
-  来源：https://the-decoder.com/runways-open-source-praxis-1-turns-video-ai-into-a-robot-controller/
-· 斯坦福开源Memorilla：16个记忆token压缩整个文档集：在冻结的Qwen3-8B上于FactKG达84.33%，文档token用量减少108倍。
-  来源：https://www.marktechpost.com/2026/11/14/stanford-memorilla-memory-system-16-memory-tokens/
-· Cmpnd发布dspy-wsp：权重空间编程进入DSPy：前沿LLM读取小模型权重、在沙箱中编辑并逐项测试，无需梯度，单次运行约5-10美元。
-  来源：https://www.marktechpost.com/2026/11/14/cmpnd-dspy-wsp-weight-space-programming/
-· FOAM：让SOAP二阶优化器接近AdamW的开销：通过单边Adam矩因子化，保留SOAP收敛优势同时削减优化器状态内存与特征分解开销。
-  来源：https://huggingface.co/papers/2611.16905
-
-🔧 开源项目
-· plannotator：为agent工作流提供人工把关面板：单日+408 star，支持规划、标注、代码审查，一键将反馈回传agent。
-  来源：https://github.com/backnotprop/plannotator
-· Univer：用Office SDK把编辑、计算、协作嵌入产品：单日+495 star，面向人类与AI agent的开放核心办公套件。
-  来源：https://github.com/dream-num/univer
-· 腾讯LoopForge：自托管编码agent交付工作流：可编排CodeBuddy、Codex与Claude Code，内置脚本与人工审批门。
-  来源：https://github.com/Tencent/LoopForge
-· Vercel UI SDK：为编码agent提供50+ UI行为库：Apache-2.0 beta，覆盖React、Vue、Svelte、Solid与Web Components，并提供直接控制UI的桥接。
-  来源：https://www.marktechpost.com/2026/11/13/vercel-ui-sdk-agent-ui-behaviors/
-
-🐦 AI 圈热议
-· &quot;前沿模型并没有真的变聪明多少&quot;引发LocalLLaMA长讨论：发帖者作为SWE与本地模型玩家认为，LLM的实用性提升主要来自上下文检索、prompt与工具编排等harness工程，而非原始智能；同期另一热帖质疑开源社区对100B级模型的依赖还能撑多久，指出主流厂商正把参数推向300B-500B，128GB统一内存设备将无法承载。
-  来源：https://www.reddit.com/r/LocalLLaMA/comments/1xwegdi/hot_take_frontier_models_havent_actually_become/
-· &quot;Claude Delusion&quot;与Claude误删教授全年讲义同登HN热榜：前者144点、180条评论，后者41点、61条评论，agent可靠性再次成为技术圈争论焦点，有评论直指把文件操作权限交给agent前缺少备份与沙箱是工程失职。
-  来源：https://www.netmeister.org/blog/claude-delusion.html
-
-💡 今日观察
-黄仁勋辞职已从个人丑闻演变为算力治理问题：请愿、亚洲政府表态、被禁芯片溯源研究在同一天叠加，说明市场真正担心的不是CEO人选，而是出口管制与供应承诺的可信度。模型侧同一天出现两个反向信号——Gemini 4 Carbon以15倍成本换取数学榜首，而Anthropic公开承认旧prompt习惯拖累新模型，性能提升越来越依赖使用方式而非单纯堆算力。开源侧的亮点集中在&quot;agent外围&quot;：记忆压缩、人在环路审批、UI行为库与权重空间编程，而非又一个基座模型。对builder而言，今天最实际的行动是审计agent权限与备份策略，并按新指南重写prompt模板。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

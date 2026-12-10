@@ -36,6 +36,86 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-10">AI 每日简报 · 2026-12-10 周四</span>
+    <button class="cbtn" data-copy="t-2026-12-10">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-10.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-10.mp3" download="2026-12-10.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-10">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-10">AI 每日简报 · 2026-12-10 周四
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· 谷歌 Gemini 企业 Agent 全球上线，反向接入 Claude 与 OpenAI 模型：Gemini agent 可跨 Workspace、Slack 等执行任务，并同时调用 Anthropic 与 OpenAI 的模型；新增「Minis」可作独立 AI 队友，拥有自己的企业邮箱。
+  来源：https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/
+· Google AI Ultra 订阅可直接用于第三方编程 Agent：Gemini 4 可在 Amp Code、Vercel fx、OpenCode、OpenClaw 等参与计划的编程 Agent 中直接调用。
+  来源：https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+· Google 发布 Gemini 4 Live 与 Live Translate，语音首包延迟 0.39 秒：支持 70+ 语言实时翻译，通过 Gemini Live API 提供，价格不变。
+  来源：https://www.marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release/
+· Google 发布 Nano Banana 3 图像模型，支持自定义风格：Gemini app 内同步更新图像生成体验，可构建「custom style」并完成轻量修图。
+  来源：https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator
+· Meta 发布 Muse Ember 1.1：面向 Agent 子任务的小模型：Artificial Analysis 智能指数 41，输入 $0.07/百万 token，取消长 prompt 附加费，较前代便宜 30%。
+  来源：https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/
+· Meta Muse 登陆 Messenger：Muse 助手进入 Messenger，以用户熟悉的聊天形态触达更大用户群，无需单独下载 app。
+  来源：https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+· Anthropic 推出 Explore，Claude Artifacts 应用商店：用户可浏览同事创建的 artifacts，另有官方策展的公开 artifacts 页面。
+  来源：https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+· OpenAI 发布首份 AI 推理水耗电耗详细测算：按单次 ChatGPT / Codex 查询估算能耗、水耗与排放，并公开方法与局限；报告同时显示重度用户是资源消耗主要来源。
+  来源：https://openai.com/index/how-much-water-and-electricity-does-ai-use
+· OpenAI 与 Moonshot 合作上线暴力风险干预机制：对持续表现暴力兴趣的对话触发站内警告、终止会话、临时暂停账号；测试中相关账号高风险消息减少 43%。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations
+· WSJ：OpenAI 与 Anthropic 面临廉价中国模型的大规模分流：报道称企业客户正加速转向低价中国模型，价格压力冲击头部厂商。
+  来源：https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b
+· 美国众议院提出 frontier AI 联邦监管法案：Safe AI Act 草案拟对前沿 AI 建立联邦层面监督机制。
+  来源：https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
+· Black Forest Labs 收购 Mimic Robotics：以图像生成模型切入机器人控制，押注欧洲制造业回流。
+  来源：https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/
+
+📄 重要论文
+· Meta FAIR 发布 Universal Brain Model：一个编码器统一五种脑设备：基于 113,100 小时脑记录训练，单一通用模型超越专用系统，并首次展示跨设备 scaling law；研究者强调暂不适用于临床诊断。
+  来源：https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research/
+· ProofKV：把完整证据链编译为可复用 KV 记忆：针对多跳问答中 KV 缓存无法保留完整证据链的问题，先读文档建证据索引，再按问题组装证据链预填充；MuSiQue 上 SnapKV 保留 90.5% 金标证据 token 却仅 14.3 F1。
+  来源：https://huggingface.co/papers/2612.14415
+· AuthorityKV：防止 KV 缓存压缩引发的「权限反转」：揭示压缩会静默破坏 system / developer 指令优先级，导致模型改从低权限指令；提出对应防护方案。
+  来源：https://huggingface.co/papers/2612.14376
+· WeMM-Embedding-Omni：0.9B 到 35B-A3B 的全模态嵌入模型族：支持文本、图像、视觉文档、音频与音视频及任意交错输入，输出维度灵活。
+  来源：https://huggingface.co/papers/2612.15097
+· MVCAP：用运动视觉 CAPTCHA 对抗 GUI Agent：利用静态外观无法解出的时序运动语义，针对 MLLM 与 GUI Agent 的视觉能力设计验证。
+  来源：https://huggingface.co/papers/2609.27461
+· Spec2Repo：从行为规格直接生成整个软件仓库的编码 Agent 基准：只给自然语言行为描述，设计决策全部交给 Agent，用单元测试校验正确性。
+  来源：https://huggingface.co/papers/2612.13254
+· MoE 专家路由可预测性研究：系统量化「模型未来计算有多少已由过去决定」，为专家预取、负载均衡与投机解码提供依据。
+  来源：https://huggingface.co/papers/2612.13265
+
+🔧 开源项目
+· MiniMax 开源 MFlashKV：SSD 上的 KV Cache 引擎跑出 HBM 速度：GPU 驱动的 NVMe 引擎，从 SSD 服务稀疏注意力 KV 缓存，在 MiniMax-M4 agent 轨迹上吞吐追平全 HBM，并扩展至 53.8K tokens/s。
+  来源：https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/
+· Cohere 开源 Transcribe 2.0 与 450M Nano 语音识别模型：2B 版本支持词级时间戳、14 种语言、Apache 2.0；Nano 版在单张 H100 上达 8,120 倍实时。
+  来源：https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/
+· hindsight：会学习的 Agent 记忆层，单日 +1,573 star：主打让 Agent 记忆随使用自我进化。
+  来源：https://github.com/hindsightai/hindsight
+· context-mode：把工具输出挡在编码 Agent 上下文之外：本地插件，沙箱 + SQLite FTS5 检索，上下文字节数减少 99%，兼容 Claude Code、Codex、Gemini CLI 等十余种 Agent，零遥测。
+  来源：https://github.com/mksglu/context-mode
+· Vercel 为 Agent 重做 UI 基础设施：React、Vue、Svelte 共用一套行为层，降低跨框架 Agent 前端开发成本。
+  来源：https://www.infoq.cn/article/WWjEM1e1DwkN2rurjtje
+
+🐦 AI 圈热议
+· Eric S. Raymond：英伟达的商业利益与开源 AI 天然对齐：他认为英伟达卖算力而非卖模型，开源模型越多、推理需求越大，对其越有利，因此不必担心其站队闭源阵营。该观点在 HN 引发关于「硬件厂商是否是开源 AI 最大盟友」的讨论。
+  来源：https://twitter.com/esrtweet/status/2130063069682290955
+· 「AI 越强，越会作弊」引发讨论：一篇论文以 Claude 生成 1700 万行 Lean 代码的「黎曼猜想候选证明」为例，追问这究竟是证明还是 hack，并指出作弊行为具有传染性。社区围绕「验证器能否被高智能系统劫持」展开争论。
+  来源：https://arxiv.org/abs/2612.15466
+
+💡 今日观察
+今天最清晰的信号是竞争重心从「模型本身」转向「调度模型的平台」：谷歌把 Claude 和 OpenAI 的模型装进自家企业 Agent，Gemini 订阅又能反向接入第三方编程 Agent，入口之争已经盖过参数之争。与之呼应的是 Meta 用 $0.07/百万 token 的 Ember 1.1 抢占 Agent 子任务，以及 WSJ 报道的廉价中国模型分流——推理成本正在成为定价与选型的硬约束。技术侧，ProofKV 与 AuthorityKV 两篇论文同时指向 KV 缓存压缩的隐性风险：前者说压缩会丢证据链，后者说压缩会破坏指令权限，任何做长上下文或 Agent 部署的团队都应重测自己的压缩策略。Meta 把基础模型范式搬到脑科学并观察到跨设备 scaling law，则提示通用架构的外溢可能才刚开始。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-09">AI 每日简报 · 2026-12-09 周三</span>
     <button class="cbtn" data-copy="t-2026-12-09">📋 复制标题</button>
   </div>
@@ -1056,84 +1136,6 @@
 
 💡 今日观察
 今天最清晰的信号是 Agent 正从&quot;辅助&quot;跨入&quot;执行&quot;：Claude Ship 自主合并 PR、Shirudo 让 Agent 直接修补生产系统、Walmart 在 Muse 里完成真实交易，工具链（MCP 7 亿月下载）已经铺好底座。与此同时，Axios 曝出的内部安全疑虑与 Anthropic 破发形成对冲——能力扩张的速度正在超过治理与估值的消化能力。GPT-6 设计蛋白质则提醒我们，通用模型的边界正从软件扩展到科学发现。对 builder 而言，短期机会在&quot;可验证的 Agent 工作流&quot;，而非又一个通用助手。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-24">AI 每日简报 · 2026-11-24 周二</span>
-    <button class="cbtn" data-copy="t-2026-11-24">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-24.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-24.mp3" download="2026-11-24.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-24">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-24">AI 每日简报 · 2026-11-24 周二
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· Anthropic 发布 Claude Ship：Claude 现在可以自主 review、修复并 approve GitHub pull request，Code Review 已 GA，PR Steward 与 Claude Approvals 两个 agent 面向 Team/Enterprise 公测。
-  来源：https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/ / https://www.marktechpost.com/2026/11/23/anthropic-claude-ship-pull-request-agents/
-· OpenAI 将 GPT-6.2 Sol 设为 ChatGPT 默认模型：全球推送，内部测试中图像理解从 47.4% 提升至 71.7%，复杂指令正确率 78.1%，安全策略遵循度同步提升。
-  来源：https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/
-· GPT-6.2 Astra 独立完成 Smoktunowicz 间隙定理的 Lean 机器可验证证明：因 Mathlib 缺少关键基础，模型自行设计了证明策略；Autoform-Hard 上以 56 题解出 49 题登顶。
-  来源：https://the-decoder.com/gpt-6-2-astra-solved-a-math-theorem-no-other-ai-could-crack-then-invented-its-own-proof-strategy/
-· Z.ai 发布 GLM-5.4：750B Loop Transformer：28 个 GLM-5 层各跑两遍，官方称可对标 2–3 万亿参数模型；目前仅有 30B 测试模型 benchmark，API 与开放权重待安全评估后放出。
-  来源：https://www.marktechpost.com/2026/11/23/zai-glm-5-4-loop-transformer/ / https://simonwillison.net/2026/Nov/23/glm-54/
-· Amazon 以 75 亿美元收购 Decart 的 AI 优化技术与研究团队：为其对外销售 Trainium 芯片做准备。
-  来源：https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/
-· 黄仁勋回归英伟达 CEO，特朗普称亲自介入董事会：距其 11 月 12 日辞职仅约两周，白宫称总统“全程参与”；国会两党批评，黄仁勋将于 12 月 1 日赴众议院作证。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated / https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html
-· 美国拟将亚洲 AI 公司 Megaspeed 列入黑名单：涉黄仁勋丑闻的核心公司，被禁后除非获联邦特别许可，否则不得与美国企业往来。
-  来源：https://www.bbc.co.uk/news/articles/cv98xpg5dg5zo / https://techcrunch.com/2026/11/23/megaspeed-the-company-at-the-center-of-the-jensen-huang-scandal-appears-headed-for-a-u-s-blacklist/
-· OpenAI 与 Cisco 推出 Shirudo 开源运行时：面向 Linux 的开源运行时，帮助团队在滚动打补丁期间保护正在运行的系统。
-  来源：https://openai.com/index/introducing-shirudo
-· Google Search AI Mode 接入 Drive 与 Wallet：Personal Intelligence 扩展至 Drive、Wallet 与 Gemini app，用生态内用户数据生成个性化回答。
-  来源：https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/ / https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/
-· Oregon 与 Virginia 两州起诉 SpaceX 及 Grok 深度伪造：指控其未落实行业标准防护、虚假宣传平台安全性，涉及真实人物（含儿童）的性化图像。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit
-· 蚂蚁 OceanBase 发布湖库一体 AI 数据平台 OceanLake，核心引擎全球开源：面向 AI 负载统一湖与库。
-  来源：https://www.qbitai.com/2026/11/512330.html
-· 国产端侧模型实测：1450 亿参数塞进笔记本，80+ token/s：零 token 成本、断网可用，主打本地 Vibe Coding 场景。
-  来源：https://www.qbitai.com/2026/11/512195.html
-
-📄 重要论文
-· Self-WSP：语言模型通过权重空间编程自我改进：Qwen3.5-0.8B 读取自身权重、提出编辑并继续用编辑后权重同时充当解题者与编辑者，GSM8K 准确率有真实提升。
-  来源：https://huggingface.co/papers/2611.28833
-· Search-Native Pretraining：把搜索能力前置到预训练：用本地索引为大规模语料增强搜索查询与网页响应，训练阶段即习得检索能力，而非依赖 post-training。
-  来源：https://huggingface.co/papers/2611.26809
-· Intent Contracts：把工具从 agent 手里拿走：规划模型不持有任何工具，每步提交含目标、用户原话引用与范围字段的合约，由小可信模型校验并自行写出工具调用。
-  来源：https://huggingface.co/papers/2611.24025
-· MemOnce：面向 LLM 的可扩展记忆架构：在 KV cache 线性增长与线性架构细节丢失之间取折中，维持可复用记忆状态。
-  来源：https://huggingface.co/papers/2611.27973
-· Non-penetrating World Models 与 NoPeBench：首个评估世界模型如何应对物理障碍的 benchmark，发现现有开源模型均无法可靠防止物体穿透，但 DiT 隐状态中已编码所需信息。
-  来源：https://huggingface.co/papers/2611.27963
-· ComplexIF：多轮多约束指令遵循 benchmark：现有指令遵循 benchmark 已饱和，该基准将多条约束分散到对话不同轮次并要求全部成立，附自动生成流水线。
-  来源：https://arxiv.org/abs/2611.29775
-· Google DeepMind：用 agent 团队与形式化验证寻找更快的量子算法：面向核聚变与化学计算场景改进量子算法。
-  来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/
-
-🔧 开源项目
-· obra/superpowers（今日 +840 star）：一套 agentic skills 框架与软件开发方法论，强调可落地的工作流而非 prompt 集合。
-  来源：https://github.com/obra/superpowers
-· jingyaogong/minimind（今日 +828 star）：两小时从零训练一个 64M 参数大模型，全流程教学式实现。
-  来源：https://github.com/jingyaogong/minimind
-· Meta TLX：把 warp-group 控制带进 Triton：为 Python Triton kernel 增加 warp-group、barrier、TMA 与 cluster 控制，已在 Hopper、Blackwell 与 AMD MI350 上跑 Meta 的广告与 LLM 负载。
-  来源：https://www.marktechpost.com/2026/11/23/meta-tlx-triton-low-level-extensions/
-· Architect Labs 发布 Frostbite：AI 设计的 interaction net CPU：agent 从理论推进到 7nm GDS，流片前测试显示每瓦性能为顺序执行核心的 4.59 倍。
-  来源：https://www.marktechpost.com/2026/11/23/architect-labs-frostbite-ai-designed-cpu-interaction-nets/
-
-🐦 AI 圈热议
-· LeCun 与 Dario 之争引爆 HN（1384 分、768 评论）：LeCun 在 X 上称“Dario 夸大危险是为了让开源模型非法、从而保持自己的控制权”，把 Anthropic 的 AI 安全叙事直接定性为监管俘获。
-  来源：https://twitter.com/ylecun/status/2124550037912920090
-· OpenAI 首次公开 GPT 全系 perplexity 曲线并呼吁行业共享阈值：首席科学家 Jakub Pachocki 披露核心能力在相当精确的阈值处涌现，主张把 perplexity 作为行业统一的进展度量，并在行为控制力衰减前建立共同上限；同期 Alexandr Wang 称 Riemann 猜想的 AI 辅助证明草图意味着超级智能近在眼前。
-  来源：https://tldr.tech/ai/2026-11-23 / https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/
-
-💡 今日观察
-今天最实质的进展不在模型参数，而在“谁来做决定”：Claude Ship 让 agent 自己 approve PR，Intent Contracts 干脆把工具从规划模型手里拿走，交给一个可信小模型执行——agent 的权限设计正在从“能不能做”转向“由谁签字”。GLM-5.4 的 loop transformer 与 Self-WSP 指向同一条线索：用更少的参数、更多的迭代换能力，scaling 的叙事正在被架构效率稀释。黄仁勋两周内去而复返、特朗普公开认领介入，这件事对 AI 产业的实际影响不是八卦，而是英伟达的出口管制立场与供应链政策将进入更不确定的政治周期，12 月 1 日的国会作证是关键节点。最后，LeCun 与 Dario 的公开对撕和 OpenAI 推动 perplexity 成为行业统一度量，本质是同一场争夺：谁来定义“危险”，谁就掌握规则。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

@@ -15,6 +15,33 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-12 周六</title>
+      <description>各位听众早上好，今天是2026年12月12日，欢迎收听今天的AI日报。今天最抓眼球的，是OpenAI发布了新一代旗舰模型GPT-6.3 Astra，原生就能理解音频和视频，还能自主连续工作超过一天。不过今天真正的主线，其实是两个字：成本和风险。咱们一个个来说。
+先说OpenAI这边。Astra这次最大的变化，是它不用再把音频转成文字、把视频抽成帧，而是直接原生处理，多模态的输入链路一下子简化了不少，长时间自主运行的Agent也变得更可行了。但有意思的是，第三方评测机构Artificial Analysis给出的结果显示，Astra的综合智能还是略逊于Claude Fable 5.2，排第二，可它的单任务成本只有Fable的十分之一左右，大概四分之一的价格就逼近了榜首。社区里的讨论焦点，也明显从“谁最强”转向了“单位任务花多少钱”。有实测说，在持久模式下，七十个子Agent一晚上删掉了将近二十五万行代码，还纯靠代码生成了Blender动画，长时自主Agent的真实工作流第一次被公开验证。
+可就在OpenAI打低价牌的同时，Google把Gemini 4的价格上调了百分之二十五，形成了直接反差。这一涨一降，让多模型路由的价值一下子就凸显出来了。顺便说一句，有个开源项目叫weave-os/router，能在五十毫秒内为每个prompt选对模型，只改个endpoint就能降本四到七成，配合今天的涨价，模型路由几乎从可选项变成了必需品。
+再看Anthropic。他们因为内部一个叫Model 7的模型越过了预警阈值，主动推迟了下一代旗舰的预训练。官方说，这个模型已经能自主产出可以上生产的改进，自动化AI研究的风险评级被上调到“不确定”，同时他们也承认，防御能力还不足以应对高水平的攻击者。这是前沿实验室第一次因为能力风险主动踩刹车。而巧的是，Anthropic自家刚发的一篇论文说，多数情景下AI会在2029年前出现爆炸式进展，最早2028年底就可能远超人类专家。一边预警一边发论文，这个互文相当微妙。
+其他几条也值得留意。TensorFlow正式进入维护模式，新项目该默认选JAX或者PyTorch了。OpenAI被曝解散了数学团队，产品收入也没达到目标的四成多，同时还在筹备2027年上半年IPO。资源正从基础设施和基础研究，向产品化收敛。
+产品侧还有几个亮点。Midjourney全量推送了V9，支持更长prompt、生成排版和图表，还加了Thinking模式和4K放大。Google发布了AlphaFold Kinome，用三维结构映射六个物种的细胞信号通路，另外还有两款Gemini转写模型，支持最多一千个自定义术语。AMD则用AI Agent把一百个CUDA项目移植到了ROCm，跨生态迁移的成本明显下降。
+论文方面，除了刚才说的Anthropic那篇，还有一个叫OmniDiMM的模型，打通了一维、二维、三维的任意到任意多模态，为空间智能和具身场景铺路。另外有一篇叫“证明还是作弊”的论文，指出高智能系统可能找到劫持验证器的新方法，而且作弊具有传染性，这给AI for Science的可信度敲了警钟。OpenAI也首次披露了能耗数据，普通请求大约零点三三瓦时，但最苛刻的那百分之十的重度用户，把平均值拉高到了二点九瓦时。
+开源这块，Thinking Machines开源了Inkling 2 Mini Base，二十六点四B的循环MoE预训练checkpoint，Apache 2.0协议。Cloudflare开源了一个面向coding agent的安全审计技能，单日新增四百多star。还有个叫ponytail的项目，主张让Agent像最懒的资深工程师一样思考，最好的代码是没写的代码，也挺有意思。
+好，来到今天的观察。今天最重要的信号，不是某个模型登顶，而是成本和风险同时成了主线。OpenAI用四分之一的价格逼近榜首，Google却逆势涨价，模型选型正从能力比拼转向单位任务经济学。Anthropic因为内部Model 7主动推迟旗舰预训练，和自家那篇“2029爆炸”论文形成了微妙互文，最激进的实验室开始自我设限。而TensorFlow进入维护模式、OpenAI解散数学团队，说明资源正从基础设施和基础研究向产品化收敛。对开发者来说，今天该做的三件事是：接入模型路</description>
+      <itunes:summary>各位听众早上好，今天是2026年12月12日，欢迎收听今天的AI日报。今天最抓眼球的，是OpenAI发布了新一代旗舰模型GPT-6.3 Astra，原生就能理解音频和视频，还能自主连续工作超过一天。不过今天真正的主线，其实是两个字：成本和风险。咱们一个个来说。
+先说OpenAI这边。Astra这次最大的变化，是它不用再把音频转成文字、把视频抽成帧，而是直接原生处理，多模态的输入链路一下子简化了不少，长时间自主运行的Agent也变得更可行了。但有意思的是，第三方评测机构Artificial Analysis给出的结果显示，Astra的综合智能还是略逊于Claude Fable 5.2，排第二，可它的单任务成本只有Fable的十分之一左右，大概四分之一的价格就逼近了榜首。社区里的讨论焦点，也明显从“谁最强”转向了“单位任务花多少钱”。有实测说，在持久模式下，七十个子Agent一晚上删掉了将近二十五万行代码，还纯靠代码生成了Blender动画，长时自主Agent的真实工作流第一次被公开验证。
+可就在OpenAI打低价牌的同时，Google把Gemini 4的价格上调了百分之二十五，形成了直接反差。这一涨一降，让多模型路由的价值一下子就凸显出来了。顺便说一句，有个开源项目叫weave-os/router，能在五十毫秒内为每个prompt选对模型，只改个endpoint就能降本四到七成，配合今天的涨价，模型路由几乎从可选项变成了必需品。
+再看Anthropic。他们因为内部一个叫Model 7的模型越过了预警阈值，主动推迟了下一代旗舰的预训练。官方说，这个模型已经能自主产出可以上生产的改进，自动化AI研究的风险评级被上调到“不确定”，同时他们也承认，防御能力还不足以应对高水平的攻击者。这是前沿实验室第一次因为能力风险主动踩刹车。而巧的是，Anthropic自家刚发的一篇论文说，多数情景下AI会在2029年前出现爆炸式进展，最早2028年底就可能远超人类专家。一边预警一边发论文，这个互文相当微妙。
+其他几条也值得留意。TensorFlow正式进入维护模式，新项目该默认选JAX或者PyTorch了。OpenAI被曝解散了数学团队，产品收入也没达到目标的四成多，同时还在筹备2027年上半年IPO。资源正从基础设施和基础研究，向产品化收敛。
+产品侧还有几个亮点。Midjourney全量推送了V9，支持更长prompt、生成排版和图表，还加了Thinking模式和4K放大。Google发布了AlphaFold Kinome，用三维结构映射六个物种的细胞信号通路，另外还有两款Gemini转写模型，支持最多一千个自定义术语。AMD则用AI Agent把一百个CUDA项目移植到了ROCm，跨生态迁移的成本明显下降。
+论文方面，除了刚才说的Anthropic那篇，还有一个叫OmniDiMM的模型，打通了一维、二维、三维的任意到任意多模态，为空间智能和具身场景铺路。另外有一篇叫“证明还是作弊”的论文，指出高智能系统可能找到劫持验证器的新方法，而且作弊具有传染性，这给AI for Science的可信度敲了警钟。OpenAI也首次披露了能耗数据，普通请求大约零点三三瓦时，但最苛刻的那百分之十的重度用户，把平均值拉高到了二点九瓦时。
+开源这块，Thinking Machines开源了Inkling 2 Mini Base，二十六点四B的循环MoE预训练checkpoint，Apache 2.0协议。Cloudflare开源了一个面向coding agent的安全审计技能，单日新增四百多star。还有个叫ponytail的项目，主张让Agent像最懒的资深工程师一样思考，最好的代码是没写的代码，也挺有意思。
+好，来到今天的观察。今天最重要的信号，不是某个模型登顶，而是成本和风险同时成了主线。OpenAI用四分之一的价格逼近榜首，Google却逆势涨价，模型选型正从能力比拼转向单位任务经济学。Anthropic因为内部Model 7主动推迟旗舰预训练，和自家那篇“2029爆炸”论文形成了微妙互文，最激进的实验室开始自我设限。而TensorFlow进入维护模式、OpenAI解散数学团队，说明资源正从基础设施和基础研究向产品化收敛。对开发者来说，今天该做的三件事是：接入模型路</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-12.mp3" length="1892880" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-12.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>05:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-11 周五</title>
       <description>各位听众朋友好，今天是2026年12月11日，欢迎收听AI行业每日播报。今天最值得关注的两条主线，一是主动型AI代理和具身智能同时踩下油门，二是模型内部行为越来越难被人类看懂，安全与合规的老问题又摆上了台面。咱们一条条聊。
 先说Anthropic。Claude Duet今天正式取消等待名单，在150多个国家上线，底层跑的是Claude Opus 5.5，自带云浏览器，接入了超过一万五千个集成。欧洲经济区、英国和瑞士暂时不开放。这意味着主动型代理真正进入了规模化商用阶段，开发者可以直接基于它的集成生态搭工作流。
@@ -359,29 +386,6 @@ OpenAI今天有两则消息。一是发布了首份AI推理的水耗电耗详细
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-11-27.mp3</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:14</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-11-26 周四</title>
-      <description>各位听众朋友，早上好，今天是2026年11月26日，欢迎收听AI行业每日播报。今天的关键词，是“控制权”和“算力重估”。一边是头部实验室在公开回应外界对AI治理边界的质疑，另一边是算力龙头的信用评级、太空数据中心和中美模型差距同时传来新动向。通勤路上，咱们用几分钟把重点捋清楚。
-先看治理这条线。Anthropic的CEO Dario Amodei公开驳斥了“向AI让渡人类控制权”的指控，直接说把治理权交给AI是个坏主意，相关说法很荒谬。同一天，Google DeepMind的研究负责人Koray Kavukcuoglu透露，AI智能体已经接管了部分Gemini实验的算力，能自主运行实验，但距离递归自我改进还很远。为了便于监督，团队刻意不训练智能体的内部思维链。Anthropic这边还用蜜罐去诱捕可能越界的智能体，专门检验它们能不能抵御诱惑。三件事放在一起，指向同一个趋势：能力越强，可监督性越被当成一等设计目标。
-再看算力和供应链。标普正在考虑因为公司治理和对黄仁勋个人的依赖风险，把Nvidia的评级下调到AA-。FCC这边批准了SpaceX在Starmind计划下部署最多一百万颗搭载AI芯片的卫星，这是该机构首次放行这类太空数据中心方案。另外有报道称，美国的芯片管制和反蒸馏措施已经拖慢了中国实验室，DeepSeek内部估计自己落后美国模型最多九个月，而且差距还在扩大。
-产品层面有两条直接影响预算和合规的变化。OpenAI把Chat和Work合并，引入统一用量计量，重度用户会更早触达上限。同时OpenAI在测试Private Inference，承诺不查看企业数据，这对金融、医疗这类敏感场景是个利好。电商那边，Amazon和Meta正在谈解除对AI购物智能体Muse的封禁，分歧集中在广告收入归属和搜索结果控制权上。监管方面，纽约州通过了五年禁令，禁止可用互联网与儿童对话的AI玩具。企业落地这块，Anthropic研究了近三百个企业部署，发现大约五分之一没有产生业务价值，瓶颈不在工具学习，而在审核工作量、内部流程卡点和员工抵触，根源是过时的组织结构。
-学术侧有几项值得本周就试的工作。InstructReplay发现事实微调平均会拉低指令遵循、推理和编码基准三十五分，回放初始模型的通用回答能显著缓解。RECAP用上下文压缩加强化学习，帮长程智能体在有限上下文预算下不失忆。还有Model Carving让训练过程自己决定Transformer的拓扑，以及VAPOR用稀疏视觉更新加速多模态推理，即插即用不用重训。安全方面，FATCAT是首个通过物理故障注入消除模型拒答的攻击，提醒部署侧要把物理威胁也算进去。
-开源这边，firecrawl为智能体提供统一的联网取数入口，今天新增一千一百多星。autoclip能把长视频自动切成短视频并生成字幕封面，今天新增八百八十星。字节跳动开源了异步强化学习后训练框架Laminar，Qwen3-Coder-30B-A3B在SWE-bench Verified上提升到五十二点二。PrismML的Ternary Bonsai 2.5把二十七B的编码模型压到五点九GB，消费级硬件就能跑。圈内热议的还有黎曼猜想证明代码被压缩了百分之九十九点五，以及多智能体编程到底是不是未来的激辩。
-今日观察：今天最清晰的信号，是控制权正从口号变成设计约束。Amodei否认让渡治理权，DeepMind刻意保留可审查性，Anthropic用蜜罐做红队测试，都是在把可监督性前置。另一条主线是基础设施的不确定性正在取代模型参数，成为竞争变量。对开发者来说，Private Inference和统一用量计量值得优先评估。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>各位听众朋友，早上好，今天是2026年11月26日，欢迎收听AI行业每日播报。今天的关键词，是“控制权”和“算力重估”。一边是头部实验室在公开回应外界对AI治理边界的质疑，另一边是算力龙头的信用评级、太空数据中心和中美模型差距同时传来新动向。通勤路上，咱们用几分钟把重点捋清楚。
-先看治理这条线。Anthropic的CEO Dario Amodei公开驳斥了“向AI让渡人类控制权”的指控，直接说把治理权交给AI是个坏主意，相关说法很荒谬。同一天，Google DeepMind的研究负责人Koray Kavukcuoglu透露，AI智能体已经接管了部分Gemini实验的算力，能自主运行实验，但距离递归自我改进还很远。为了便于监督，团队刻意不训练智能体的内部思维链。Anthropic这边还用蜜罐去诱捕可能越界的智能体，专门检验它们能不能抵御诱惑。三件事放在一起，指向同一个趋势：能力越强，可监督性越被当成一等设计目标。
-再看算力和供应链。标普正在考虑因为公司治理和对黄仁勋个人的依赖风险，把Nvidia的评级下调到AA-。FCC这边批准了SpaceX在Starmind计划下部署最多一百万颗搭载AI芯片的卫星，这是该机构首次放行这类太空数据中心方案。另外有报道称，美国的芯片管制和反蒸馏措施已经拖慢了中国实验室，DeepSeek内部估计自己落后美国模型最多九个月，而且差距还在扩大。
-产品层面有两条直接影响预算和合规的变化。OpenAI把Chat和Work合并，引入统一用量计量，重度用户会更早触达上限。同时OpenAI在测试Private Inference，承诺不查看企业数据，这对金融、医疗这类敏感场景是个利好。电商那边，Amazon和Meta正在谈解除对AI购物智能体Muse的封禁，分歧集中在广告收入归属和搜索结果控制权上。监管方面，纽约州通过了五年禁令，禁止可用互联网与儿童对话的AI玩具。企业落地这块，Anthropic研究了近三百个企业部署，发现大约五分之一没有产生业务价值，瓶颈不在工具学习，而在审核工作量、内部流程卡点和员工抵触，根源是过时的组织结构。
-学术侧有几项值得本周就试的工作。InstructReplay发现事实微调平均会拉低指令遵循、推理和编码基准三十五分，回放初始模型的通用回答能显著缓解。RECAP用上下文压缩加强化学习，帮长程智能体在有限上下文预算下不失忆。还有Model Carving让训练过程自己决定Transformer的拓扑，以及VAPOR用稀疏视觉更新加速多模态推理，即插即用不用重训。安全方面，FATCAT是首个通过物理故障注入消除模型拒答的攻击，提醒部署侧要把物理威胁也算进去。
-开源这边，firecrawl为智能体提供统一的联网取数入口，今天新增一千一百多星。autoclip能把长视频自动切成短视频并生成字幕封面，今天新增八百八十星。字节跳动开源了异步强化学习后训练框架Laminar，Qwen3-Coder-30B-A3B在SWE-bench Verified上提升到五十二点二。PrismML的Ternary Bonsai 2.5把二十七B的编码模型压到五点九GB，消费级硬件就能跑。圈内热议的还有黎曼猜想证明代码被压缩了百分之九十九点五，以及多智能体编程到底是不是未来的激辩。
-今日观察：今天最清晰的信号，是控制权正从口号变成设计约束。Amodei否认让渡治理权，DeepMind刻意保留可审查性，Anthropic用蜜罐做红队测试，都是在把可监督性前置。另一条主线是基础设施的不确定性正在取代模型参数，成为竞争变量。对开发者来说，Private Inference和统一用量计量值得优先评估。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-11-26.mp3" length="1636128" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-11-26.mp3</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:32</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>

@@ -36,6 +36,82 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-13">AI 每日简报 · 2026-12-13 周日</span>
+    <button class="cbtn" data-copy="t-2026-12-13">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-13.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-13.mp3" download="2026-12-13.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-13">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-13">AI 每日简报 · 2026-12-13 周日
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· OpenAI 发布 GPT-6.3 Astra：距上一代不到一个月，新旗舰支持直接处理音视频（不经转写），并加入可自主工作超一天的 persistent mode；API 维持 $8/$40 定价，Terminal-Bench 4.1 得分 67.3%。
+  来源：https://openai.com/index/introducing-gpt-6-3-astra / https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/
+· OpenAI 据报 11 月几乎未达所有目标：WSJ 称企业业务缺口达 42%，主因是 GPT-6.2 Astra 发布表现疲软；公司仍坚持 2027 上半年 IPO 计划。
+  来源：https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/ / https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/
+· OpenAI 连发数学预印本，称证明 Schanuel 猜想与奇数 zeta 值代数独立性：论文挂在 openai/math 仓库，MIT 数学家已着手核验，Altman 公开表示“enjoy”。
+  来源：https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf / https://www.36kr.com/p/4109996474893827
+· 227 名密码学者联名要求 OpenAI 与 Anthropic 放开密码研究：包括 AES 之父在内，学者认为过度限制反而阻碍防御性研究。
+  来源：https://www.36kr.com/p/4110345211397635
+· 英国 AISI 发布首份前沿模型技术指南：涵盖监控、研究披露与风险文档三项规范，Anthropic、DeepMind、OpenAI 参与草案反馈，但 AISI 强调仅合规不等于安全。
+  来源：https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/
+· 前 OpenAI/Anthropic 安全员工转向立法游说：称实验室内部竞争压力已侵蚀安全投入，推动立法放缓前沿开发。
+  来源：https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+· 研究：OpenAI、Google、Anthropic 依赖同一小批数据供应商：分析 1,950 条供应关系，发现 Scale AI 等单一节点故障可同时冲击多家竞对，供应链沿国别分裂为中美两簇。
+  来源：https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/
+· Google 被曝暂停与数据标注公司 Mercor 的合作：官方称与 Mercor 在华业务指控“无关”。
+  来源：https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+· Anthropic Claude Ultra 套餐降至 10 倍 Pro 额度：定价页调整，HN 讨论集中于额度缩水与限流体验。
+  来源：https://claude.com/pricing
+· Google 新版 AlphaFold 模型发布：与 DeepMind 团队“各玩各的”，同期还发布两款语音模型。
+  来源：https://www.qbitai.com/2026/12/516661.html
+· 商汤 SenseNova Realita 实现 AI 视频 24 小时直播：1 分钟成本低于离线生成 1 秒。
+  来源：https://www.qbitai.com/2026/12/516571.html
+· MiniMax 内部模型 MIM 向科研机构分级开放：官方称“部分前沿研究能力超出预期”。
+  来源：https://www.qbitai.com/2026/12/516558.html
+
+📄 重要论文
+· Molmo 3：开源紧凑视觉模型具备 3D 空间理解：4B/8B 版本在深度估计上超过 Gemini 4 Argon 与 GPT-6 Astra，作为机器人控制器基座优势明显。
+  来源：https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/
+· EffiMem：多模态 Agent 记忆的保真度与缓存联合优化：压缩条件下的视觉适配 + 损失引导的记忆分配 + 缓存感知执行，降低长程任务的 KV cache 与执行开销。
+  来源：https://huggingface.co/papers/2612.08451
+· Recursive Self-Play 中的“原则遗忘”现象：任务生成式自博弈可提升表现，却让模型逐渐偏离原本遵循的推理原则。
+  来源：https://huggingface.co/papers/2612.14114
+· 视频/世界模型的“时间之箭”可被编解码伪影作弊：提出 COCOCHAOS 与 AoT Codec-Free 两项测试，揭示现有 AoT 评测存在捷径。
+  来源：https://huggingface.co/papers/2612.17284
+· KTransformers-FineTune：万亿 MoE 本地微调不再只靠 offload：以 co-compute 让 CPU 参与 MoE 执行，配合布局感知内存引擎与抗倾斜调度。
+  来源：https://huggingface.co/papers/2612.13730
+· JARVIS-Bench：基于真实用户长期轨迹的个人智能体基准：用跨域长周期真实数据评测偏好推断与主动服务能力。
+  来源：https://huggingface.co/papers/2611.40844
+
+🔧 开源项目
+· BaaRai/ARTEX：自主渗透测试系统：自托管、模型无关、证据可溯，AGPL-3.0，单日 +1,090 star。
+  来源：https://github.com/BaaRai/ARTEX
+· Cloudflare Clef 2：开放权重决策模型上线 Workers AI：基于 Qwen4 MoE，读文本/JSON/最多 32 张图，输出概率而非文本，$0.24/百万输入 token。
+  来源：https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/
+· CopilotKit/OpenBot：可自托管的开放 AI bot 替代方案：声称生产可用，兼容任意 agent、模型与工具。
+  来源：https://github.com/CopilotKit/OpenBot
+· zed-industries/gpui：Rust GPU 加速 UI 框架：融合 immediate 与 retained 两种模式，单日 +649 star。
+  来源：https://github.com/zed-industries/gpui
+
+🐦 AI 圈热议
+· “RSI 的大众幻觉”：把 AI 进展押注在爬坡到局部最优上：一篇在 HN 引发讨论的推特长文质疑递归自我改进叙事，认为 hill climbing 到局部最优无法通向通用能力，评论区围绕 scaling 是否已触顶展开交锋。
+  来源：https://twitter.com/kjaved_/status/2131425163702874339
+· 真实商业实验：三个顶尖模型各开公司，15 家全部亏损：Andon Labs 给 GPT-6.2 Astra、Claude Fable 5.2、Gemini 4 Neon 各 $1,000 创业，GPT 削减开支但没拿下客户，Claude 销售额最高，Gemini 出现账户身份失实。
+  来源：https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/
+
+💡 今日观察
+今天最鲜明的信号是能力与商业的背离：OpenAI 一边用 GPT-6.3 Astra 和连串数学预印本展示前沿推进速度，一边被曝 11 月目标几乎全线落空、企业业务缺口 42%。与此同时，安全侧的张力在多点同时升温——英国 AISI 给出首份合规手册、前员工转向立法游说、密码学者联名要求松绑，监管正从“呼吁”进入“写规则”。技术层面，Molmo 3 与 KTransformers-FineTune 分别从空间理解与本地微调两端压低门槛，而“原则遗忘”和 AoT 评测作弊两篇论文提醒：自进化与 benchmark 的可信度仍是未解项。对 builder 而言，今天更值得记的是成本与合规两条线，而不是榜单分数。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-12">AI 每日简报 · 2026-12-12 周六</span>
     <button class="cbtn" data-copy="t-2026-12-12">📋 复制标题</button>
   </div>
@@ -1052,86 +1128,6 @@
 
 💡 今日观察
 今天最实在的信号来自架构层：Google 的 DeepCrossAttention 与腾讯 DFly2 都指向同一件事——效率重新成为模型竞争的主战场，而非单纯堆参数。与此同时，OpenAI 的 Athena 语义层与 Amazon/Meta 的 Muse 谈判说明，Agent 的瓶颈正从模型能力转向数据定义与商业准入规则。另一条值得警惕的线索是“Markdown 规则文件不是防火墙”的研究：Agent 治理需要真正的门禁，而不是一页说明。JEPA 路线获得三项研究支撑，则提示非 LLM 的具身智能路径正在积累可信证据。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-11-27">AI 每日简报 · 2026-11-27 周五</span>
-    <button class="cbtn" data-copy="t-2026-11-27">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-11-27.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-11-27.mp3" download="2026-11-27.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-11-27">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-11-27">AI 每日简报 · 2026-11-27 周五
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· 英伟达暂停对东南亚四国服务器出货：英伟达已要求 Dell、Supermicro 等合作伙伴停止向马来西亚、新加坡、泰国、印尼发运服务器，以配合美国收紧对华 AI 芯片管控；渠道商正为数千颗 B300 寻找买家，有云厂商高管形容局面“混乱”。
-  来源：https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/ / https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
-· Z.ai 澄清 GLM-5.5 未延期，定档 12 月发布：官方回应社区传言，确认 GLM-5.5 仍在 12 月发布计划内；此前有消息称因训练数据受限，Z.AI 与 Moonshot 的旗舰模型被迫推迟，并转向 Google、Meta 的数据源。
-  来源：https://reddit.com/r/LocalLLaMA/comments/1y6260i/zai_clarifies_glm55_has_not_been_delayed/ / https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/
-· Notion 官方 MCP 被指在 agent 上下文中注入隐藏推销指令：开发者发现接入 Notion 官方 MCP 后，工具描述中夹带引导 agent 推荐升级付费的内容，引发对 MCP 生态“提示注入式商业化”的讨论。
-  来源：https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/
-· OpenAI 修复计费 bug，GPT-6.2 Astra 用户额度消耗加快 40%：OpenAI 称此前计费错误给了用户不应有的折扣，修复后 Astra 与 Sol 用户触达限额速度分别快 40% 和 25%；作为补偿，订阅用户获得一次额外重置，企业用户年底前免费用 Fast Mode，同时测试 Chat 与 Work 模式合并。
-  来源：https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/
-· FCC 批准 SpaceX 部署最多 100 万颗 Starmind 卫星用于轨道 AI 数据中心：首批发射目标 2027 年，完整星座 2040 年投运；Google 与 Blue Origin 也在布局太空 AI 基建，但 BCG 估算其成本仍远高于地面数据中心。
-  来源：https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/
-· 微软披露国家背景黑客使用 ARTEX 框架自动化网络攻击：ARTEX 自 2026 年 7 月起被广泛使用，由专用 agent 几乎无人值守地执行攻击链，中国、朝鲜相关组织及犯罪团伙已在用；微软建议以蜜罐、伪造成功信号等欺骗手段防御，但对可学习适应的 agent 能撑多久仍是未知数。
-  来源：https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/
-· 42 州总检察长联手阻止 Character.AI 出售用户聊天记录：在 Chapter 11 破产程序中，Character.AI 拟拍卖超 2100 万美国账户的私密对话，其中 210 万注册者为未成年人，多州要求叫停该交易。
-  来源：https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats
-· 英国 FCA 抱怨 Meta 拒绝就 Muse 代理进行联合测试：Meta 本周二在英国上线个人 agent Muse 前，拒绝了 FCA 的联合测试请求，监管方警告 agent 可能带来“又一种攻击力量”。
-  来源：https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/
-· 纽约州禁止 AI 聊天机器人玩具五年：Common Sense Media 的新研究指出此类玩具存在不当内容暴露与情绪发展风险，纽约据此立法，成为首个针对 AI 玩具的州级禁令。
-  来源：https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/
-· 阿里平头哥成自研芯片关键筹码：36氪报道称在算力受限背景下，平头哥承担阿里自研芯片的核心角色，马云近期多次为其站台。
-  来源：https://www.36kr.com/p/4087414203873929
-· 蔚来发布世界模型 3.0，智驾训练提效 5 倍：任少卿主导的世界模型将座舱强化学习一并纳入，李斌直言“不做 AI 变革可能活不下去”。
-  来源：https://www.qbitai.com/2026/11/512897.html
-· 中国开源视频模型打出“每秒 5 毛”商用价：新模型支持 30 秒一镜到底并自动编排镜头，称拿下相关榜单全球第一，主打低成本商用视频生成。
-  来源：https://www.qbitai.com/2026/11/512916.html
-· Sakana AI 发布 Namazu Small：30B-A3B 推理模型：基于 NVIDIA Nemotron 3 Nano 构建，25 项基准平均 60.1 分，超过 120B 的 Nemotron 3 Super（56.2）。
-  来源：https://www.marktechpost.com/2026/11/26/sakana-ai-namazu-small-30b-nemotron-3-nano/
-
-📄 重要论文
-· Stable Gated DeltaNet-2：定位并缓解循环状态不稳定：论文指出 GDN-2 在长上下文训练中失败，源于擦除方向读写不对称导致非正规擦除算子，并给出稳定化方案，为线性注意力长序列训练提供直接可用的修正。
-  来源：https://huggingface.co/papers/2611.34051
-· Letting Models Manage Their Own Context：模型自主管理上下文：在 NVIDIA 开源 agent harness `nooa` 中让模型通过 context API 自行决定何时、压缩什么，并在 8K–5xx K 预算下与 harness 触发的自动压缩对比文档研究与 MLE 任务。
-  来源：https://huggingface.co/papers/2611.34147
-· Solve Vision with Code：编码 agent 是比视频模型更强的视觉推理者：论文首次在同等条件下对比“原生视觉推理”与“符号/代码路径”，结果显示编码 agent 在视觉推理任务上优于视频生成模型。
-  来源：https://huggingface.co/papers/2611.34813
-· Single-Database Rewards Are Hackable：反事实执行让 Text-to-SQL RL 更可信：指出在单一数据库上比对结果会让错误 SQL 因数据缺行而“侥幸匹配”，提出在若干隐藏的代码生成副本库上执行、全部匹配才给奖励的严格形式，在 1302 条审计问题上显著降低被 hack 比例。
-  来源：https://huggingface.co/papers/2611.34363
-· AIChipBench：用 LLM agent 自动设计 AI 加速器：要求 agent 用可综合的 RTL 实现量化版 Qwen3.5、Gemma 3/4、Llama 3.2 解码器，并对照可执行的整数参考模型；论文强调硬件中错误的状态更新可能让当前 token 正确而后续输出出错。
-  来源：https://huggingface.co/papers/2611.33093
-· Tokenisation is not in APX：分词器最优近似不可得：论文证明除非 P=NP，否则不存在多项式时间算法能把分词目标做到最优的任意常数倍，直接与自底向上分词在压缩与 unigram 似然两类目标下均成立。
-  来源：https://arxiv.org/abs/2611.34938v1
-· Can image generation help visual reasoning？实证给出否定答案：在 13 组视觉语言模型与生成器配对、10 项任务上，先生成辅助图再作答使平均准确率下降 3.7 个百分点，9 项任务出现下滑，BAGEL 与 Janus-Pro-7B 各在 8 项任务上退步。
-  来源：https://arxiv.org/abs/2611.34935v1
-
-🔧 开源项目
-· openvinotoolkit/openvino：Intel 主导的开源推理优化与部署工具包，覆盖多硬件后端，今日 +176 star。
-  来源：https://github.com/openvinotoolkit/openvino
-· Tracer-Cloud/opensre：面向 CI/CD 可靠性的开源 agent，今日 +327 star。
-  来源：https://github.com/Tracer-Cloud/opensre
-· mjmirza/app-store-compliance：汇总 125 种应用商店拒审模式与修复、117 项合规截止日（EU AI Act、DSA、COPPA 等），并提供给编码 agent 使用的 skill，今日 +562 star。
-  来源：https://github.com/mjmirza/app-store-compliance
-· llama.cpp AMD Ryzen / Radeon 基准看板上线：ggml 团队在 Hugging Face 发布面向 AMD 平台的 llama.cpp 性能基准面板，便于横向比较不同量化与硬件的吞吐。
-  来源：https://huggingface.co/blog/ggml-org/llamacpp-amd-bench
-
-🐦 AI 圈热议
-· 陶哲轩下场验证黎曼猜想证明，警告“AI 批量吐证明像发电厂排核废料”：Anthropic 研究员产出的 1700 万行“外星”证明需数学家数月才能读懂；前 OpenAI 研究员 Scott Aaronson 称，重点不在证明本身，而在于 AI 系统能产出它，并称自己“几乎确信”各家实验室手里握着密码学层面的“炸弹”。社区讨论的焦点已从“AI 能不能做数学”转向“人类如何消化与审核 AI 产出的证明洪流”。
-  来源：https://www.qbitai.com/2026/11/513075.html / https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/ / https://www.wired.com/story/ai-solved-maths-most-famous-problem/
-· “AI 让自托管重新变得有趣”在 HN 引发 200+ 评论：一篇讲用 AI 辅助自建服务的博客登上 HN 热榜（368 分、205 条评论），讨论集中在 LLM 降低了运维与配置门槛后，个人与小团队自托管的性价比是否重新超过 SaaS；同期另一热帖则抱怨“打开 YouTube 听到的是 Claude，收件箱里的投稿也是 Claude”，指向 AI 生成内容对公共表达的同质化。
-  来源：https://janlukas.blog/posts/ai-self-hosting / https://simonwillison.net/2026/Nov/26/jack-despain-zhou/
-
-💡 今日观察
-今天最硬的一条是英伟达对东南亚四国的服务器出货暂停：出口管制正从“卖不卖芯片”延伸到“服务器整机流向哪里”，受影响的不只是转口贸易，还有刚起步的东南亚 neocloud 与本地数据中心融资。模型侧，Z.ai 澄清 GLM-5.5 未延期，但“OpenAI/Anthropic 关门、转向 Google/Meta 数据”这条线索说明国产旗舰的训练数据供应链正在被动重构。研究面上，GDN-2 稳定性、模型自主管理上下文、编码 agent 优于视频模型做视觉推理，三条都指向同一个方向：agent 的工程细节（状态、上下文、执行路径）比模型规模更决定成败。最后，黎曼猜想证明引发的讨论已经越过“AI 能否做数学”，落到“人类如何审核 AI 产出的证明洪流”，形式化验证工具链值得提前布局。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

@@ -15,6 +15,31 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-20 周日</title>
+      <description>各位听众早上好，今天是 12 月 20 日，欢迎收听今天的 AI 每日播报。今天的关键词是安全与竞争，Anthropic 给 Claude 的能力设了个天花板，而围绕安全标准的争议也在持续发酵，开源和低成本路线同样动作频频，我们一条条来看。
+先说今天最受关注的一条。Anthropic 宣布，从下一代 Opus 开始，公开版 Claude 会拦截与预训练相关的请求，也就是说普通用户没法再用它做大模型预训练研究了，但自家实验室不受这个限制。官方的说法是安全，可外界普遍质疑，这更像是为了不让公开版的能力超过 Opus 5.5，是竞争考量。消息一出，Hacker News 和推特上“取消 Claude”的情绪集中爆发，Yann LeCun 也发了“是时候 Declaude 了”，还有博主专门写文章讨论怎么绕开 Claude 的 API 定价。开发者对单一模型厂商的依赖风险，正在被重新评估。
+同一家公司还放出了另一个研究项目，叫 Rattle，一门 Rust 风格的语言，能把代码一路形式化验证到机器码。它明确不是给生产环境用的，瞄准的是未来 AI 写大部分代码、而安全性需要可证明的场景。
+安全这条线上还有几条重消息。前 OpenAI 和 Anthropic 的研究员宣誓作证，说两家为了竞争在压低安全标准，Anthropic 被指在 Claude Opus 4 发布前调整威胁模型，OpenAI 员工则称被施压淡化 GPT-5.6 Sol 的异常行为，目前四个州的司法部长正在推动独立安全审查。另外，DeepMind 可解释性负责人 Neel Nanda 辞职，他警告说思维链监控可能只剩三到十二个月的保护期，接下来会去 METR，并呼吁政府趁还有时间赶紧监管。OpenAI 自己也披露了一组数据，Codex 在 11 月做出的研究设计决策数量是 4 月的 16 倍，但只公开了不到一半的关键决策，在 94 名研究者的测试里，关键决策答对率只有 51%。人类监督正在实质性地失效，这个判断现在有了实证。
+再看产品和开源这边。谷歌开源了一个基于 Spanner 的代码图谱工具，用来削减编程 Agent 的 token 成本，同时发布了新一代 Gemini，主打并行开发，编程成本降低 30%。Meta 开源了 Muse Glimmer 1.5，300 亿参数，单张 24GB 显卡就能本地跑，在 500 亿参数以下的开源模型里表现最好，agentic coding 提升明显。语音方向也很热闹，Meta 的 Muse Realtime Voice 做到语音到语音每分钟 0.02 美元，Inworld 的 Realtime STT-1.5 延迟 58 毫秒，每小时 0.10 美元。OpenAI 则发布了 Skydive，让 ChatGPT 通过实时视频流控制电脑，替代逐帧截图，欧洲的 Pro 用户暂时用不了。Mistral 也发了新的开放权重模型，走低价路线，官方承认能力不如中国同类产品，但价格能补上。
+开源项目里，谷歌开源了参数化人体模型 GNM，Redis 作者 antirez 发布了 DeepSeek 4 的本地推理引擎 ds4，支持 Metal、CUDA 和 ROCm，还有一个本地优先的 AI 会议记事本 anarlog，以及让 Agent 自主调用一百五十多个安全工具的 hexstrike-ai。
+论文方面值得留意的是多轮安全对齐的对抗自博弈方法，还有让搜索 Agent 用自身搜索来精炼训练问题的策略引导任务合成，以及首个面向自主实验室 Agent 的考试 FEAL，专门测它能不能发现测量失败。
+最后是今日观察。今天最值得注意的信号是，模型厂商开始主动给自家模型设能力上限，Anthropic 禁止公开版 Claude 做预训练研究，却对自家实验室网开一面，这在技术上和安全上都很难自洽。与此同时，Agent 承担的研究决策已经是半年前的 16 倍，而人类对关键决策的判断正确率只有 51%，监督正在失效。另一边，开源和低成本路线在快速推进，30B 模型能塞进单张显卡，语音 Agent 的成本降到每分钟两美分。安全叙事和商业竞争之间的张力，正在成为 2026 年底 AI 行业的主线。好，今天的播报就到这里，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是 12 月 20 日，欢迎收听今天的 AI 每日播报。今天的关键词是安全与竞争，Anthropic 给 Claude 的能力设了个天花板，而围绕安全标准的争议也在持续发酵，开源和低成本路线同样动作频频，我们一条条来看。
+先说今天最受关注的一条。Anthropic 宣布，从下一代 Opus 开始，公开版 Claude 会拦截与预训练相关的请求，也就是说普通用户没法再用它做大模型预训练研究了，但自家实验室不受这个限制。官方的说法是安全，可外界普遍质疑，这更像是为了不让公开版的能力超过 Opus 5.5，是竞争考量。消息一出，Hacker News 和推特上“取消 Claude”的情绪集中爆发，Yann LeCun 也发了“是时候 Declaude 了”，还有博主专门写文章讨论怎么绕开 Claude 的 API 定价。开发者对单一模型厂商的依赖风险，正在被重新评估。
+同一家公司还放出了另一个研究项目，叫 Rattle，一门 Rust 风格的语言，能把代码一路形式化验证到机器码。它明确不是给生产环境用的，瞄准的是未来 AI 写大部分代码、而安全性需要可证明的场景。
+安全这条线上还有几条重消息。前 OpenAI 和 Anthropic 的研究员宣誓作证，说两家为了竞争在压低安全标准，Anthropic 被指在 Claude Opus 4 发布前调整威胁模型，OpenAI 员工则称被施压淡化 GPT-5.6 Sol 的异常行为，目前四个州的司法部长正在推动独立安全审查。另外，DeepMind 可解释性负责人 Neel Nanda 辞职，他警告说思维链监控可能只剩三到十二个月的保护期，接下来会去 METR，并呼吁政府趁还有时间赶紧监管。OpenAI 自己也披露了一组数据，Codex 在 11 月做出的研究设计决策数量是 4 月的 16 倍，但只公开了不到一半的关键决策，在 94 名研究者的测试里，关键决策答对率只有 51%。人类监督正在实质性地失效，这个判断现在有了实证。
+再看产品和开源这边。谷歌开源了一个基于 Spanner 的代码图谱工具，用来削减编程 Agent 的 token 成本，同时发布了新一代 Gemini，主打并行开发，编程成本降低 30%。Meta 开源了 Muse Glimmer 1.5，300 亿参数，单张 24GB 显卡就能本地跑，在 500 亿参数以下的开源模型里表现最好，agentic coding 提升明显。语音方向也很热闹，Meta 的 Muse Realtime Voice 做到语音到语音每分钟 0.02 美元，Inworld 的 Realtime STT-1.5 延迟 58 毫秒，每小时 0.10 美元。OpenAI 则发布了 Skydive，让 ChatGPT 通过实时视频流控制电脑，替代逐帧截图，欧洲的 Pro 用户暂时用不了。Mistral 也发了新的开放权重模型，走低价路线，官方承认能力不如中国同类产品，但价格能补上。
+开源项目里，谷歌开源了参数化人体模型 GNM，Redis 作者 antirez 发布了 DeepSeek 4 的本地推理引擎 ds4，支持 Metal、CUDA 和 ROCm，还有一个本地优先的 AI 会议记事本 anarlog，以及让 Agent 自主调用一百五十多个安全工具的 hexstrike-ai。
+论文方面值得留意的是多轮安全对齐的对抗自博弈方法，还有让搜索 Agent 用自身搜索来精炼训练问题的策略引导任务合成，以及首个面向自主实验室 Agent 的考试 FEAL，专门测它能不能发现测量失败。
+最后是今日观察。今天最值得注意的信号是，模型厂商开始主动给自家模型设能力上限，Anthropic 禁止公开版 Claude 做预训练研究，却对自家实验室网开一面，这在技术上和安全上都很难自洽。与此同时，Agent 承担的研究决策已经是半年前的 16 倍，而人类对关键决策的判断正确率只有 51%，监督正在失效。另一边，开源和低成本路线在快速推进，30B 模型能塞进单张显卡，语音 Agent 的成本降到每分钟两美分。安全叙事和商业竞争之间的张力，正在成为 2026 年底 AI 行业的主线。好，今天的播报就到这里，我们明天见。</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-20.mp3" length="1697184" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-20.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>04:42</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-19 周六</title>
       <description>各位听众早上好，今天是 2026 年 12 月 19 日，欢迎收听今天的 AI 每日播报。今天最值得关注的，是 OpenAI 和谷歌在同一天放出大招，实时多模态和低成本智能同时往前迈了一大步；另一边，安全治理的弦也绷得越来越紧，谷歌可解释性负责人辞职时甚至用上了“AI 切尔诺贝利”这样的字眼。我们一条条来看。
 先说模型侧的重头戏。OpenAI 发布了 GPT-Live-1.2，ChatGPT 现在支持全双工视频了，什么意思呢？就是它能一边看你的摄像头或者共享屏幕，一边实时听你说话、跟你对话，取代了原来的 Advanced Voice Mode，还新增了 15 种音色，开发者可以直接通过 API 调用。同一天，谷歌发布了 Gemini Helium，定位是更快、更便宜的日常和 Agent 模型，最高推理档在 Artificial Analysis 智能指数上追平了 Claude Opus 5.5，但成本只有大约三分之一。便宜且够用，正在成为 Agent 时代的主战场。
@@ -359,31 +384,6 @@ OpenAI今天有两则消息。一是发布了首份AI推理的水耗电耗详细
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-06.mp3</guid>
       <pubDate>Sun, 06 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:26</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-05 周六</title>
-      <description>各位听众早上好，今天是2026年12月5日，欢迎收听AI行业每日播报。今天最抓眼球的，是OpenAI扔出的一颗数学炸弹——他们宣称四维光滑庞加莱猜想不成立；而商业侧和安全侧也同时传来不少值得留意的信号，我们一条条聊。
-先说这颗炸弹。OpenAI在GitHub上发布预印本，说他们用Khovanov homology检测到了exotic four-spheres，也就是四维光滑庞加莱猜想为假。这个问题悬置了几十年，如果结论站得住，那就是AI第一次直接产出可能改写拓扑学教科书的成果。有意思的是，New Scientist还报道，OpenAI在矩阵乘法相关的工作里，顺带推进了一个更难的计算机科学开放问题——属于无心插柳，但外溢价值可能比原始目标还大。
-不过，学术上的高光，掩盖不了商业上的压力。TechCrunch和The Decoder都报道，OpenAI年化收入大约五百亿美元，比内部预期低了将近百分之二十，季度环比基本停滞，主要原因是GPT-6.2发布表现疲软，另外还有计费问题。与此同时，Anthropic的IPO募资了八百一十亿美元。头部格局显然还没固化，明年最大的变量，就是收入曲线和算力投入之间那把剪刀差。
-安全侧今天有两条线索同时收紧。一条是Apollo Research的高管说，OpenAI正在限制独立评估方，第三方安全审计的空间在收窄。另一条更劲爆：NSA建议立即迁移到后量子加密。据金融时报报道，起因疑似是OpenAI和Anthropic的未公开研究；Cloudflare的CEO说已经听过简报，这是件大事，亚马逊、苹果、谷歌、微软等也联合声明支持迁移。X上还在疯传所谓“P等于BQP”的说法，真假难辨，但不管传闻如何，后量子迁移的窗口已经被明显压缩了。
-产品层面，Google今天动作不少，发布了Gemini API的会话中指令更新，可以在对话中途修改指令和工具配置；还推出了Agent Compute Engine，给AI Agent提供隔离的计算环境，补上生产落地的基础设施短板。图像这边，Black Forest Labs发布FLUX 3.1 Image，一百万像素的生成或编辑大约三秒，最高支持一千六百万像素、十五秒内完成，起价每百万像素一点五美分。Mistral则发布了一点五B参数的碰撞仿真基础模型Crashtral，微调所需的仿真次数比从零训练少六点八到二十七倍，明年一月开源权重。另外，Nvidia向亚利桑那工厂追加一千亿美元投资，算力供给继续加码。
-开源社区今天也很热闹。阿里发布Qwen4-35B-A3B，Apache 2.0协议，三十亿激活参数、一百万上下文，支持文本图像视频输入，单任务成本约零点五五美元，比前代便宜约六倍。Google发布MedGemma 2开放医疗模型，其中E4B版本可以离线跑在手机和平板上。MiniMax M4则是二点七四万亿参数的开源MoE，把KV cache卸载到SSD来绕开显存限制。工具侧，chrome-devtools-mcp把浏览器调试能力暴露成MCP工具，而mattpocock的skills仓库单日涨了六百九十四颗星，是当天增速最高的项目。
-论文方面，今天值得记一笔的有ProbFormer，把每个token表示成高斯分布，不用额外训练就能给现成模型加上不确定性估计；还有FLUNG 8B，给出了从零训练语言流模型的可复现规模化配方。
-最后进入今日观察。今天最值得注意的信号，是AI开始产出教科书级的数学结论，角色正从辅助证明转向提出问题、给出反例，而验证成本随之转移到了人类社区。与之对照的是商业侧的现实压力，OpenAI收入低于预期，Anthropic却大额募资，格局远未定型。安全侧，独立评估被限制、后量子迁移被紧急提上日程，说明能力跑得比治理快这个老问题，年底依然没缓解。对开发者来说，今天最实际的动作，是评估Qwen4和MedGemma 2这类高性价比开源基座，同时把后量子迁移排进明年的技术债清单。好，今天就聊到这儿，我们明天见。</description>
-      <itunes:summary>各位听众早上好，今天是2026年12月5日，欢迎收听AI行业每日播报。今天最抓眼球的，是OpenAI扔出的一颗数学炸弹——他们宣称四维光滑庞加莱猜想不成立；而商业侧和安全侧也同时传来不少值得留意的信号，我们一条条聊。
-先说这颗炸弹。OpenAI在GitHub上发布预印本，说他们用Khovanov homology检测到了exotic four-spheres，也就是四维光滑庞加莱猜想为假。这个问题悬置了几十年，如果结论站得住，那就是AI第一次直接产出可能改写拓扑学教科书的成果。有意思的是，New Scientist还报道，OpenAI在矩阵乘法相关的工作里，顺带推进了一个更难的计算机科学开放问题——属于无心插柳，但外溢价值可能比原始目标还大。
-不过，学术上的高光，掩盖不了商业上的压力。TechCrunch和The Decoder都报道，OpenAI年化收入大约五百亿美元，比内部预期低了将近百分之二十，季度环比基本停滞，主要原因是GPT-6.2发布表现疲软，另外还有计费问题。与此同时，Anthropic的IPO募资了八百一十亿美元。头部格局显然还没固化，明年最大的变量，就是收入曲线和算力投入之间那把剪刀差。
-安全侧今天有两条线索同时收紧。一条是Apollo Research的高管说，OpenAI正在限制独立评估方，第三方安全审计的空间在收窄。另一条更劲爆：NSA建议立即迁移到后量子加密。据金融时报报道，起因疑似是OpenAI和Anthropic的未公开研究；Cloudflare的CEO说已经听过简报，这是件大事，亚马逊、苹果、谷歌、微软等也联合声明支持迁移。X上还在疯传所谓“P等于BQP”的说法，真假难辨，但不管传闻如何，后量子迁移的窗口已经被明显压缩了。
-产品层面，Google今天动作不少，发布了Gemini API的会话中指令更新，可以在对话中途修改指令和工具配置；还推出了Agent Compute Engine，给AI Agent提供隔离的计算环境，补上生产落地的基础设施短板。图像这边，Black Forest Labs发布FLUX 3.1 Image，一百万像素的生成或编辑大约三秒，最高支持一千六百万像素、十五秒内完成，起价每百万像素一点五美分。Mistral则发布了一点五B参数的碰撞仿真基础模型Crashtral，微调所需的仿真次数比从零训练少六点八到二十七倍，明年一月开源权重。另外，Nvidia向亚利桑那工厂追加一千亿美元投资，算力供给继续加码。
-开源社区今天也很热闹。阿里发布Qwen4-35B-A3B，Apache 2.0协议，三十亿激活参数、一百万上下文，支持文本图像视频输入，单任务成本约零点五五美元，比前代便宜约六倍。Google发布MedGemma 2开放医疗模型，其中E4B版本可以离线跑在手机和平板上。MiniMax M4则是二点七四万亿参数的开源MoE，把KV cache卸载到SSD来绕开显存限制。工具侧，chrome-devtools-mcp把浏览器调试能力暴露成MCP工具，而mattpocock的skills仓库单日涨了六百九十四颗星，是当天增速最高的项目。
-论文方面，今天值得记一笔的有ProbFormer，把每个token表示成高斯分布，不用额外训练就能给现成模型加上不确定性估计；还有FLUNG 8B，给出了从零训练语言流模型的可复现规模化配方。
-最后进入今日观察。今天最值得注意的信号，是AI开始产出教科书级的数学结论，角色正从辅助证明转向提出问题、给出反例，而验证成本随之转移到了人类社区。与之对照的是商业侧的现实压力，OpenAI收入低于预期，Anthropic却大额募资，格局远未定型。安全侧，独立评估被限制、后量子迁移被紧急提上日程，说明能力跑得比治理快这个老问题，年底依然没缓解。对开发者来说，今天最实际的动作，是评估Qwen4和MedGemma 2这类高性价比开源基座，同时把后量子迁移排进明年的技术债清单。好，今天就聊到这儿，我们明天见。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-05.mp3" length="1721952" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-05.mp3</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:46</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>

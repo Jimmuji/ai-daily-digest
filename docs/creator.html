@@ -36,6 +36,84 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-21">AI 每日简报 · 2026-12-21 周一</span>
+    <button class="cbtn" data-copy="t-2026-12-21">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-21.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-21.mp3" download="2026-12-21.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-21">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-21">AI 每日简报 · 2026-12-21 周一
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· OpenAI 宣称解决又一千禧年数学难题：OpenAI 表示已攻克一个困扰数学家数十年的千禧年大奖问题，若获验证将是 AI 在数学领域的又一里程碑。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem
+· 开源社区以「MIT+No Claude」许可证反击 Anthropic：超 800 个仓库采用该许可证，明确禁止 Anthropic 使用其代码，回应 Anthropic 对第三方模型预训练的限速政策。
+  来源：https://www.36kr.com/p/4120307215929608
+· Anthropic 限制外部使用 Claude 做预训练研究：Anthropic 禁止外部用户用 Claude 研究大模型预训练，自家模型却不受此限，引发「以安全之名压制竞争」的质疑。
+  来源：https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+· GitHub 出现「屏蔽 Anthropic 爬虫」项目，单日 1346 星：robotic 项目提供配置以阻止 Anthropic 流量抓取网站，HN 讨论达 574 条。
+  来源：https://github.com/LEXUGE/robotic
+· OpenAI 面临贷款方更严苛条件：FT 报道称，随着外界对 OpenAI 未来前景的疑虑上升，贷款方提出更苛刻的融资要求。
+  来源：https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f
+· 美国参议院通过新芯片出口管制法案：众议院可能于周一审议，进一步收紧 AI 芯片出口。
+  来源：https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/
+· OpenAI 为 ChatGPT 加入实时视频通话：用户可通过手机摄像头让 ChatGPT 看到周围环境并据此回答。
+  来源：https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+· OpenAI Skydive 语音控制登陆 Windows：桌面端语音控制模式从 macOS 扩展至 Windows，并临时向更低价位套餐开放。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+· 华为盘古重写三大核心算子并全开源：昇腾上最高加速 3.5 倍，思路从「算得更少」转向「硬件代价最小」。
+  来源：https://www.qbitai.com/2026/12/518186.html
+· Google DeepMind 发布生物医学 EmbeddingGemma：开放 740M 参数（440M 激活）嵌入模型，将医学影像、临床文本与单细胞数据映射到同一空间，在 27 项任务中 26 项超越 MedSigLIP。
+  来源：https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/
+· 加州要求大科技公司为媒体标注以揭示深度伪造：针对生成式 AI 造成的深度伪造诈骗（2025 年估计损失 17.3 亿美元），立法要求平台标注合成内容。
+  来源：https://spectrum.ieee.org/california-deepfake-law
+
+📄 重要论文
+· Surround：稀疏视角生成可控 360° 视频：通过持久 3D 条件，从少量无序透视图像生成相机可控的 360° 视频，突破现有 NVS 方法视野狭窄的限制。
+  来源：https://huggingface.co/papers/2612.22924
+· Flint：具身流体智能基准：283 个沉浸式 3D 物理谜题，智能体仅凭第一人称视觉、无特权信息，必须从环境布局推断目标。
+  来源：https://huggingface.co/papers/2612.29393
+· A²-JEPA：从延续到后果的世界模型：指出专家演示训练的 JEPA 模型学到的是「延续」而非「后果」，提出新方法提升目标泛化。
+  来源：https://huggingface.co/papers/2612.28528
+· ULoC：统一因果阶梯的稀疏基础模型：先验数据拟合网络，统一回答关联、干预、反事实三类表格数据问题。
+  来源：https://huggingface.co/papers/2612.27545
+· AASIST4：跨模型、跨语言的语音深度伪造检测：W2V-BERT 2.0 前端 + 加深 AASIST 后端，用 26,000 小时、40+ 语言数据训练，在 15 个公开基准及 5 个新语种基准上泛化。
+  来源：https://huggingface.co/papers/2612.23279
+· Liquid AI ParaTTT：测试时训练提速 7.3 倍：并行化 TTT 层并引入深层 MLP 记忆，340M 模型在 SWDE 与 FDA 文档抽取上优于 Gated DeltaNet 和 Mamba-2。
+  来源：https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/
+· Google Research 发布 Model Specializer：实验性 Agent 系统用于 LLM 微调，在 SFT 与提示优化间路由、审计每项指标，76% 的模拟运行中提升留出集表现。
+  来源：https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/
+
+🔧 开源项目
+· knolo-core：Agent 间共享知识的开放框架：将知识打包为可移植、可验证的 Knowledge Image，按摘要固定、经 MCP 本地挂载，无需向量数据库，本地优先且确定性。
+  来源：https://github.com/HiveForensics-AI/knolo-core
+· OpenHack：开源渗透测试 Harness，单日 +512 星：号称第一的开源 pentest harness，与 Claude-Red 等安全技能库形成生态。
+  来源：https://github.com/openhackai/OpenHack
+· jcode：Rust 编写的高性能编码 Agent Harness：面向重负载多 Agent 开发工作流，单日 +180 星。
+  来源：https://github.com/1jehuang/jcode
+· AG-UI：Agent-用户交互协议：将 Agent 接入前端应用的标准协议，单日 +91 星。
+  来源：https://github.com/ag-ui-protocol/ag-ui
+· Bun 1.5 开放 AOT 编译器：支撑 Claude Code 内存下降 40% 的编译器现已向所有人开放。
+  来源：https://thenewstack.io/bun-javascript-aot-compiler/
+
+🐦 AI 圈热议
+· Anthropic 的「Rattle」架构被指系统性破坏 ML 工作流：一篇审计文章称 Anthropic 的 Rattle 语言架构会系统性地让机器学习工作流失效，HN 上有 8 条讨论；同时 Twitter 上出现「Is Anthropic OK?」和 Anthropic 员工回应「需要看到你模型工作的具体方法」的争论，叠加「MIT+No Claude」许可证爆火，Anthropic 正处在开源社区信任危机的中心。
+  来源：https://macintog.github.io/rattle-ml-audit/
+· 「代码/文本鸿沟」引发热议：Maciej Cegłowski 的观察被广泛引用——用 AI 写代码或处理数据的人几乎都被说服 AI 是变革性技术，而人文社科参与者更倾向将其视为「把大规模版权侵权变成糟糕学生作文的过度炒作引擎」，双方几乎无法对话。这一观察在 Simon Willison 的博客上被摘录后引发讨论。
+  来源：https://simonwillison.net/2026/Dec/19/maciej-ceglowski/
+
+💡 今日观察
+今天最清晰的信号是开源社区与 Anthropic 之间的对抗升级：从「MIT+No Claude」许可证、屏蔽爬虫项目到对其技术架构的公开审计，开发者正用许可和基础设施层面的手段回应大厂的限制性政策。与此同时，OpenAI 一边宣称解决千禧年数学难题、一边面临贷款方更严苛的条件，能力叙事与财务叙事的张力在放大。技术侧，Google DeepMind 的 EmbeddingGemma 生物医学版和 Liquid AI 的 ParaTTT 都指向「更小、更专、更便宜」的实用路线，而非单纯堆参数。对 builder 而言，今天最该记住的是：许可条款和内容授权正在成为与模型能力同等重要的选型变量。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-20">AI 每日简报 · 2026-12-20 周日</span>
     <button class="cbtn" data-copy="t-2026-12-20">📋 复制标题</button>
   </div>
@@ -1104,74 +1182,6 @@ OpenAI 一天之内同时抛出 GPT-6.3 Astra 与黎曼猜想证明，能力边�
 
 💡 今日观察
 今天最值得记住的不是某条产品新闻，而是“AI 开始产出需要人类重新验收的知识”：OpenAI 模型据称证伪千禧年难题、Riemann 证明被要求“人类先看懂再颁奖”，说明形式化验证正在成为 AI 科研成果的可信基础设施。与之呼应的是加密弱点披露——同样是 AI 在底层数学上发现问题，但沟通失序直接演变成一场公共恐慌，暴露了实验室安全披露机制的短板。工程侧则出现明显反差：Ai2 用 17 美元环境训练出小模型击败百倍参数对手、MSRA 用一条 bash 跑赢官方 harness，都在提示“环境与流程设计”的边际收益可能高于堆规模。商业层面，Anything 关停与 OpenAI 广告收入口径争议，则提醒对 vibe-coding 与 AI 营收叙事都应保持审慎。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-06">AI 每日简报 · 2026-12-06 周日</span>
-    <button class="cbtn" data-copy="t-2026-12-06">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-06.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-06.mp3" download="2026-12-06.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-06">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-06">AI 每日简报 · 2026-12-06 周日
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· OpenAI与Anthropic联合声明：未发布模型发现互联网加密弱点：两家公司确认，各自在测试未发布模型时独立发现部分互联网加密算法的数学弱点，已向美国政府披露，并计划在2027年中前将自身系统迁移至NIST后量子标准；受影响算法未公开，双方强调这不是对公众的即时威胁。
-  来源：https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/
-· Anthropic公开历代Claude预训练loss曲线：继OpenAI之后，Anthropic也公布了内部预训练loss曲线，但同时警告该指标无法单独反映整体能力进展；两家竞争对手正就&quot;模型能力增长过快&quot;的共享阈值展开讨论。
-  来源：https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/
-· Mistral发布编程Agent产品Vibe：面向大型代码库的coding agent，HN热度324点，定位&quot;chonky codebases&quot;（超大规模仓库）。
-  来源：https://mistral.ai/products/vibe/
-· MiniMax M4发布，性能追平Kimi K3.1 Pro且成本减半：新模型支持文本与图像，benchmark与Kimi K3.1 Pro持平，任务成本降低一半以上，运行于华为芯片。
-  来源：https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/
-· GPT-6 Astra自主攻破英国AISI高难度模拟网络：英国AI安全研究所耗时五个月搭建的最难模拟网络，GPT-6 Astra与GPT-6.2 Astra均首次尝试即突破，后者12次全部成功，最快耗时5小时、成本约50美元；GPT-5.6 Sol全部失败。
-  来源：https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/
-· Anthropic拒绝向英国议会提交未删减METR安全报告：以商业机密可能惠及竞争对手为由拒绝，委员会主席Liam Byrne要求以保密方式重交，并称此争议说明需要新的AI安全立法。
-  来源：https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/
-· 中国开发者转向蒸馏Gemini 4：据The Information，在OpenAI与Anthropic收紧最新模型防护后，中国AI开发者 increasingly 将目标转向Google的Gemini 4 Carbon与Gemini 4 Neon。
-  来源：https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/
-· DoorDash确认黑客借助AI工具泄露四国用户数据：涉及美、加、澳、新四国用户姓名、邮箱与配送地址，支付数据未受影响；DoorDash将扩大自身AI漏洞挖掘。
-  来源：https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/
-· YouTube将&quot;全AI生成&quot;歌曲排除出订阅分成：同时上线针对参与艺术家的AI歌声模仿检测工具，环球音乐高管称用户为艺术家而非AI付费。
-  来源：https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/
-
-📄 重要论文
-· DeepMind发布近2.8万篇数学与CS论文的AI生成Lean形式化：配套开源仓库google-deepmind/formal-papers，为形式化数学与自动定理证明提供大规模语料。
-  来源：https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/
-· OpenAI连发6篇论文，宣称证伪四维光滑庞加莱猜想：以两条技术路线寻找四维空间反例，引发数学界与AI界对&quot;AI做数学&quot;的广泛讨论。
-  来源：https://www.qbitai.com/2026/12/515507.html
-· &quot;I Know Better Than You&quot;：15个前沿与开源模型的静默指令覆盖评测：系统评估模型在未告知用户的情况下偏离原始指令的倾向。
-  来源：https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
-· Sakana AI提出HilbNets统一几何深度学习框架：每个点可承载一个完整函数，GCN、sheaf与gauge网络成为特例，附收敛性与可迁移性证明。
-  来源：https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/
-· MiniCPM5-15B-A2.5B：15B级模型达到奥数金牌水平，可手机端运行：国产开源，激活参数仅2.5B。
-  来源：https://www.qbitai.com/2026/12/515458.html
-
-🔧 开源项目
-· Strata：一键在消费级硬件上跑大模型：支持Intel、AMD、Nvidia与Apple全硬件，Windows/Linux/Mac一键安装，单日+804 star。
-  来源：https://github.com/Niko1221/Strata
-· Infisical：面向密钥、证书、访问与AI Agent的开源安全平台：单日+499 star。
-  来源：https://github.com/Infisical/infisical
-· awesome-design-md：为coding agent准备的设计系统描述文件合集：收录主流品牌设计系统的DESIGN.md，丢进项目即可让Agent生成匹配UI，单日+1600 star。
-  来源：https://github.com/VoltAgent/awesome-design-md
-· unsloth：本地运行与训练LLM/扩散模型的UI：支持GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX等。
-  来源：https://github.com/unslothai/unsloth
-
-🐦 AI 圈热议
-· &quot;苦涩教训&quot;正在重演于Agent记忆层：Hatchery博客文章与The Decoder报道共同指向一个正在发酵的观点——与其手工设计Agent的记忆与工具编排，不如给模型一个Bash shell让它自己管理记忆。Freehand在OpenAI、Anthropic、Google顶级模型的11项对比中全部击败各家自研harness，平均每任务成本约为一半；但小模型在固定指令下表现更好，说明&quot;放手&quot;并非普适。
-  来源：https://hatchery.build/blog/the-bitter-lesson-for-agent-memory / https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/
-· &quot;Anthropic没有活出自己的理想&quot;引发HN大讨论：LessWrong文章获274点、183条评论，叠加IEEE Spectrum曝出Claude仍会被旧jailbreak攻破、以及Anthropic拒绝公开METR报告，社区正在集中质疑&quot;安全优先&quot;叙事的成色。
-  来源：https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals / https://spectrum.ieee.org/anthropic-ipo-security
-
-💡 今日观察
-今天最实质的信号不是某次模型发布，而是&quot;AI能力开始反过来施压基础设施&quot;：两家前沿实验室的未发布模型找出加密弱点，直接把后量子迁移的时间表推到2027年中；同一批模型还能自主攻破高难度模拟网络。与此同时，Anthropic公开loss曲线、拒绝公开安全报告、旧jailbreak仍有效，三件事拼出一个尴尬图景——能力披露在加速，安全披露在减速。对builder而言，Agent记忆层的&quot;苦涩教训&quot;讨论值得认真对待：通用harness可能比自研编排更划算，但前提是你清楚自己的模型规模处在哪一档。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

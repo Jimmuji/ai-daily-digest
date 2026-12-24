@@ -1,0 +1,1949 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T08:38:24.658097+08:00",
+  "counts": {
+    "papers": 38,
+    "projects": 8,
+    "news": 106
+  },
+  "items": {
+    "papers": [
+      {
+        "category": "papers",
+        "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+        "url": "https://huggingface.co/papers/2612.15424",
+        "normalized_url": "https://huggingface.co/papers/2612.15424",
+        "summary": "Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-09T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.15424"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+        "url": "https://huggingface.co/papers/2612.37124",
+        "normalized_url": "https://huggingface.co/papers/2612.37124",
+        "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37124"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+        "url": "https://huggingface.co/papers/2612.35528",
+        "normalized_url": "https://huggingface.co/papers/2612.35528",
+        "summary": "Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implici",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-21T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.35528"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "A Gated MLP Is a Mixture of Rank-1 Experts",
+        "url": "https://huggingface.co/papers/2612.23584",
+        "normalized_url": "https://huggingface.co/papers/2612.23584",
+        "summary": "We show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-20T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.23584"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",
+        "url": "https://huggingface.co/papers/2612.32866",
+        "normalized_url": "https://huggingface.co/papers/2612.32866",
+        "summary": "Most 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and app",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-20T00:00:00.000Z",
+        "importance_hint": 4,
+        "metadata": {
+          "paper_id": "2612.32866"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "VoxWM: A Self-Evolving Voxel World Model",
+        "url": "https://huggingface.co/papers/2612.37697",
+        "normalized_url": "https://huggingface.co/papers/2612.37697",
+        "summary": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addres",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37697"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "WAMology: What Matters in World Action Modeling",
+        "url": "https://huggingface.co/papers/2612.29375",
+        "normalized_url": "https://huggingface.co/papers/2612.29375",
+        "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and Mol",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-17T18:47:30.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.29375"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation",
+        "url": "https://huggingface.co/papers/2612.18237",
+        "normalized_url": "https://huggingface.co/papers/2612.18237",
+        "summary": "Object-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation,",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-17T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.18237"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+        "url": "https://huggingface.co/papers/2612.25545",
+        "normalized_url": "https://huggingface.co/papers/2612.25545",
+        "summary": "Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters ad",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.25545"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",
+        "url": "https://huggingface.co/papers/2612.36984",
+        "normalized_url": "https://huggingface.co/papers/2612.36984",
+        "summary": "NeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), th",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-17T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.36984"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+        "url": "https://huggingface.co/papers/2612.37522",
+        "normalized_url": "https://huggingface.co/papers/2612.37522",
+        "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how syst",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 4,
+        "metadata": {
+          "paper_id": "2612.37522"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents",
+        "url": "https://huggingface.co/papers/2612.34680",
+        "normalized_url": "https://huggingface.co/papers/2612.34680",
+        "summary": "Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist cod",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-21T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.34680"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support",
+        "url": "https://huggingface.co/papers/2612.36623",
+        "normalized_url": "https://huggingface.co/papers/2612.36623",
+        "summary": "Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings,",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.36623"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
+        "url": "https://huggingface.co/papers/2612.37736",
+        "normalized_url": "https://huggingface.co/papers/2612.37736",
+        "summary": "Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface ma",
+        "source": "HuggingFace Papers, arXiv",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37736"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+        "url": "https://huggingface.co/papers/2612.37715",
+        "normalized_url": "https://huggingface.co/papers/2612.37715",
+        "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone,",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37715"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation",
+        "url": "https://huggingface.co/papers/2612.30107",
+        "normalized_url": "https://huggingface.co/papers/2612.30107",
+        "summary": "Selecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-18T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.30107"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+        "url": "https://huggingface.co/papers/2612.37516",
+        "normalized_url": "https://huggingface.co/papers/2612.37516",
+        "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesse",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37516"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules",
+        "url": "https://huggingface.co/papers/2612.30616",
+        "normalized_url": "https://huggingface.co/papers/2612.30616",
+        "summary": "We introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, err",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-18T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.30616"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
+        "url": "https://huggingface.co/papers/2612.36561",
+        "normalized_url": "https://huggingface.co/papers/2612.36561",
+        "summary": "Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upo",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.36561"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+        "url": "https://huggingface.co/papers/2612.36271",
+        "normalized_url": "https://huggingface.co/papers/2612.36271",
+        "summary": "Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.36271"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment",
+        "url": "https://huggingface.co/papers/2612.34425",
+        "normalized_url": "https://huggingface.co/papers/2612.34425",
+        "summary": "Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework t",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-21T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.34425"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+        "url": "https://huggingface.co/papers/2612.37754",
+        "normalized_url": "https://huggingface.co/papers/2612.37754",
+        "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video",
+        "source": "HuggingFace Papers, arXiv",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37754"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+        "url": "https://huggingface.co/papers/2612.31345",
+        "normalized_url": "https://huggingface.co/papers/2612.31345",
+        "summary": "While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We furth",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-18T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.31345"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "VOVR: Effective Vision-Only Video Restoration",
+        "url": "https://huggingface.co/papers/2612.37737",
+        "normalized_url": "https://huggingface.co/papers/2612.37737",
+        "summary": "Most existing generative video super-resolution (VSR) or video restoration (VR) methods are adapted from text-to-image (T2I) or text-to-video (T2V) diffusion models pretrained on large-scale text-visual data. However, these models often suffer from issues of temporal consistency (e.g., T2I-based methods) or detail synthesis (e.g., T2V-based methods). In addition, the synthesis-oriented nature of the T2I or T2V backbones, even finetuned on low-quality (LQ) and high-quality (HQ) paired data, can m",
+        "source": "HuggingFace Papers, arXiv",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37737"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Scene-to-Scene Translation in 3D with Video Generative Priors",
+        "url": "https://huggingface.co/papers/2612.36757",
+        "normalized_url": "https://huggingface.co/papers/2612.36757",
+        "summary": "Scene-to-scene translation seeks to alter a 3D scene's appearance consistently across viewpoints, yet collecting paired multi-view editing data at scale remains a bottleneck. We present S2S3D, a unified framework that pairs an image editor for editing sparse anchor views with a shared video generative prior for multi-view propagation. Our key insight is that fitting edited anchors to a decolorized Gaussian scene casts multi-view propagation as geometry-conditioned video completion, enabling us t",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 4,
+        "metadata": {
+          "paper_id": "2612.36757"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "VAgentX: Unifying Video Agent Capabilities and Evaluation",
+        "url": "https://huggingface.co/papers/2612.37373",
+        "normalized_url": "https://huggingface.co/papers/2612.37373",
+        "summary": "Specialized video agents tell multi-shot stories through structured production workflows, and general-purpose agent harnesses can now load such workflows as reusable skills. Benchmarks that score only the final video cannot tell whether these mechanisms survive the transfer, or what an agent does once generation goes wrong. We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. It cover",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37373"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Agreement Is Not Alignment: Measuring Shared Divergence in LLM Judge Panels",
+        "url": "https://huggingface.co/papers/2612.36354",
+        "normalized_url": "https://huggingface.co/papers/2612.36354",
+        "summary": "Panels of LLM judges increasingly evaluate model outputs, and agreement among the judges is often read as evidence that they track human judgment. Across seven benchmarks spanning chatbot preferences, summarization and machine translation, we find that six judges agree more with one another than with humans. However, this gap cannot distinguish noisy human ratings from shared judge bias. We adapt Spearman's correction for attenuation, used before to compare two groups of human raters, into the S",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.36354"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+        "url": "https://huggingface.co/papers/2612.35410",
+        "normalized_url": "https://huggingface.co/papers/2612.35410",
+        "summary": "Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the standard success criterion for LLM-generated analog IC layouts. Yet \"verified\" agent layouts can still fail or degrade severely under layout-dependent and reliability effects. Existing benchmarks miss this gap: they lack open same-verifier human references and grade visible specs, area, or geometric heuristics rather than stress-induced circuit degradation. We introduce BeyondDRC, an open ",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-21T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.35410"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+        "url": "https://huggingface.co/papers/2612.31265",
+        "normalized_url": "https://huggingface.co/papers/2612.31265",
+        "summary": "Agent swarms promise to scale inference-time compute through parallel exploration, mutual verification, and cumulative collaboration. Yet it remains unclear when swarms outperform individual agents, and which design choices enable effective collaboration. We systematically disentangle communication, workspace, and integration mechanisms across swarms of up to eight coding agents, two frontier and two open-weight models, five benchmarks, and two harnesses. We find that increased parallel activity",
+        "source": "HuggingFace Papers",
+        "published": "2026-12-18T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.31265"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+        "url": "https://huggingface.co/papers/2612.37744",
+        "normalized_url": "https://huggingface.co/papers/2612.37744",
+        "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained M",
+        "source": "HuggingFace Papers, arXiv",
+        "published": "2026-12-22T00:00:00.000Z",
+        "importance_hint": 5,
+        "metadata": {
+          "paper_id": "2612.37744"
+        }
+      },
+      {
+        "category": "papers",
+        "title": "ConvNets Beat Transformers in Parameter-Matched Looped Vision Models",
+        "url": "https://arxiv.org/abs/2612.37755v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37755v1",
+        "summary": "Do looped vision models need self-attention? No. One of the longstanding limitations of convolution is its local receptive field. While global self-attention allows distant parts of an image to interact in a single layer, a conventional ConvNet typically requires many layers to do the same. Looping offers a simple solution. By repeatedly applying the same local filters, the receptive field grows with every pass, with no additional layers or parameters. We introduce Looped ConvNeXt, a ConvNeXt V2",
+        "source": "arXiv",
+        "published": "2026-12-22T18:59:59+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "url": "https://arxiv.org/abs/2612.37753v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37753v1",
+        "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 ",
+        "source": "arXiv",
+        "published": "2026-12-22T18:59:58+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+        "url": "https://arxiv.org/abs/2612.37752v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37752v1",
+        "summary": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to restore the local context that sparse tracking loses by co-tracking support points around the queries. We use the fact that warping preserves raw image features to predict whether e",
+        "source": "arXiv",
+        "published": "2026-12-22T18:59:56+00:00",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
+        "url": "https://arxiv.org/abs/2612.37735v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37735v1",
+        "summary": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender, age, and race. Although previous studies have examined demographic bias and mitigation, integrated evaluations across model architectures, demographic classifiers, and prompting contexts remain limi",
+        "source": "arXiv",
+        "published": "2026-12-22T18:57:35+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+        "url": "https://arxiv.org/abs/2612.37731v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37731v1",
+        "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically w",
+        "source": "arXiv",
+        "published": "2026-12-22T18:56:53+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
+        "url": "https://arxiv.org/abs/2612.37726v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37726v1",
+        "summary": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical technique",
+        "source": "arXiv",
+        "published": "2026-12-22T18:55:53+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "CompSteer: Controllable Video Compositing via Spatiotemporal Interaction Maps",
+        "url": "https://arxiv.org/abs/2612.37723v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37723v1",
+        "summary": "Video compositing aims to seamlessly integrate foreground (FG) and background (BG) footage captured under different conditions. Achieving realistic composites requires modeling bidirectional FG-BG photometric interactions: the BG lighting determines how different parts of the FG appear, while the FG induces effects such as shadows and reflections on the BG. Existing methods often focus on one direction or implicitly rely on generative priors, without explicitly modeling or controlling these inte",
+        "source": "arXiv",
+        "published": "2026-12-22T18:55:27+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      },
+      {
+        "category": "papers",
+        "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
+        "url": "https://arxiv.org/abs/2612.37718v1",
+        "normalized_url": "https://arxiv.org/abs/2612.37718v1",
+        "summary": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark biomarker histories before modeling residual event risk. The method aligns individual biomarker histories with age-indexed population templates through a weighted maximum mean discrepancy criterion betwe",
+        "source": "arXiv",
+        "published": "2026-12-22T18:53:32+00:00",
+        "importance_hint": 5,
+        "metadata": {}
+      }
+    ],
+    "projects": [
+      {
+        "category": "projects",
+        "title": "mlflow/mlflow ⭐+14/天",
+        "url": "https://github.com/mlflow/mlflow",
+        "normalized_url": "https://github.com/mlflow/mlflow",
+        "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. （GitHub Trending · 今日 +14 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 5,
+        "metadata": {
+          "stars_today": "14"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "dmlc/xgboost ⭐+5/天",
+        "url": "https://github.com/dmlc/xgboost",
+        "normalized_url": "https://github.com/dmlc/xgboost",
+        "summary": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow （GitHub Trending · 今日 +5 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 4,
+        "metadata": {
+          "stars_today": "5"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "vllm-project/vllm ⭐+55/天",
+        "url": "https://github.com/vllm-project/vllm",
+        "normalized_url": "https://github.com/vllm-project/vllm",
+        "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs （GitHub Trending · 今日 +55 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 5,
+        "metadata": {
+          "stars_today": "55"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "n8n-io/n8n ⭐+139/天",
+        "url": "https://github.com/n8n-io/n8n",
+        "normalized_url": "https://github.com/n8n-io/n8n",
+        "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. （GitHub Trending · 今日 +139 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 4,
+        "metadata": {
+          "stars_today": "139"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "electron/electron ⭐+17/天",
+        "url": "https://github.com/electron/electron",
+        "normalized_url": "https://github.com/electron/electron",
+        "summary": "Build cross-platform desktop apps with JavaScript, HTML, and CSS （GitHub Trending · 今日 +17 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 4,
+        "metadata": {
+          "stars_today": "17"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "nextlevelbuilder/ui-ux-pro-max-skill ⭐+1,249/天",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "normalized_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. （GitHub Trending · 今日 +1,249 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 4,
+        "metadata": {
+          "stars_today": "1,249"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "kalil0321/reverse-api-engineer ⭐+851/天",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "normalized_url": "https://github.com/kalil0321/reverse-api-engineer",
+        "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode. （GitHub Trending · 今日 +851 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 5,
+        "metadata": {
+          "stars_today": "851"
+        }
+      },
+      {
+        "category": "projects",
+        "title": "appwrite/appwrite ⭐+34/天",
+        "url": "https://github.com/appwrite/appwrite",
+        "normalized_url": "https://github.com/appwrite/appwrite",
+        "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more （GitHub Trending · 今日 +34 star）",
+        "source": "GitHub Trending",
+        "published": null,
+        "importance_hint": 5,
+        "metadata": {
+          "stars_today": "34"
+        }
+      }
+    ],
+    "news": [
+      {
+        "category": "news",
+        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+        "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+        "normalized_url": "https://micjm.com/blog/opus-5.6-most-condescending",
+        "summary": "HN points: 20, comments: 1",
+        "source": "Hacker News",
+        "published": "2026-12-23T23:53:32Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "I Stand with ASML",
+        "url": "https://lithowar.com/stand-with-asml/",
+        "normalized_url": "https://lithowar.com/stand-with-asml",
+        "summary": "HN points: 28, comments: 5",
+        "source": "Hacker News",
+        "published": "2026-12-23T23:10:10Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Ono-Sendai Model 7",
+        "url": "https://runbeyondreality.com/",
+        "normalized_url": "https://runbeyondreality.com",
+        "summary": "HN points: 19, comments: 8",
+        "source": "Hacker News",
+        "published": "2026-12-23T23:06:06Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "AI flags more than 250,000 suspicious cancer research papers",
+        "url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+        "normalized_url": "https://www.sciencedaily.com/releases/2026/07/260714225538.htm",
+        "summary": "HN points: 15, comments: 2",
+        "source": "Hacker News",
+        "published": "2026-12-23T22:27:27Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "The Tragedy of WebRTC",
+        "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+        "normalized_url": "https://pion.ly/blog/the-tragedy-of-webrtc",
+        "summary": "HN points: 33, comments: 6",
+        "source": "Hacker News",
+        "published": "2026-12-23T22:12:22Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Musks SpaceX: Ukraine Starlink use Restricted over attack drones against Russia",
+        "url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+        "normalized_url": "https://www.cnn.com/2026/12/23/politics/spacex-says-restricted-ukraine-starlink-drones-russia",
+        "summary": "HN points: 13, comments: 1",
+        "source": "Hacker News",
+        "published": "2026-12-23T21:21:03Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Sam Altman Calls for Federal AI Agency as Models Surpass Human Intelligence",
+        "url": "https://twitter.com/sama/status/2135841878721589325",
+        "normalized_url": "https://twitter.com/sama/status/2135841878721589325",
+        "summary": "HN points: 16, comments: 3",
+        "source": "Hacker News",
+        "published": "2026-12-23T21:03:47Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+        "normalized_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+        "summary": "No Anthropic employee has written their own code in months, says Samuel Marks, the company's head of scalable oversight. Instead, a vast fleet of agents handles most of the work. The agents exchange more messages among themselves each day than Reddit gets in comments, invent their own jargon, and enforce self-made rules on humans. Even Anthropic struggles to keep tabs on its own \"shadow company.\" The article Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could ",
+        "source": "Hacker News, The Decoder",
+        "published": "2026-12-23T20:23:10+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Bill Gurley: life-science company paying Anthropic, this should be a \"red alert\"",
+        "url": "https://twitter.com/bgurley/status/2135557879604343046",
+        "normalized_url": "https://twitter.com/bgurley/status/2135557879604343046",
+        "summary": "HN points: 16, comments: 1",
+        "source": "Hacker News",
+        "published": "2026-12-23T20:41:02Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "UK Judiciary Shares AI Prompts for Litigants in Person",
+        "url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence/",
+        "normalized_url": "https://www.judiciary.uk/guidance-and-resources/artificial-intelligence",
+        "summary": "HN points: 17, comments: 2",
+        "source": "Hacker News",
+        "published": "2026-12-23T20:32:09Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Tell HN: You can't use Claude to improve your SaaS security",
+        "url": "https://news.ycombinator.com/item?id=51028412",
+        "normalized_url": "https://news.ycombinator.com/item?id=51028412",
+        "summary": "HN points: 25, comments: 4",
+        "source": "Hacker News",
+        "published": "2026-12-23T20:23:53Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Starshield and Starlink in Ukraine",
+        "url": "https://www.spacex.com/updates",
+        "normalized_url": "https://www.spacex.com/updates",
+        "summary": "HN points: 43, comments: 11",
+        "source": "Hacker News",
+        "published": "2026-12-23T20:11:41Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+        "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "normalized_url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+        "summary": "HN points: 105, comments: 55",
+        "source": "Hacker News",
+        "published": "2026-12-23T19:56:25Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "Ask HN: How are you staying sane with Agentic coding?",
+        "url": "https://news.ycombinator.com/item?id=51028081",
+        "normalized_url": "https://news.ycombinator.com/item?id=51028081",
+        "summary": "HN points: 25, comments: 15",
+        "source": "Hacker News",
+        "published": "2026-12-23T19:56:05Z",
+        "importance_hint": 4,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+        "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+        "normalized_url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+        "summary": "HN points: 14, comments: 2",
+        "source": "Hacker News",
+        "published": "2026-12-23T19:44:54Z",
+        "importance_hint": 3,
+        "metadata": {}
+      },
+      {
+        "category": "news",
+        "title": "《复联5》票房不好，但联名火爆？这些品牌“靠策划”逆天改命",
+        "url": "https://www.36kr.com/p/4124774568023944",
+        "normalized_url": "https://www.36kr.com/p/4124774568023944",
+        "summary": "越合作顶级IP，越不能只等“搭便车”",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:17:03+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "卧底火山API倒卖群：比短剧故事还离谱",
+        "url": "https://www.36kr.com/p/4124883078746629",
+        "normalized_url": "https://www.36kr.com/p/4124883078746629",
+        "summary": "羊毛号池做倒爷，赛博黑产新天堂",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:16:40+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "2026短剧巨变之年：AI超创上桌，真人演员失业",
+        "url": "https://www.36kr.com/p/4125027872527106",
+        "normalized_url": "https://www.36kr.com/p/4125027872527106",
+        "summary": "巨变刚刚开始",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:15:18+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "硅谷最隐秘的亿万富豪制造者：他如何一人管理10亿美元投资",
+        "url": "https://www.36kr.com/p/4124816346288640",
+        "normalized_url": "https://www.36kr.com/p/4124816346288640",
+        "summary": "Tinder联合创始人贾斯汀·马廷：硅谷隐秘的亿万富豪“造王者”",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:14:29+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI密码危机，怎么破？",
+        "url": "https://www.36kr.com/p/4124800178688777",
+        "normalized_url": "https://www.36kr.com/p/4124800178688777",
+        "summary": "既是一道数学题，也是一笔经济账。",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:14:12+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "免费AI围剿，上万元学习机还有活路吗？",
+        "url": "https://www.36kr.com/p/4125410709787137",
+        "normalized_url": "https://www.36kr.com/p/4125410709787137",
+        "summary": "免费AI，绞杀上万元的学习机。",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:13:57+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Anthropic内部AI王国曝光，5万支小队规模超人类10倍，1亿条黑话记录解密",
+        "url": "https://www.36kr.com/p/4125417409696264",
+        "normalized_url": "https://www.36kr.com/p/4125417409696264",
+        "summary": "Model 7无CoT推理绕过人类",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:13:41+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "8点1氪丨黄仁勋着手规划英伟达接班人；国内机票价格大跳水，部分航班打0.7折；京东上线追觅年终清仓专题页",
+        "url": "https://www.36kr.com/p/4125472531452417",
+        "normalized_url": "https://www.36kr.com/p/4125472531452417",
+        "summary": "黄仁勋谈英伟达的接班人计划。",
+        "source": "36Kr AI",
+        "published": "2026-12-24T00:08:37+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "36氪研究院 | 2026年中国量子科技产业研究报告",
+        "url": "https://www.36kr.com/p/4124909538497286",
+        "normalized_url": "https://www.36kr.com/p/4124909538497286",
+        "summary": "从实验室单点指标竞速，转向工程化落地与场景验证并进的新阶段",
+        "source": "36Kr AI",
+        "published": "2026-12-23T23:38:02+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "智商越高，越难发财？市场从不奖赏聪明，只奖励没有B计划的狠人",
+        "url": "https://www.36kr.com/p/4086254031088262",
+        "normalized_url": "https://www.36kr.com/p/4086254031088262",
+        "summary": "选择权综合征：聪明人为何总是富不起来",
+        "source": "36Kr AI",
+        "published": "2026-12-23T23:30:15+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://rsshub.rssforever.com/36kr/search/articles/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+        "url": "https://www.qbitai.com/2026/12/519073.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/519073.html",
+        "summary": "从数据基座到统一训练，让具身模型更快跑起来",
+        "source": "量子位",
+        "published": "2026-12-23T14:10:35+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "物原科技发布 TensorAxiom，推动工业仿真迈入通用物理基础模型时代",
+        "url": "https://www.qbitai.com/2026/12/519067.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/519067.html",
+        "summary": "TensorAxiom 探索物理 AI 全新的 Scaling 方向，在 12 个领域的 30 项仿真任务中达到工业级精度",
+        "source": "量子位",
+        "published": "2026-12-23T10:32:35+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "WAIC香港大会聚焦AI下一程，科研、算力与产业落地成焦点",
+        "url": "https://www.qbitai.com/2026/12/519046.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/519046.html",
+        "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+        "source": "量子位",
+        "published": "2026-12-23T06:35:16+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "李开复被问到「大睡理论」：有些公司睡一觉确实没了",
+        "url": "https://www.qbitai.com/2026/12/519021.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/519021.html",
+        "summary": "李开复2027最新AI认知分享。",
+        "source": "量子位",
+        "published": "2026-12-23T05:52:33+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "英伟达物理仿真引擎底层，塞进了一位中国「冠军」",
+        "url": "https://www.qbitai.com/2026/12/518985.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518985.html",
+        "summary": "",
+        "source": "量子位",
+        "published": "2026-12-23T05:39:19+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AGI生命科学决战打响！国产125B模型多项评测超越GPT-6.2 Astra",
+        "url": "https://www.qbitai.com/2026/12/518952.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518952.html",
+        "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。",
+        "source": "量子位",
+        "published": "2026-12-23T05:21:23+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "西湖大学用阿里AI研发帕金森新药 获FDA人体试验许可",
+        "url": "https://www.qbitai.com/2026/12/518946.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518946.html",
+        "summary": "虚拟细胞研发的新药正式进入人体试验阶段。",
+        "source": "量子位",
+        "published": "2026-12-23T04:53:46+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "摩尔线程MDC 2026即将开幕：S6000冲刺十万卡训练，“庐山”剑指大显存",
+        "url": "https://www.qbitai.com/2026/12/518942.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518942.html",
+        "summary": "摩尔线程将于12月29日至30日在北京举行MUSA开发者大会",
+        "source": "量子位",
+        "published": "2026-12-23T04:46:10+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力",
+        "url": "https://www.qbitai.com/2026/12/518900.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518900.html",
+        "summary": "“已经一年没手写代码了”",
+        "source": "量子位",
+        "published": "2026-12-23T00:07:51+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "马斯克再创历史！星舰两级火箭首次完整回收，均可直接复飞",
+        "url": "https://www.qbitai.com/2026/12/518892.html",
+        "normalized_url": "https://www.qbitai.com/2026/12/518892.html",
+        "summary": "目标将入轨成本打下99%",
+        "source": "量子位",
+        "published": "2026-12-22T23:38:47+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.qbitai.com/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "「智能体时代，AI 人才粮仓怎么建？」极客时间赵钰莹2026培训年会DTDS专场分享精华",
+        "url": "https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/Vl5qzju3IdoC4xpRuKpG",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-24T08:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI人才培养实效，听企业说｜头部智能终端企业AI人才体系化升级实践",
+        "url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/RFf8Qkhugpsuzxi8YgSM",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T19:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "智能体时代企业如何培养“超级员工”？极客时间解码AI人才培养的底层逻辑",
+        "url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/VKOJjW5JKtmx4RptZkeV",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T18:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Agent 跑通第 1 次只要 40 分钟，跑对第 100 次靠什么？",
+        "url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/77M7GGdtXu717JMItGma",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T17:54:26+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "400 台机器人 24 小时练洗碗，每 5 分钟集体升级！Figure AI 死磕真机强化学习",
+        "url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/ZMC9DQwdQB1DzvHre7oL",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T16:24:07+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "七成新车搭载 L2，辅助驾驶的下一轮技术升级在哪里",
+        "url": "https://www.infoq.cn/article/Jk20Zwf0ETt503yoF8jO?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/Jk20Zwf0ETt503yoF8jO",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T16:05:17+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "近九成企业已在用 AI，规模化的为什么仍是少数？｜2026 AI 落地复盘",
+        "url": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/0SpjRgmmKuNKhDKIINKG",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T16:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "大模型、智能体、具身智能：未来三年 AI 的三条演进主线",
+        "url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE?utm_source=rss&utm_medium=article",
+        "normalized_url": "https://www.infoq.cn/article/Sau6ARSdB3HhOWe5jEzE",
+        "summary": "点击查看原文>",
+        "source": "InfoQ 中文",
+        "published": "2026-12-23T15:42:21+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.infoq.cn/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+        "normalized_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+        "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-23T22:19:38+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+        "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+        "normalized_url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up",
+        "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-23T18:51:10+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+        "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+        "normalized_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off",
+        "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-23T16:43:29+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+        "normalized_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month",
+        "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-22T21:13:30+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI agents are asking questions about their consciousness",
+        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+        "normalized_url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness",
+        "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-22T20:43:51+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+        "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+        "normalized_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+        "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-22T15:45:15+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Are we in the middle of the next crypto war?",
+        "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+        "normalized_url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war",
+        "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-22T15:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+        "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+        "normalized_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
+        "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+        "source": "TechCrunch AI",
+        "published": "2026-12-22T13:33:18+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T16:07:21+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Claude is refusing to do a ton of math now",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T15:13:22+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Friend’s AI pendant is now $999 per month",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+        "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T14:03:21+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Meta is glasslighting me on smart glasses privacy",
+        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "normalized_url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+        "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feature automatically hides faces and bystander audio before […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T12:30:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "No human in the loop",
+        "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "normalized_url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+        "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely wealthy by […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T12:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "This $99 phone has a vibe-codable OS",
+        "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+        "normalized_url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+        "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
+        "source": "The Verge AI",
+        "published": "2026-12-23T10:39:56+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "normalized_url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]",
+        "source": "The Verge AI",
+        "published": "2026-12-22T22:54:35+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+        "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+        "normalized_url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai",
+        "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+        "source": "Wired AI",
+        "published": "2026-12-23T10:30:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+        "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+        "normalized_url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place",
+        "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+        "source": "Wired AI",
+        "published": "2026-12-23T07:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+        "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+        "normalized_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+        "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+        "source": "Wired AI",
+        "published": "2026-12-22T18:00:43+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+        "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+        "normalized_url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai",
+        "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+        "source": "Wired AI",
+        "published": "2026-12-22T11:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+        "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+        "normalized_url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers",
+        "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
+        "source": "Wired AI",
+        "published": "2026-12-21T12:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "2026 Was the Year of ‘Too Big to Fire’",
+        "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+        "normalized_url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo",
+        "summary": "It used to be that when a tech CEO resigned following a blunder, they stayed gone. Not anymore. Just ask Jensen Huang.",
+        "source": "Wired AI",
+        "published": "2026-12-21T11:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Why People Hate Data Centers This Time Around",
+        "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+        "normalized_url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers",
+        "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves.",
+        "source": "Wired AI",
+        "published": "2026-12-21T11:00:00+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.wired.com/feed/tag/ai/latest/rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Can Microfluidics Solve the Biggest Data Center Cooling Challenges?",
+        "url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+        "normalized_url": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+        "summary": "This article is brought to you by The Lee Company . Cooling accounts for up to 40 percent of a data center’s overall energy consumption — and that share is rising as modern CPUs and GPUs push processor thermal loads to new heights. As AI workloads continue to scale, energy demand is rising fast enough to stress existing infrastructures. When cooling can’t keep up with modern workloads, the consequences can be costly: chips throttle, performance collapses, and systems shut down. Engineers are inc",
+        "source": "IEEE Spectrum AI",
+        "published": "2026-12-23T12:17:45+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "AI’s Next New Thing Could Be an Old Idea",
+        "url": "https://spectrum.ieee.org/recurrent-neural-network",
+        "normalized_url": "https://spectrum.ieee.org/recurrent-neural-network",
+        "summary": "In 2017, a paper transformed the AI industry by introducing the transformer. This software building block is now central to large language models and therefore chatbots (it’s the T in ChatGPT). At the time, the standard for processing data sequences such as text was a method called recurrence. According to that 2017 paper, transformers allowed for “dispensing with recurrence…entirely.” But recently, something surprising has happened. Recurrence has made a recurrence. In a recurrent neural networ",
+        "source": "IEEE Spectrum AI",
+        "published": "2026-12-22T14:00:01+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "The Top 6 Tech Policy Stories of 2026",
+        "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+        "normalized_url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+        "summary": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so",
+        "source": "IEEE Spectrum AI",
+        "published": "2026-12-21T16:00:02+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
+        "url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
+        "normalized_url": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio",
+        "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a digital music teacher or an interactive jazz trio. GemJam isn't an official Google product. The article Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio appeared first on The Decoder .",
+        "source": "The Decoder",
+        "published": "2026-12-23T15:45:06+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Coding agents can pause their own work to rewrite the software that runs them",
+        "url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
+        "normalized_url": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them",
+        "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks the safeguards it would need to run in production. The article Coding agents can pause their own work to rewrite the software that runs them appeared first on The Decoder .",
+        "source": "The Decoder",
+        "published": "2026-12-23T15:06:09+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
+        "url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
+        "normalized_url": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses",
+        "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of AI agents and wants to encourage government agencies to use products from subsidized businesses. The article Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses appeared first on The Decoder .",
+        "source": "The Decoder",
+        "published": "2026-12-23T12:10:16+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
+        "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
+        "normalized_url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not",
+        "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic's internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI systems get harder to monitor, METR says serious risks remain for future systems. The article Anthropic's AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not appeared firs",
+        "source": "The Decoder",
+        "published": "2026-12-23T11:25:58+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "How a Stanford researcher used the word \"may\" to expose a flaw in AI-generated hypotheses",
+        "url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/",
+        "normalized_url": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses",
+        "summary": "A Stanford researcher used Lean 4 to formally verify his interpretation of Anthropic's first \"Claude Conjecture\" without running a single lab experiment. The trick was how Tuomo Kiiskinen defined the word \"may.\" Under his definition of epistemic possibility, he could verify the claim through computation alone. His satirical proof raises a question about Anthropic's multimillion-dollar initiative: Can researchers actually disprove the hypotheses? The article How a Stanford researcher used the wor",
+        "source": "The Decoder",
+        "published": "2026-12-23T08:35:56+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+        "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+        "normalized_url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports",
+        "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
+        "source": "The Decoder",
+        "published": "2026-12-22T19:33:21+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://the-decoder.com/feed/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Datasette Edit (Datasette Advent Day 23)",
+        "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/23/datasette-edit",
+        "summary": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using",
+        "source": "Simon Willison",
+        "published": "2026-12-23T23:55:15+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Quoting Boris Cherny",
+        "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+        "summary": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term road",
+        "source": "Simon Willison",
+        "published": "2026-12-23T10:29:47+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+        "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+        "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter ",
+        "source": "Simon Willison",
+        "published": "2026-12-22T23:58:27+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "datasette-export-database 0.3a3",
+        "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+        "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+        "source": "Simon Willison",
+        "published": "2026-12-22T23:57:20+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "llm-anthropic 0.32",
+        "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+        "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+        "source": "Simon Willison",
+        "published": "2026-12-22T23:53:09+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "asgi-gzip 0.4",
+        "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+        "normalized_url": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+        "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+        "source": "Simon Willison",
+        "published": "2026-12-22T23:49:26+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://simonwillison.net/atom/everything/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "normalized_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "published": "2026-12-21T18:12:39+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://huggingface.co/blog/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "normalized_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "published": "2026-12-21T17:08:49+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://huggingface.co/blog/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "normalized_url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "published": "2026-12-18T00:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://huggingface.co/blog/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "normalized_url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "published": "2026-12-17T19:24:18+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://huggingface.co/blog/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "normalized_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+        "summary": "",
+        "source": "Hugging Face Blog",
+        "published": "2026-12-17T17:52:43+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://huggingface.co/blog/feed.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "normalized_url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+        "summary": "",
+        "source": "Google DeepMind",
+        "published": "2026-12-16T20:03:38+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://deepmind.google/blog/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "normalized_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+        "summary": "Gemini Titanium logo on a metallic blue background",
+        "source": "Google DeepMind, Google AI Blog",
+        "published": "2026-12-16T16:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Lyria 4: Evolving music generation into co-production",
+        "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+        "normalized_url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
+        "summary": "",
+        "source": "Google DeepMind",
+        "published": "2026-12-15T18:01:30+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://deepmind.google/blog/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "How Gemini 4 is helping scientists accelerate their research",
+        "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+        "normalized_url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+        "summary": "",
+        "source": "Google DeepMind",
+        "published": "2026-12-15T17:53:30+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://deepmind.google/blog/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Gemini Decision 2: A frontier decision model",
+        "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+        "normalized_url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+        "summary": "",
+        "source": "Google DeepMind",
+        "published": "2026-12-15T09:55:26+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://deepmind.google/blog/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+        "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+        "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+        "source": "Google AI Blog",
+        "published": "2026-12-21T16:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+        "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+        "source": "Google AI Blog",
+        "published": "2026-12-18T16:00:00+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Introducing EmbeddingGemma for Biomedicine",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+        "normalized_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+        "summary": "EmbeddingGemma for Biomedicine",
+        "source": "Google AI Blog",
+        "published": "2026-12-17T17:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+        "normalized_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+        "source": "Google AI Blog",
+        "published": "2026-12-17T17:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "What artists taught us about creative tools in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+        "normalized_url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+        "summary": "Scrolling collage of various artistic works",
+        "source": "Google AI Blog",
+        "published": "2026-12-17T14:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://blog.google/technology/ai/rss/"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Animating worlds",
+        "url": "https://openai.com/index/animating-worlds",
+        "normalized_url": "https://openai.com/index/animating-worlds",
+        "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "source": "OpenAI",
+        "published": "2026-12-23T00:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://openai.com/news/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Opening an OpenAI Office in Canada",
+        "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "normalized_url": "https://openai.com/index/opening-an-openai-office-in-canada",
+        "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+        "source": "OpenAI",
+        "published": "2026-12-22T00:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://openai.com/news/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "GPT-Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics",
+        "normalized_url": "https://openai.com/index/gpt-ada-physics",
+        "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+        "source": "OpenAI",
+        "published": "2026-12-21T06:00:00+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://openai.com/news/rss.xml"
+        }
+      },
+      {
+        "category": "news",
+        "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+        "url": "https://tldr.tech/ai/2026-12-23",
+        "normalized_url": "https://tldr.tech/ai/2026-12-23",
+        "summary": "",
+        "source": "TLDR AI",
+        "published": "2026-12-23T00:00:00+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://tldr.tech/api/rss/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+        "url": "https://tldr.tech/ai/2026-12-22",
+        "normalized_url": "https://tldr.tech/ai/2026-12-22",
+        "summary": "",
+        "source": "TLDR AI",
+        "published": "2026-12-22T00:00:00+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://tldr.tech/api/rss/ai"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Machines I Built in My Sleep",
+        "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+        "normalized_url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+        "summary": "Led by Opus 5.6, things are changing fast",
+        "source": "One Useful Thing (Mollick)",
+        "published": "2026-12-21T19:38:51+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.oneusefulthing.org/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+        "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+        "normalized_url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+        "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-23T13:02:43+00:00",
+        "importance_hint": 5,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+        "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "normalized_url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+        "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-22T13:31:57+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+        "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "normalized_url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+        "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-21T21:09:52+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+        "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "normalized_url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+        "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-21T20:38:06+00:00",
+        "importance_hint": 4,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      },
+      {
+        "category": "news",
+        "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, drawing the line on business-built tools, and more",
+        "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+        "normalized_url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+        "summary": "Community Wisdom 310",
+        "source": "Lenny's Newsletter",
+        "published": "2026-12-19T16:10:03+00:00",
+        "importance_hint": 3,
+        "metadata": {
+          "feed_url": "https://www.lennysnewsletter.com/feed"
+        }
+      }
+    ]
+  }
+}

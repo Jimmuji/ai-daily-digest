@@ -384,6 +384,7 @@ RSS_SOURCES = [
 
     # ── AI 垂直媒体 / 个人博客（模型与研究发布的第一落点）────────────────────
     ("https://the-decoder.com/feed/",                                "The Decoder",   12, 3),
+    ("https://earlylore.com/rss.xml",                              "EarlyLore",      2, 3),
     ("https://www.marktechpost.com/feed/",                           "MarkTechPost",  12, 3),
     ("https://simonwillison.net/atom/everything/",                   "Simon Willison", 8, 4),
 

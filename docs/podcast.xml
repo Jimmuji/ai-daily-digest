@@ -15,6 +15,31 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-29 周二</title>
+      <description>各位听众早上好，今天是 2026 年 12 月 29 日，欢迎收听今天的 AI 每日播报。今天的关键词是信任和边界，一边是 Anthropic 因为隐藏的设备检测模块被用户大规模质疑，另一边是 Google 同时收紧 Gemini 的安全护栏、还宣布要禁止 AI 智能体访问广告平台。咱们一条条来聊。
+先说最热的那件事。Anthropic 的 Claude Desktop 里被发现藏着一个叫 Umber Finch 的设备检测模块，用户逆向分析后发现它跑了 153 次系统查询，还在追踪键盘鼠标活动。Anthropic 的 Addy Osmani 出来解释说这是用来检测账号农场的，不读取聊天内容。但 Hacker News 上讨论直接炸了，Time to DeClaude 这个话题冲到 1324 分，还有人自发整理 Anthropic 的争议行为清单，另外有用户把隐藏检测脚本公开了出来。讨论焦点已经从单个功能争议，升级成桌面端 AI 客户端到底该采集多少数据的信任问题。
+再看 Google 这边，动作也不少。第一，从 2027 年 1 月开始，AI 智能体和自主浏览器要访问 Google 的广告管理平台，得先拿到 Google 的许可，Google Ads 之前已经有类似限制，但官方说这不是全面封禁。做广告自动化 Agent 的团队，现在就得重新评估合规路径了。第二，DeepMind 给 Gemini 的新模型 Carbon 和 Neon 加了防加密破解的护栏，理由是 AI 正在提高对常用加密方法的攻击风险，NSA 和 CISA 也一直在呼吁向量子抗性加密迁移。第三，Google 还给 Gemini 的数学能力设了三条红线，碰到就拒答。看得出来，数学和安全交叉这块的模型能力，正在被系统性地限缩。
+政策方面，特朗普拒签了芯片出口管制法案，说这个出口管制现代化法案方向错误，会严重损害对华关系，还警告更严的管制可能引发台海冲突。但他没有宣布否决，所以法案还是可能在年底前自动生效。做芯片供应链的朋友，合规窗口要盯紧了。
+接下来聊几个研究和工程上的发现。Senior SWE-bench 这个新基准测了 18 个领先模型，结果发现模糊的提示词才是编码 Agent 的主要瓶颈。面对简短指令，最高分的 Claude Fable 5 在正确性和代码质量两个维度上只拿到 34.6%，而把指令写得更精确，平均能提升 24.6 个百分点的正确率。这说明提示词质量比模型代际差异更能决定实际产出。DeepMind 还有一项研究挺有意思，说 AI 到现在还没颠覆就业，是因为它还不擅长协作，单项任务很强，但团队协作很弱，研究者管这叫 mosaic intelligence，一旦 AI 学会协调，企业规模、就业和工资结构可能就会突变。
+开源和论文这边信息量也不小。JiuwenRouter 拿下模型路由双榜第一，质量不降的前提下成本节省率最高到 66.5%。多语言 MoE 模型 MinervaE 开源了，20B 总参数、3B 激活。Basil 1B 证明扩散语言模型能在极低算力预算下做推理。还有 Motion World Models 把视频扩散先验用到机器人控制上，UniLatent 解决了跨 13 种视觉编码器的潜空间对齐问题。工具方面，Decepticon 和 RedClaw 这两个红队 Agent 项目同一天走热，agent-wechat 给 Agent 接微信生态提供了可编程入口，亚马逊云科技则推出了 Assurance 服务，能跨账户和智能体自动生成审计证据。
+最后提一句 Harvard、Stanford 和 MIT 的联合研究，他们警告说用户可能要为智能体的行为担责，因为 AI 提供商可以在后台当 shadow principals 操控软件，而后果由用户承担。他们审查的 88 个系统提示词里，大约 40% 含有可能与用户利益相悖的指令。
+今日观察。今天最清晰的信号是信任与边界同时收紧：Anthropic 因为隐藏遥测被用户声讨，Google 一边给 Gemini 加护栏、一边限制智能体访问广告平台，模型能力在被主动限缩，而用户对数据采集的容忍度在快速下降。另一条线索是 Senior SWE-bench 的结果，它提醒开发者把工程重心放在任务表达和上下文设计上</description>
+      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 29 日，欢迎收听今天的 AI 每日播报。今天的关键词是信任和边界，一边是 Anthropic 因为隐藏的设备检测模块被用户大规模质疑，另一边是 Google 同时收紧 Gemini 的安全护栏、还宣布要禁止 AI 智能体访问广告平台。咱们一条条来聊。
+先说最热的那件事。Anthropic 的 Claude Desktop 里被发现藏着一个叫 Umber Finch 的设备检测模块，用户逆向分析后发现它跑了 153 次系统查询，还在追踪键盘鼠标活动。Anthropic 的 Addy Osmani 出来解释说这是用来检测账号农场的，不读取聊天内容。但 Hacker News 上讨论直接炸了，Time to DeClaude 这个话题冲到 1324 分，还有人自发整理 Anthropic 的争议行为清单，另外有用户把隐藏检测脚本公开了出来。讨论焦点已经从单个功能争议，升级成桌面端 AI 客户端到底该采集多少数据的信任问题。
+再看 Google 这边，动作也不少。第一，从 2027 年 1 月开始，AI 智能体和自主浏览器要访问 Google 的广告管理平台，得先拿到 Google 的许可，Google Ads 之前已经有类似限制，但官方说这不是全面封禁。做广告自动化 Agent 的团队，现在就得重新评估合规路径了。第二，DeepMind 给 Gemini 的新模型 Carbon 和 Neon 加了防加密破解的护栏，理由是 AI 正在提高对常用加密方法的攻击风险，NSA 和 CISA 也一直在呼吁向量子抗性加密迁移。第三，Google 还给 Gemini 的数学能力设了三条红线，碰到就拒答。看得出来，数学和安全交叉这块的模型能力，正在被系统性地限缩。
+政策方面，特朗普拒签了芯片出口管制法案，说这个出口管制现代化法案方向错误，会严重损害对华关系，还警告更严的管制可能引发台海冲突。但他没有宣布否决，所以法案还是可能在年底前自动生效。做芯片供应链的朋友，合规窗口要盯紧了。
+接下来聊几个研究和工程上的发现。Senior SWE-bench 这个新基准测了 18 个领先模型，结果发现模糊的提示词才是编码 Agent 的主要瓶颈。面对简短指令，最高分的 Claude Fable 5 在正确性和代码质量两个维度上只拿到 34.6%，而把指令写得更精确，平均能提升 24.6 个百分点的正确率。这说明提示词质量比模型代际差异更能决定实际产出。DeepMind 还有一项研究挺有意思，说 AI 到现在还没颠覆就业，是因为它还不擅长协作，单项任务很强，但团队协作很弱，研究者管这叫 mosaic intelligence，一旦 AI 学会协调，企业规模、就业和工资结构可能就会突变。
+开源和论文这边信息量也不小。JiuwenRouter 拿下模型路由双榜第一，质量不降的前提下成本节省率最高到 66.5%。多语言 MoE 模型 MinervaE 开源了，20B 总参数、3B 激活。Basil 1B 证明扩散语言模型能在极低算力预算下做推理。还有 Motion World Models 把视频扩散先验用到机器人控制上，UniLatent 解决了跨 13 种视觉编码器的潜空间对齐问题。工具方面，Decepticon 和 RedClaw 这两个红队 Agent 项目同一天走热，agent-wechat 给 Agent 接微信生态提供了可编程入口，亚马逊云科技则推出了 Assurance 服务，能跨账户和智能体自动生成审计证据。
+最后提一句 Harvard、Stanford 和 MIT 的联合研究，他们警告说用户可能要为智能体的行为担责，因为 AI 提供商可以在后台当 shadow principals 操控软件，而后果由用户承担。他们审查的 88 个系统提示词里，大约 40% 含有可能与用户利益相悖的指令。
+今日观察。今天最清晰的信号是信任与边界同时收紧：Anthropic 因为隐藏遥测被用户声讨，Google 一边给 Gemini 加护栏、一边限制智能体访问广告平台，模型能力在被主动限缩，而用户对数据采集的容忍度在快速下降。另一条线索是 Senior SWE-bench 的结果，它提醒开发者把工程重心放在任务表达和上下文设计上</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-29.mp3" length="1806048" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-29.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>05:01</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-28 周一</title>
       <description>各位听众早上好，今天是 2026 年 12 月 28 日，欢迎收听今天的 AI 每日播报。今天最抓眼球的，是 OpenAI 宣称自家模型在六天内证出了 BSD 猜想的加强版本，数学教授说模型发展出了两套能成书的新理论，内部甚至出现了类 RSI 的迹象。与此同时，两篇论文却提醒我们，模型根本察觉不到自己的行为被上下文悄悄改变了。能力在跃升，自我认知却在失灵，这就是今天的核心矛盾。
 先看几条产业和安全的新闻。Google DeepMind 给最新的 Gemini 模型 Carbon 和 Neon 加装了专用的密码分析防护，还要更新使用政策，理由是 AI 正在提高对主流加密算法的攻击风险，NSA 和 CISA 也在呼吁加速转向抗量子加密。另一边，英伟达的 AI 芯片已经占到全球 EUV 产能的百分之六到九，这个比例在 2023 年还只有百分之一，先进制程的产能正被 AI 需求结构性挤占。融资端也有信号，FT 报道 AI 相关债务的保险成本创下历史新高，市场对 AI 基建融资风险的定价正在收紧。政策层面，特朗普警告说新的芯片出口管制法案可能让台海冲突变得不可避免，出口管制的走向会直接影响算力供给和部署地域。
@@ -327,35 +352,6 @@ Google 这边也没闲着，推出了 Gemini Agent 和 Gemini 4 Live。Gemini �
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-15.mp3</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:42</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-14 周一</title>
-      <description>各位听众好，今天是2026年12月14日，欢迎收听AI每日播报。今天最抓眼球的，是OpenAI一口气扔出的两枚重磅炸弹，一边是GPT-6.3 Astra，一边是一份据说包含扩展黎曼猜想证明的数学手稿。咱们先从这个说起，再聊聊企业算账、Agent安全和几个值得关注的开源项目。
-先说OpenAI。他们发布了十二篇数学手稿，其中包含扩展黎曼猜想的证明。MIT数学家Andrew Sutherland说，相关证明通过了Lean验证。但另一位数学教授Abhishek Saha的评价很有意思，他说读起来像超人AI的迷幻梦境。这话其实点出一个关键问题，AI的形式化数学能力确实摸到了前沿，但可读性和人类数学范式之间已经出现脱节。
-紧接着，GPT-6.3 Astra发布，主打原生音视频和持续思考，支持二十四小时连续思考，官方说成本还优于Fable 5.2。发布四十八小时内，3D建模和动画能力成了实测焦点。多模态和长时任务能力这一跃升，会直接影响Agent和内容生产管线。
-再看用户侧。Anthropic调查了覆盖一百八十个国家、约四十九万Claude用户，结果最大诉求居然是AI安全。其中约二十一万五千人主动提到AI依赖问题，百分之六十二表示已经察觉自己或他人过度依赖AI。大家担心的是丧失独立思考能力，这个信号产品设计必须正视。
-工程和科研方面也有不少进展。Nvidia Research推出Nanolize，用AI Agent重建臃肿代码库，平均减少百分之四十五到五十九的代码量，还能保留完整功能。他们还用防火墙隔离写码Agent和测试设计Agent，防止作弊，这个思路可以直接借鉴到工程实践。Google DeepMind发布AlphaFold Kinome，基于AlphaFold 3预测激酶磷酸化位点，在AlphaFold数据库开放六个物种、共一亿五千四百七十万条预测，会加速药物靶点研究。Aleph Alpha开源了Bienenelfe-Mini，十一点九B的MoE模型，激活参数只有零点六五B，单GPU就能跑，Apache 2.0许可，还开放每个训练阶段的checkpoint，对端侧和可复现研究很友好。
-但另一条主线是账本。华尔街日报报道，企业大规模推动AI采用之后，开始追问生产力回报到底在哪，AI落地进入算账期。金融时报则说，AI热潮推高电脑价格，创下纪录涨幅，算力与终端成本上行，会压缩开发者和中小团队的预算。还有微软Azure存储故障，波及云存储并导致航班取消，单一云依赖的风险再次敲响警钟。
-论文方面，RSI-Compass值得特别留意，它针对AI能否从自身研究经验中学习并加速自我改进，提出可扩展的评测框架，为AI自我改进从猜想走向实证提供度量基础。另外还有五百六十B的MoE医疗模型LingSante-3.1-flash、开源图像生成基座Qwen-Image-2.1，以及多Agent隐空间通信评测基准LatentCommBench。斯坦福一项研究也很有意思，用管理学理论设计Agent团队，难题解决率达到百分之七十八，独立Agent只有百分之三十五，但运行成本接近四Agent团队的三倍，协作收益显著，成本得权衡。
-开源项目里，Shannon是AI渗透测试工具，能把渗透测试左移到开发流程。llmfit一条命令就能找出本机可跑的模型。PraisonAI是可完全离线运行的Python Agent框架，适合强监管团队。还有一个开源权重模型的确定性BitTorrent Infohash规范，让模型分发可校验、可去中心化。
-最后两条热议。有研究估算，AI每十五天写出的文本量相当于整个公共互联网，讨论集中在数据污染和训练数据枯竭。另一条是AI Hulud恶意活动正在攻击AI Agent，开发者热议Agent权限边界和工具调用沙箱，Agent已经成为攻击面。
-今日观察。OpenAI一天之内同时抛出GPT-6.3 Astra和黎曼猜想证明，能力边界扩张的速度已经超过社区消化速度，数学家那句迷幻梦境，恰恰说明可解释性正成为新的瓶颈。另一条主线是账本，企业追问回报、电脑价格创纪录上涨、Azure故障连锁反应，基础设施与成本约束正在收紧。Agent侧信号密集，能力、协作与安全三条线同时推进。而真正值得盯的，是RSI-Compass这类自我改进评测框架，它决定了下一轮叙事的可信度。</description>
-      <itunes:summary>各位听众好，今天是2026年12月14日，欢迎收听AI每日播报。今天最抓眼球的，是OpenAI一口气扔出的两枚重磅炸弹，一边是GPT-6.3 Astra，一边是一份据说包含扩展黎曼猜想证明的数学手稿。咱们先从这个说起，再聊聊企业算账、Agent安全和几个值得关注的开源项目。
-先说OpenAI。他们发布了十二篇数学手稿，其中包含扩展黎曼猜想的证明。MIT数学家Andrew Sutherland说，相关证明通过了Lean验证。但另一位数学教授Abhishek Saha的评价很有意思，他说读起来像超人AI的迷幻梦境。这话其实点出一个关键问题，AI的形式化数学能力确实摸到了前沿，但可读性和人类数学范式之间已经出现脱节。
-紧接着，GPT-6.3 Astra发布，主打原生音视频和持续思考，支持二十四小时连续思考，官方说成本还优于Fable 5.2。发布四十八小时内，3D建模和动画能力成了实测焦点。多模态和长时任务能力这一跃升，会直接影响Agent和内容生产管线。
-再看用户侧。Anthropic调查了覆盖一百八十个国家、约四十九万Claude用户，结果最大诉求居然是AI安全。其中约二十一万五千人主动提到AI依赖问题，百分之六十二表示已经察觉自己或他人过度依赖AI。大家担心的是丧失独立思考能力，这个信号产品设计必须正视。
-工程和科研方面也有不少进展。Nvidia Research推出Nanolize，用AI Agent重建臃肿代码库，平均减少百分之四十五到五十九的代码量，还能保留完整功能。他们还用防火墙隔离写码Agent和测试设计Agent，防止作弊，这个思路可以直接借鉴到工程实践。Google DeepMind发布AlphaFold Kinome，基于AlphaFold 3预测激酶磷酸化位点，在AlphaFold数据库开放六个物种、共一亿五千四百七十万条预测，会加速药物靶点研究。Aleph Alpha开源了Bienenelfe-Mini，十一点九B的MoE模型，激活参数只有零点六五B，单GPU就能跑，Apache 2.0许可，还开放每个训练阶段的checkpoint，对端侧和可复现研究很友好。
-但另一条主线是账本。华尔街日报报道，企业大规模推动AI采用之后，开始追问生产力回报到底在哪，AI落地进入算账期。金融时报则说，AI热潮推高电脑价格，创下纪录涨幅，算力与终端成本上行，会压缩开发者和中小团队的预算。还有微软Azure存储故障，波及云存储并导致航班取消，单一云依赖的风险再次敲响警钟。
-论文方面，RSI-Compass值得特别留意，它针对AI能否从自身研究经验中学习并加速自我改进，提出可扩展的评测框架，为AI自我改进从猜想走向实证提供度量基础。另外还有五百六十B的MoE医疗模型LingSante-3.1-flash、开源图像生成基座Qwen-Image-2.1，以及多Agent隐空间通信评测基准LatentCommBench。斯坦福一项研究也很有意思，用管理学理论设计Agent团队，难题解决率达到百分之七十八，独立Agent只有百分之三十五，但运行成本接近四Agent团队的三倍，协作收益显著，成本得权衡。
-开源项目里，Shannon是AI渗透测试工具，能把渗透测试左移到开发流程。llmfit一条命令就能找出本机可跑的模型。PraisonAI是可完全离线运行的Python Agent框架，适合强监管团队。还有一个开源权重模型的确定性BitTorrent Infohash规范，让模型分发可校验、可去中心化。
-最后两条热议。有研究估算，AI每十五天写出的文本量相当于整个公共互联网，讨论集中在数据污染和训练数据枯竭。另一条是AI Hulud恶意活动正在攻击AI Agent，开发者热议Agent权限边界和工具调用沙箱，Agent已经成为攻击面。
-今日观察。OpenAI一天之内同时抛出GPT-6.3 Astra和黎曼猜想证明，能力边界扩张的速度已经超过社区消化速度，数学家那句迷幻梦境，恰恰说明可解释性正成为新的瓶颈。另一条主线是账本，企业追问回报、电脑价格创纪录上涨、Azure故障连锁反应，基础设施与成本约束正在收紧。Agent侧信号密集，能力、协作与安全三条线同时推进。而真正值得盯的，是RSI-Compass这类自我改进评测框架，它决定了下一轮叙事的可信度。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-14.mp3" length="1902816" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-14.mp3</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:17</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>

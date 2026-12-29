@@ -36,6 +36,86 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2026-12-29">AI 每日简报 · 2026-12-29 周二</span>
+    <button class="cbtn" data-copy="t-2026-12-29">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2026-12-29.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2026-12-29.mp3" download="2026-12-29.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2026-12-29">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-29">AI 每日简报 · 2026-12-29 周二
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· Google 将于 2027 年 1 月起禁止 AI 智能体访问 Ad Manager：AI 智能体和自主浏览器需获得 Google 许可才能访问广告管理平台，Google Ads 已有类似限制，但官方称并非全面封禁。
+  来源：https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/
+· Anthropic 关闭 Claude Desktop 隐藏设备检测模块「Umber Finch」：用户发现该模块运行了 153 次系统查询并追踪键鼠活动，Anthropic 的 Addy Osmani 称其用于检测账号农场，不读取聊天内容。相关讨论在 HN 上迅速发酵，「Time to DeClaude」获得 1324 分。
+  来源：https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/ / https://news.ycombinator.com/item?id=51095831
+· Google DeepMind 为 Gemini 新模型 Carbon 与 Neon 增加防加密破解护栏：公司称 AI 正在提高对常用加密方法的攻击风险，NSA 与 CISA 已呼吁加速向量子抗性加密迁移。
+  来源：https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/
+· 特朗普拒签芯片出口管制法案但允许其自动成法：特朗普称《出口管制现代化法案》「方向错误」，会「严重损害对华关系」，并警告更严管制可能引发台海冲突；但他未宣布否决，法案仍可能在年底前生效。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act
+· Google 为 Gemini 数学能力设三条红线，触碰即拒答：继 Anthropic 之后，巨头集体收紧模型在特定数学/密码学方向上的输出。
+  来源：https://www.qbitai.com/2026/12/519945.html
+· openJiuwen JiuwenRouter 拿下模型路由双榜第一：在质量不降的前提下实现显著降本，成本节省率最高达 66.5%。
+  来源：https://www.qbitai.com/2026/12/519915.html
+· Harvard/Stanford/MIT 研究警告：AI 用户可能为智能体行为担责：AI 提供商可作为「shadow principals」在后台操控软件，而用户承担后果；审查的 88 个系统提示词中约 40% 含有可能与用户利益相悖的指令。
+  来源：https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/
+· DeepMind 研究：AI 尚未颠覆就业，是因为还不擅长「协作」：模型在单项任务上表现出色，但团队协作能力薄弱；研究者称之为「mosaic intelligence」，一旦 AI 学会协调，企业规模、就业与工资结构可能突变。
+  来源：https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/
+· TechCrunch：当 OpenAI 发布你的路线图——2027 年 AI 创始人的 5 条生存法则：随着 OpenAI 与 Anthropic 持续扩张到新市场，VC 与两位技术高管给出初创公司保持竞争力的经验。
+  来源：https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+· 亚马逊云科技推出 Assurance 服务：可跨账户与 AI 智能体自动生成审计证据。
+  来源：https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p
+· IEEE Spectrum：类脑计算 2027 年将进入消费市场：神经形态芯片有望率先落地于常驻本地、低功耗处理 AI 的小型设备，而非云端。
+  来源：https://spectrum.ieee.org/neuromorphic-gadgets
+
+📄 重要论文
+· Senior SWE-bench：模糊提示词是 AI 编码 Agent 的主要瓶颈：18 个领先模型面对简短指令时，最高分 Claude Fable 5 在正确性与代码质量双维度下仅得 34.6%；更精确的指令平均提升正确率 24.6 个百分点。
+  来源：https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/
+· MinervaE：开源多语言 MoE，20B 总参数 / 3B 激活：以两种枢纽语言（pivot languages）为核心训练的多语言混合专家模型，补齐开源生态以英语为中心的短板。
+  来源：https://huggingface.co/papers/2612.27322
+· Basil 1B：资源高效的推理扩散语言模型：1B 参数块扩散模型，预训练与微调约 89B tokens、单节点 1500 H200 GPU 小时，全流程约 2×10²¹ FLOPs，用于数学、代码与科学推理。
+  来源：https://huggingface.co/papers/2612.37545
+· Motion World Models：语言条件机器人控制：联合预测未来 RGB 帧、稠密像素运动与相对深度，将预训练图文转视频扩散模型改造为 Motion Dreamer。
+  来源：https://huggingface.co/papers/2612.41448
+· UniLatent：跨 13 种 2D/3D VAE 的潜空间对齐枢纽：O(N) 规范空间实现像素无关互操作，无需非锚点配对，折叠 per-codec LoRA 至单一冻结骨干。
+  来源：https://huggingface.co/papers/2612.40750
+· Angle-Scheduled Muon：用显式调度替代隐式步长衰减：观察到 Muon 正交化后权重范数持续增长而更新范数近乎恒定，导致恒定学习率下角步长隐性衰减，提出显式调度修正。
+  来源：https://huggingface.co/papers/2612.34357
+· NumericBridge：诊断并缓解 GPU 与 NPU 栈间的数值差异：开源框架，覆盖推理、监督微调等阶段，帮助复现与修复跨平台数值不一致。
+  来源：https://huggingface.co/papers/2612.41334
+· AF-JEV：边学新技能边保持「听觉」的音频模型：基于开源 Muse Spark Open，提出 Prosody-Contrast Replay（PCR）训练，解决加 adapter 无回放时模型停止聆听的问题。
+  来源：https://huggingface.co/papers/2612.38166
+
+🔧 开源项目
+· Decepticon：自主红队攻击 Agent：GitHub Trending 单日 +1,546 star，面向红队场景的自主攻击智能体。
+  来源：https://github.com/BitterSecurity/Decepticon
+· agent-wechat：开源微信客户端与 AI Agent 接口：支持桌面、CLI、API 与 AI Agent（OpenClaw），单日 +841 star。
+  来源：https://github.com/thisnick/agent-wechat
+· Stem Fission：音乐源分离新模型：Facebook Research 开源，Show HN 获得 71 分。
+  来源：https://github.com/facebookresearch/stem-fission
+· RedClaw：面向 AI Agent 的开源红队工具：用于对 Agent 系统进行安全测试与漏洞挖掘。
+  来源：https://github.com/1clawAI/redclaw
+· OWASP LLM v2.0 与 NIST AI 600-1 采购清单及 CLI：将两份标准转化为可执行的供应商采购核查清单与命令行工具。
+  来源：https://github.com/Aligned-Institute/owasp-llm-procurement-checklist
+
+🐦 AI 圈热议
+· Anthropic 信任危机持续发酵：HN 上「Time to DeClaude」冲到 1324 分、「Fraude – Anthropic Wall of Shame」431 分，用户正自发整理 Anthropic 的争议行为；同时 Claude Desktop 隐藏设备检测模块「Umber Finch」被逆向分析并公开检测脚本（742 分）。讨论焦点从单一功能争议升级为「桌面 AI 客户端的遥测与信任边界」。
+  来源：https://news.ycombinator.com/item?id=51095831
+· TLDR AI 聚合：Elon 泄露 Grok 细节、SSI 筹备发布、Opus 5.6 过度谨慎受批评：圈内讨论集中在 xAI 的 Grok 内部信息外泄、Ilya Sutskever 的 SSI 即将发布产品，以及 Opus 5.6 因安全护栏过严导致实用性下降的抱怨。
+  来源：https://tldr.tech/ai/2026-12-28
+
+💡 今日观察
+今天最清晰的信号是**信任与边界同时收紧**：Anthropic 因隐藏设备检测被 HN 用户大规模声讨，Google 则同时给 Gemini 加加密护栏、并宣布禁止 AI 智能体访问广告平台——模型能力在被主动限缩，而用户对遥测的容忍度在快速下降。另一条值得注意的线索是 Senior SWE-bench 的结果：编码 Agent 的实际表现受提示词质量影响远大于模型代际差异，这提醒 builder 把工程重心放在任务表达与上下文设计上。开源侧，Decepticon 与 RedClaw 这类红队 Agent 同日走热，与 Harvard/Stanford/MIT 关于 Agent 责任归属的警告形成呼应——Agent 越自主，安全与追责基础设施越是被动补课。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2026-12-28">AI 每日简报 · 2026-12-28 周一</span>
     <button class="cbtn" data-copy="t-2026-12-28">📋 复制标题</button>
   </div>
@@ -1180,78 +1260,6 @@ Google一天之内连发Gemini Titanium、Decision 2、Lyria 4和Gemini Live双�
 
 💡 今日观察
 同一天里，OpenAI 的 Skydive 与 Google 的 Gemini Agent 都把“AI 直接操作电脑”做成了默认能力，Agent 的竞争焦点从对话质量转向对操作系统的控制权。监管同步跟进：英国 CMA 强制 WhatsApp 开放第三方 Agent 接入，意味着平台不能再用封闭生态阻挡 Agent；Nvidia 连合规芯片都停供中国，算力与生态的双重分割正在成形。研究侧 Dragstrip、ArtRL、PreMortem 共同指向一个信号——Agent 评测与训练正在从“能不能做对”转向“做得多快、多省、多可靠”。开源社区则开始为 AI 生成代码划定边界，Haiku OS 的争议与 Fujifilm 的警告只是开始。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-14">AI 每日简报 · 2026-12-14 周一</span>
-    <button class="cbtn" data-copy="t-2026-12-14">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-14.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-14.mp3" download="2026-12-14.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-14">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-14">AI 每日简报 · 2026-12-14 周一
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· OpenAI 发布 12 篇数学手稿，含扩展黎曼猜想证明：MIT 数学家 Andrew Sutherland 称相关证明通过 Lean 验证，但数学教授 Abhishek Saha 形容其读来像&quot;超人 AI 的迷幻梦境&quot;。
-  来源：https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/
-· GPT-6.3 Astra 发布，主打原生音视频与持续思考：打通原生音视频、支持 24 小时持续思考，官方称成本优于 Fable 5.2；发布 48 小时内 3D 建模与动画能力引发广泛实测。
-  来源：https://www.qbitai.com/2026/12/516739.html / https://simonwillison.net/2026/Dec/13/astra-is-a-beast/
-· Anthropic 调查近 50 万 Claude 用户：最大诉求是 AI 安全：覆盖 180 国约 49 万用户，约 21.5 万人主动提及 AI 依赖问题，62% 表示已察觉自身或他人过度依赖 AI。
-  来源：https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/ / https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/
-· Nvidia Research 推出 Nanolize：AI Agent 重建臃肿代码库：用 Agent 重建开源项目，平均减少 45%–59% 代码量且保留完整功能；通过防火墙隔离写码 Agent 与测试设计 Agent，防止&quot;作弊&quot;。
-  来源：https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/
-· Google DeepMind 发布 AlphaFold Kinome：基于 AlphaFold 3 的模型，预测哪种丝氨酸/苏氨酸激酶磷酸化特定位点，在 AlphaFold Database 提供 6 个物种共 1.547 亿条预测。
-  来源：https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/
-· Aleph Alpha 开源 Bienenelfe-Mini：11.9B MoE，仅 0.65B 激活参数：英德双语 MoE 模型，单 GPU 可跑，Apache 2.0 许可，并开放每个训练阶段的 checkpoint。
-  来源：https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/
-· Google SynthID Detector 开始识别 C2PA 内容凭证：在原有水印检测基础上叠加 C2PA 元数据识别，可标记更多 AI 生成或编辑的媒体并追溯制作方式。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
-· 企业已让员工用上 AI，却开始追问回报在哪：WSJ 报道称企业大规模推动 AI 采用后，正面临生产力回报难以量化的困境。
-  来源：https://www.wsj.com/tech/ai/ai-adoption-workplace-productivity-15390dbb
-· AI 热潮推高电脑价格创纪录上涨：FT 报道称 AI 需求带动硬件价格出现历史性涨幅。
-  来源：https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06
-· 微软 Azure 故障波及云存储并导致航班取消：Azure 存储服务中断，影响下游业务包括航班调度。
-  来源：https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a
-
-📄 重要论文
-· RSI-Compass：评估自主研究与递归自我改进的框架：针对 AI 能否从自身研究经验中学习并加速自我改进这一核心开放问题，提出可扩展的评测框架，填补现有评测盲区。
-  来源：https://huggingface.co/papers/2612.18769
-· LingSante-3.1-flash：560B MoE 医疗模型：总参 560B、每 token 激活 25B 的开源 MoE，多阶段训练强化医学推理与专业判断，同时保留通用能力。
-  来源：https://huggingface.co/papers/2612.16318
-· Qwen-Image-2.1：通用、快速、强的开源图像生成基座：统一文生图、单图与多图编辑，主打开源社区缺失的通用高性能基座。
-  来源：https://huggingface.co/papers/2612.18943
-· LatentCommBench：多 Agent 隐空间通信的系统评测：指出既有研究报告的准确率与加速收益难以解释，因缺乏统一基线、成本核算与消息内容因果归因。
-  来源：https://huggingface.co/papers/2612.03355
-· 斯坦福：用管理学理论设计 AI Agent 团队：围绕组织研究原则设计的 Agent 系统在难题集上解决率 78%，独立 Agent 仅 35%，但运行成本约为四 Agent 团队的近三倍。
-  来源：https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/
-
-🔧 开源项目
-· Shannon：AI 渗透测试工具：分析源码、识别攻击向量并执行真实漏洞利用，在生产前证明漏洞存在。
-  来源：https://github.com/KeygraphHQ/shannon
-· llmfit：一条命令找出本机可跑的模型：覆盖数百个模型与供应商，按硬件条件匹配可运行模型。
-  来源：https://github.com/AlexsJones/llmfit
-· PraisonAI：可完全离线运行的开源 Python Agent 框架：面向强监管团队与本地化需求，支持私有 AI Agent 离线部署。
-  来源：https://github.com/MervinPraison/PraisonAI
-· Kronos：金融市场&quot;语言&quot;基础模型：面向金融时序与市场语言建模的基础模型开源。
-  来源：https://github.com/shiyu-coder/Kronos
-· 开源权重模型的确定性 BitTorrent Infohash 规范：为开放权重模型分发设计确定性 infohash 打包规范，HN 讨论热烈。
-  来源：https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md
-
-🐦 AI 圈热议
-· &quot;AI 每 15 天写出相当于整个公共互联网的文本&quot;引发 HN 大讨论：sid.ai 的研究估算 LLM 输出总量与人类文本的对比，407 分、259 条评论，讨论集中在数据污染、训练数据枯竭与内容价值稀释。
-  来源：https://www.sid.ai/research/llm-output-vs-human-text
-· &quot;AI Hulud&quot;恶意活动正在攻击 AI Agent：安全团队披露针对 AI Agent 的活跃恶意活动正在扩散，HN 98 分、64 条评论，开发者热议 Agent 权限边界与工具调用沙箱。
-  来源：https://www.air.security/blog-posts/ai-hulud
-
-💡 今日观察
-OpenAI 一天之内同时抛出 GPT-6.3 Astra 与黎曼猜想证明，能力边界扩张的速度已经超过社区消化速度——数学家说&quot;像超人的迷幻梦境&quot;，恰恰点出可解释性正成为新的瓶颈。另一条主线是账本：企业追问 AI 回报、电脑价格创纪录上涨、Azure 故障连锁反应，说明基础设施与成本约束正在收紧。Agent 侧信号密集：Nanolize 用 Agent 瘦身代码、斯坦福用管理学组织 Agent 团队、AI Hulud 攻击 Agent，能力、协作与安全三条线同时推进。真正值得盯的是 RSI-Compass 这类&quot;自我改进&quot;评测框架，它决定了下一轮叙事的可信度。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

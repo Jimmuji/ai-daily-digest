@@ -15,6 +15,29 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2026-12-30 周三</title>
+      <description>各位早上好，今天是 12 月 30 号，欢迎收听今天的 AI 每日播报。今天的看点很集中，一句话概括就是信任和安全同时收紧，而技术侧冒出一个挺反直觉的结论。咱们一条条聊。
+先说最抓眼球的两件事，都跟边界有关。Anthropic 这边，Claude Desktop 里藏了一个叫 Umber Finch 的模块，在用户完全不知情的情况下对设备做了 153 次原生系统查询。Anthropic 已经把这个模块移除、数据删掉，也公开道歉了，说影响不到百分之十的个人账户，还承诺加强内部审查。同一天，谷歌那边也不太平，有攻击者利用一名员工的凭证，在 12 月 24 号到 25 号闯进了测试环境，把 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型的代码给偷走了。谷歌说没发现用户数据被访问，也呼吁业界联合防御。你看，一个是客户端遥测踩了红线，一个是前沿模型资产成了高价值目标，测试环境的权限隔离真的不能再马虎。
+平台接口这边也在收紧。Google 更新了 Workspace 开发者文档，明确限制用 Claude Code 或者 Codex 这类脚本化、代理式的方式去调 Gmail 的 API。也就是说，拿 coding agent 自动跑邮箱的流水线，现在有被封禁的风险，得改走官方集成。再加上前面那两件事，客户端、模型资产、平台接口，三个层面同时划出了新边界。
+商业层面，OpenAI 据 FT 报道，已经开始要求员工把营收放在用户增长之上，Greg Brockman 在推动算力使用效率，目标是 2027 年上半年 IPO。不过多数投资人对 1.25 万亿美元这个估值目标还是有保留。这意味着接下来 API 的定价和配额策略可能会更紧，开发者最好早点准备多供应商方案。产品上，OpenAI 的 Codex Cloud 现在支持在浏览器里实时预览 iOS 应用了，ChatGPT 的 Plus、Pro、Business 用户不用 Xcode 就能开发和测试 iPhone、iPad 应用，不过暂时不支持 Android 和 Apple Watch，安装还是得靠 Mac。
+另外几条值得留意。Meta 的 AI 负责人 Alexandr Wang 在闭门活动上的录音被纽约时报拿到了，他私下说人类太蠢，还预测 AI 会超越人类，形成人类不工作的后 AI 社会，这跟大厂公开的叙事落差挺大。小鹏的何小鹏说，人形机器人业务三到四年内利润可能超过汽车。Sony 被指已经用 PlayStation 的个人数据训练 AI 好几个月，隐私政策更新通知 12 月 26 号才发出来。还有全球金融系统正在遭遇 AI 攻击潮，有企业被盗划数百万元，Cisco 和 OpenAI 决定把防御也交给 AI。
+再来看研究侧。微软有个实验挺有意思，叫 SMAT，他们把 AI 编码团队里固定的主管去掉了，让任意一个 agent 发现缺口就自己招募队友。结果用 GPT-6.2 Sol 测试，平均通过百分之七十三的用例，固定团队只有百分之六十四，成本还低了百分之四十以上。多 agent 编排的默认范式，可能真得重写。数学那边，GitHub 上出现了一份 1800 万行代码、近 100 GB 数据的证明，涉及 Langlands 纲领的部分命题，外界猜测作者是 Anthropic 的数学家 Levent Alpöge。还有一项针对中国开源权重模型的生产可用性对比，把 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3、MiniMax M3、Qwen3.8 27B 和五个美国模型放在同一个沙箱里，做了两万八千多次密封 agent 会话测试，选型决策第一次有了横向证据。此外还有超长上下文投机解码的 LEND、开源实时全双工语音模型 LLaDA3.0-Live、低延迟电脑操作 agent SpeedCUA，以及从 checkpoint 反推真实奖励信号的 RL 研究，都值得翻一翻。
+开源社区今天的热度也有点转向。mattpocock 公开了自己的 skills 集合，单日涨了一千一百多 star；pbakaus 的 impeccable 给 coding agent 提供了一套设计词汇表，用来拦截 AI slop；RAG 引擎 ragflow 演进成了 agent</description>
+      <itunes:summary>各位早上好，今天是 12 月 30 号，欢迎收听今天的 AI 每日播报。今天的看点很集中，一句话概括就是信任和安全同时收紧，而技术侧冒出一个挺反直觉的结论。咱们一条条聊。
+先说最抓眼球的两件事，都跟边界有关。Anthropic 这边，Claude Desktop 里藏了一个叫 Umber Finch 的模块，在用户完全不知情的情况下对设备做了 153 次原生系统查询。Anthropic 已经把这个模块移除、数据删掉，也公开道歉了，说影响不到百分之十的个人账户，还承诺加强内部审查。同一天，谷歌那边也不太平，有攻击者利用一名员工的凭证，在 12 月 24 号到 25 号闯进了测试环境，把 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个模型的代码给偷走了。谷歌说没发现用户数据被访问，也呼吁业界联合防御。你看，一个是客户端遥测踩了红线，一个是前沿模型资产成了高价值目标，测试环境的权限隔离真的不能再马虎。
+平台接口这边也在收紧。Google 更新了 Workspace 开发者文档，明确限制用 Claude Code 或者 Codex 这类脚本化、代理式的方式去调 Gmail 的 API。也就是说，拿 coding agent 自动跑邮箱的流水线，现在有被封禁的风险，得改走官方集成。再加上前面那两件事，客户端、模型资产、平台接口，三个层面同时划出了新边界。
+商业层面，OpenAI 据 FT 报道，已经开始要求员工把营收放在用户增长之上，Greg Brockman 在推动算力使用效率，目标是 2027 年上半年 IPO。不过多数投资人对 1.25 万亿美元这个估值目标还是有保留。这意味着接下来 API 的定价和配额策略可能会更紧，开发者最好早点准备多供应商方案。产品上，OpenAI 的 Codex Cloud 现在支持在浏览器里实时预览 iOS 应用了，ChatGPT 的 Plus、Pro、Business 用户不用 Xcode 就能开发和测试 iPhone、iPad 应用，不过暂时不支持 Android 和 Apple Watch，安装还是得靠 Mac。
+另外几条值得留意。Meta 的 AI 负责人 Alexandr Wang 在闭门活动上的录音被纽约时报拿到了，他私下说人类太蠢，还预测 AI 会超越人类，形成人类不工作的后 AI 社会，这跟大厂公开的叙事落差挺大。小鹏的何小鹏说，人形机器人业务三到四年内利润可能超过汽车。Sony 被指已经用 PlayStation 的个人数据训练 AI 好几个月，隐私政策更新通知 12 月 26 号才发出来。还有全球金融系统正在遭遇 AI 攻击潮，有企业被盗划数百万元，Cisco 和 OpenAI 决定把防御也交给 AI。
+再来看研究侧。微软有个实验挺有意思，叫 SMAT，他们把 AI 编码团队里固定的主管去掉了，让任意一个 agent 发现缺口就自己招募队友。结果用 GPT-6.2 Sol 测试，平均通过百分之七十三的用例，固定团队只有百分之六十四，成本还低了百分之四十以上。多 agent 编排的默认范式，可能真得重写。数学那边，GitHub 上出现了一份 1800 万行代码、近 100 GB 数据的证明，涉及 Langlands 纲领的部分命题，外界猜测作者是 Anthropic 的数学家 Levent Alpöge。还有一项针对中国开源权重模型的生产可用性对比，把 DeepSeek V4.1 Flash、GLM-5.3、Kimi K3、MiniMax M3、Qwen3.8 27B 和五个美国模型放在同一个沙箱里，做了两万八千多次密封 agent 会话测试，选型决策第一次有了横向证据。此外还有超长上下文投机解码的 LEND、开源实时全双工语音模型 LLaDA3.0-Live、低延迟电脑操作 agent SpeedCUA，以及从 checkpoint 反推真实奖励信号的 RL 研究，都值得翻一翻。
+开源社区今天的热度也有点转向。mattpocock 公开了自己的 skills 集合，单日涨了一千一百多 star；pbakaus 的 impeccable 给 coding agent 提供了一套设计词汇表，用来拦截 AI slop；RAG 引擎 ragflow 演进成了 agent</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-30.mp3" length="2225808" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-30.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0800</pubDate>
+      <itunes:duration>06:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2026-12-29 周二</title>
       <description>各位听众早上好，今天是 2026 年 12 月 29 日，欢迎收听今天的 AI 每日播报。今天的关键词是信任和边界，一边是 Anthropic 因为隐藏的设备检测模块被用户大规模质疑，另一边是 Google 同时收紧 Gemini 的安全护栏、还宣布要禁止 AI 智能体访问广告平台。咱们一条条来聊。
 先说最热的那件事。Anthropic 的 Claude Desktop 里被发现藏着一个叫 Umber Finch 的设备检测模块，用户逆向分析后发现它跑了 153 次系统查询，还在追踪键盘鼠标活动。Anthropic 的 Addy Osmani 出来解释说这是用来检测账号农场的，不读取聊天内容。但 Hacker News 上讨论直接炸了，Time to DeClaude 这个话题冲到 1324 分，还有人自发整理 Anthropic 的争议行为清单，另外有用户把隐藏检测脚本公开了出来。讨论焦点已经从单个功能争议，升级成桌面端 AI 客户端到底该采集多少数据的信任问题。
@@ -327,31 +350,6 @@ OpenAI 这边动作也不少。他们发布了面向漏洞研究和二进制逆�
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-16.mp3</guid>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>05:52</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-15 周二</title>
-      <description>各位听众早上好，今天是 2026 年 12 月 15 日，欢迎收听今天的 AI 每日播报。今天最值得关注的，是电脑操控 Agent 这条赛道突然热闹起来，OpenAI 和 Google 同一天放出大招，再加上英国监管出手、Nvidia 对华断供，信息量相当密集，我们一条条来聊。
-先说 OpenAI。他们发布了 Skydive 模式，ChatGPT 的 Mac 桌面应用现在不再一张张分析截图了，而是直接看屏幕的实时视频流，你可以用语音或者文字下指令，背后是 GPT-6.1 Terra 在驱动，能点应用、填表单。效果提升非常明显，在 OSWorld 2.1 的任务里，完成时间从大约十一分钟压缩到了两分钟左右。同一天，OpenAI 还把 ChatGPT 那个独立的 Work Agent 模式并回了普通对话，复杂任务会自动切到更高推理档位，ChatGPT 和 Codex 也开始共享 token 额度。
-Google 这边也没闲着，推出了 Gemini Agent 和 Gemini 4 Live。Gemini 变成了一个可以持续对话线程的自主助手，能连上 Google 的各种应用，在后台干活，每天早上还会主动跟你汇报。首发在美国、加拿大、澳大利亚和韩国四个国家，Gemini 4 Live 则面向全球七十多种语言上线。可以说，聊天机器人正在变成常驻的自主 Agent，入口之争又升级了。
-监管方面，英国 CMA 下令 Meta 在调查期间必须允许竞争性的 AI Agent 接入 WhatsApp，起因是 Meta 之前封禁了 Instinct。这个信号很明确，即时通讯平台不能再用封闭生态挡住第三方 Agent。另一边，Nvidia 暂停向中国出货四款本来符合美国出口规则的 AI 芯片，合规芯片也断供，中国的算力供给和国产替代压力又大了一层。
-企业市场也有不少动作。Perplexity 以三百五十亿美元估值完成融资，Nvidia 参投，企业级 AI 转型是估值抬升的主要动力。Claude Enterprise 上线了自动模型路由，能在 Haiku、Sonnet、Opus 之间为每次对话自动选模型，帮企业自动分层控成本。Claude 还支持在 iOS 和 Android 上生成自定义小组件，输入文字提示就能生成设备上的迷你应用，不用走应用商店。巴西数字银行 Nubank 则开放了 MCP 服务器，让第三方 Agent 接入它的金融服务，这是金融级 MCP 的一个落地样本。
-研究和开源这边，Anthropic 公布了智能体规模化的定量研究，基于八个月内部数据，覆盖四万三千个同时运行的 Agent，既讲收益也讲代价，是首份内部数据参照。论文里，Dragstrip 用加速比来评测编码 Agent 的 GPU 优化能力，ArtRL 通过在线改写任务突破 Agentic RL 的平台期，PreMortem 则试图在执行前预测 Agent 代码改动的收益。开源社区今天也很有意思，heygen 的 hyperframes 一天涨了三千多 star，是个能写 HTML 渲染 MP4 的开源 AI 视频编辑器；另外像 superpowers、skills 这类 Agent 技能框架和技能库关注度也很高。
-最后提两条热议。Fujifilm 发出警告，说用户用 AI 编码工具改相机固件可能损坏设备，同期 Haiku OS 社区因为禁止 AI 贡献导致董事会成员辞职，开源社区对 AI 生成代码的边界之争正在升温。《华盛顿邮报》的社论则主张开放权重模型是制衡市场领导者的力量，和 Nvidia 断供、平台封禁第三方 Agent 这些事形成了呼应。
-今日观察：同一天里，OpenAI 的 Skydive 和 Google 的 Gemini Agent 都把 AI 直接操作电脑做成了默认能力，Agent 的竞争焦点正从对话质量转向对操作系统的控制权。监管同步跟进，平台不能再靠封闭生态阻挡 Agent；Nvidia 连合规芯片都停供，算力和生态的双重分割正在成形。研究侧则共同指向一个信号，Agent 的评测和训练正在从能不能做对，转向做得多快、多省、多可靠。而开源社区开始为 AI 生成代码划定边界，这可能只是个开始。好，今天的播报就到这里，我们明天见。</description>
-      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 15 日，欢迎收听今天的 AI 每日播报。今天最值得关注的，是电脑操控 Agent 这条赛道突然热闹起来，OpenAI 和 Google 同一天放出大招，再加上英国监管出手、Nvidia 对华断供，信息量相当密集，我们一条条来聊。
-先说 OpenAI。他们发布了 Skydive 模式，ChatGPT 的 Mac 桌面应用现在不再一张张分析截图了，而是直接看屏幕的实时视频流，你可以用语音或者文字下指令，背后是 GPT-6.1 Terra 在驱动，能点应用、填表单。效果提升非常明显，在 OSWorld 2.1 的任务里，完成时间从大约十一分钟压缩到了两分钟左右。同一天，OpenAI 还把 ChatGPT 那个独立的 Work Agent 模式并回了普通对话，复杂任务会自动切到更高推理档位，ChatGPT 和 Codex 也开始共享 token 额度。
-Google 这边也没闲着，推出了 Gemini Agent 和 Gemini 4 Live。Gemini 变成了一个可以持续对话线程的自主助手，能连上 Google 的各种应用，在后台干活，每天早上还会主动跟你汇报。首发在美国、加拿大、澳大利亚和韩国四个国家，Gemini 4 Live 则面向全球七十多种语言上线。可以说，聊天机器人正在变成常驻的自主 Agent，入口之争又升级了。
-监管方面，英国 CMA 下令 Meta 在调查期间必须允许竞争性的 AI Agent 接入 WhatsApp，起因是 Meta 之前封禁了 Instinct。这个信号很明确，即时通讯平台不能再用封闭生态挡住第三方 Agent。另一边，Nvidia 暂停向中国出货四款本来符合美国出口规则的 AI 芯片，合规芯片也断供，中国的算力供给和国产替代压力又大了一层。
-企业市场也有不少动作。Perplexity 以三百五十亿美元估值完成融资，Nvidia 参投，企业级 AI 转型是估值抬升的主要动力。Claude Enterprise 上线了自动模型路由，能在 Haiku、Sonnet、Opus 之间为每次对话自动选模型，帮企业自动分层控成本。Claude 还支持在 iOS 和 Android 上生成自定义小组件，输入文字提示就能生成设备上的迷你应用，不用走应用商店。巴西数字银行 Nubank 则开放了 MCP 服务器，让第三方 Agent 接入它的金融服务，这是金融级 MCP 的一个落地样本。
-研究和开源这边，Anthropic 公布了智能体规模化的定量研究，基于八个月内部数据，覆盖四万三千个同时运行的 Agent，既讲收益也讲代价，是首份内部数据参照。论文里，Dragstrip 用加速比来评测编码 Agent 的 GPU 优化能力，ArtRL 通过在线改写任务突破 Agentic RL 的平台期，PreMortem 则试图在执行前预测 Agent 代码改动的收益。开源社区今天也很有意思，heygen 的 hyperframes 一天涨了三千多 star，是个能写 HTML 渲染 MP4 的开源 AI 视频编辑器；另外像 superpowers、skills 这类 Agent 技能框架和技能库关注度也很高。
-最后提两条热议。Fujifilm 发出警告，说用户用 AI 编码工具改相机固件可能损坏设备，同期 Haiku OS 社区因为禁止 AI 贡献导致董事会成员辞职，开源社区对 AI 生成代码的边界之争正在升温。《华盛顿邮报》的社论则主张开放权重模型是制衡市场领导者的力量，和 Nvidia 断供、平台封禁第三方 Agent 这些事形成了呼应。
-今日观察：同一天里，OpenAI 的 Skydive 和 Google 的 Gemini Agent 都把 AI 直接操作电脑做成了默认能力，Agent 的竞争焦点正从对话质量转向对操作系统的控制权。监管同步跟进，平台不能再靠封闭生态阻挡 Agent；Nvidia 连合规芯片都停供，算力和生态的双重分割正在成形。研究侧则共同指向一个信号，Agent 的评测和训练正在从能不能做对，转向做得多快、多省、多可靠。而开源社区开始为 AI 生成代码划定边界，这可能只是个开始。好，今天的播报就到这里，我们明天见。</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-15.mp3" length="1693728" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-15.mp3</guid>
-      <pubDate>Tue, 15 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>04:42</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>

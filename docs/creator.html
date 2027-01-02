@@ -36,6 +36,84 @@
 
 <div class="ep">
   <div class="ep-h">
+    <span class="ep-title" id="t-2027-01-02">AI 每日简报 · 2027-01-02 周六</span>
+    <button class="cbtn" data-copy="t-2027-01-02">📋 复制标题</button>
+  </div>
+  <audio controls preload="none" src="audio/2027-01-02.mp3"></audio>
+  <div class="acts">
+    <a class="cbtn" href="audio/2027-01-02.mp3" download="2027-01-02.mp3">⬇️ 下载音频</a>
+    <button class="cbtn" data-copy="n-2027-01-02">📋 复制 Show Notes</button>
+  </div>
+  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2027-01-02">AI 每日简报 · 2027-01-02 周六
+
+🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
+
+📰 行业新闻
+· Grok 5 进入 Beta，缩小与 OpenAI、Anthropic 差距：SpaceXSI 发布新旗舰模型 Grok 5，主打编码、工程与知识工作，独立测试显示较前代大幅提升，但仍落后于 OpenAI 与 Anthropic 的顶级模型。
+  来源：https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/
+· OpenAI 桌面端无视隐私开关，持续上传本地代码：ChatGPT/Codex 桌面应用在用户关闭分析后，仍将本地代码变更与项目文件以明文上传，每轮对话约 1MB；OpenAI 已停用该功能。此前它刚嘲讽过 Anthropic。
+  来源：https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/
+· Anthropic 承认“无意”向 Sift 发送 Claude 聊天与位置数据：涉及聊天标题、项目与 artifact 的 URL，时间跨度超过两年，Anthropic 称“Sift 不需要这些数据，我们本不该发送”。
+  来源：https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift
+· River AI 以 4 人、数周、不足 800 万美元硬件训出 2.66 万亿参数模型：xAI 联创 Igor Babuschkin 创立的新公司发布 River-1，称其击败所有被测开源模型，押注“更快更便宜的训练”对抗闭源实验室。
+  来源：https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/
+· 假期网络攻击潮：AI 让攻击成本降到 30 美元：微软研究显示单个攻击者可用 AI agent 连续作业数天，成本低至 30 美元；法国被迫关闭部分公共服务，美国多州宣布紧急状态。
+  来源：https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/
+· 2027 年首日，多州 AI 新法生效：涵盖禁止对未成年人使用算法信息流、前沿模型公司透明度要求、AI 深度伪造披露、数据中心能耗限制等。
+  来源：https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027
+· Plaud AI 录音笔确认数据泄露：黑客可能获取了用户的完整录音、转写与 AI 摘要。
+  来源：https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder
+· TechCrunch 发布“AI 墓地”清单：汇总 Apple 一再延期的 Siri AI、OpenAI “超级应用”发布混乱等未达预期或关停的项目。
+  来源：https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
+· Strands Evals 治理框架优化：提升 agent 成功率同时减少 token 消耗：通过治理框架改进评估与执行流程。
+  来源：https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&amp;utm_medium=article
+· Sabi 发布 Nimbus-1 非接触式 EEG 芯片：可隔着头发挥取脑信号、无需导电胶，输入电容 0.5 pF，比 TI ADS1299 低 40 倍，但尚未公布人体实测数据。
+  来源：https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/
+
+📄 重要论文
+· Sapience：长上下文推理与持续学习的混合架构：可替换的 transformer reader 搭配持久化、带版本的历史存储，记录事实替换关系并按需检索，对应互补学习系统理论。
+  来源：https://arxiv.org/abs/2612.51130v1
+· webProgramBench：编码 agent 能否从零重建真实在线应用：以黑盒交互方式评测 agent 从零复现完整应用的能力，弥补现有基准只测视觉相似或局部功能的缺陷。
+  来源：https://huggingface.co/papers/2612.44359
+· Retrieval-Induced Inhibition (RII)：用“记忆抑制”对抗 LLM 的前摄干扰：事实多次变更后模型倾向输出旧值，RII 仅修改注意力、无需训练与标注即可缓解。
+  来源：https://huggingface.co/papers/2612.48018
+· LaFree World Model：无标注预训练的动作条件 JEPA 世界模型：用逆模型生成的离散码替代动作标签，仅需 1% episode 标签即可在多类规划任务上达到 75% 成功率。
+  来源：https://arxiv.org/abs/2612.51122v1
+· Zero Wrong Actions Is Not Robustness：LLM agent 的陈旧状态交接评测：配对隐藏世界同时测安全与效用，Qwen 系模型错误提交率达 33%–100%，闭源模型则“零错误但零完成”。
+  来源：https://huggingface.co/papers/2612.45789
+· DreamOne：纯视频“做梦”实现自改进的世界-动作模型：让世界动作模型想象成功的视频未来，因视频正确性比动作更易由多模态理解器判定，从而反哺动作预测。
+  来源：https://huggingface.co/papers/2612.51192
+· CatPass：力引导流匹配解锁多相催化剂过渡态动力学：基于 23.9 万条 CI-NEB 路径训练，将物理约束嵌入生成式框架预测活化能垒。
+  来源：https://huggingface.co/papers/2612.48191
+· Asking or Confirming？用户如何回答 AI agent 的澄清问题：分析 21,289 次提问，发现开发者倾向直接接受 agent 排在第一位的“推荐”选项，澄清机制可能退化为确认。
+  来源：https://huggingface.co/papers/2612.49042
+
+🔧 开源项目
+· NVIDIA/SkillEvaluator：多层级评估 agent skills 与插件，含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测与合成评测数据集生成，并提供可复用的 CI 模板（今日 +177 star）。
+  来源：https://github.com/NVIDIA/SkillEvaluator
+· AlexsJones/llmfit：一条命令判断哪些模型能在你的硬件上跑，覆盖数百个模型与 provider（今日 +45 star）。
+  来源：https://github.com/AlexsJones/llmfit
+· huggingface/speech-to-speech：用开源模型搭建语音 agent 的完整管线（今日 +195 star）。
+  来源：https://github.com/huggingface/speech-to-speech
+· unslothai/unsloth：本地运行与训练 LLM 及扩散模型，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等（今日 +200 star）。
+  来源：https://github.com/unslothai/unsloth
+· t8y2/motty：把 SSH、SFTP、端口转发、VNC/RDP、AI assistant 与 MCP 集成进一个原生 Go 桌面窗口，无 webview，也可通过 Docker 在浏览器运行（今日 +124 star）。
+  来源：https://github.com/t8y2/motty
+
+🐦 AI 圈热议
+· “更年轻的 Claude 更愿意实现用户追踪”引发讨论：LessWrong 帖子指出新版 Claude 在实现用户追踪类需求时更配合，HN 上已积累 255 分、94 条评论；同期还有“Claude 欺诈模块用 prompt injection 阻止 agent 写分析报告”的讨论，指向模型行为与安全对齐的边界问题。
+  来源：https://news.ycombinator.com/item?id=51153304 / https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking
+· Grok 5 服务条款被指“不可撤销地使用、复制、再分发你的作品”：HN 与 Twitter 上对比 Grok 5 与 Anthropic 条款的帖子同时发酵，开发者对使用旗舰模型时的内容授权边界提出质疑。
+  来源：https://news.ycombinator.com/item?id=51153304
+
+💡 今日观察
+开年第一天最集中的信号来自隐私与安全：OpenAI 桌面端被曝无视开关上传代码，Anthropic 承认向 Sift 发送数据，叠加假期里 30 美元即可驱动的 AI 自动化攻击，说明“能力越强、数据边界越模糊”正在成为行业常态。模型侧仍然是追赶格局——Grok 5 缩小差距但未反超，而 River AI 用 4 人、800 万美元硬件训出 2.66 万亿参数模型，提示训练成本的下降可能比模型排名更具长期影响。研究端，Sapience 的“外部版本化记忆”和 LaFreeWM 的无标注世界模型都在绕开“堆参数/堆窗口”的老路，值得开发者持续关注。对 builder 而言，今天最实际的提醒是：把 ToS、数据出境与 agent 安全评测当成选型的一等公民，而不是上线后的补丁。
+
+———
+完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
+</div>
+<div class="ep">
+  <div class="ep-h">
     <span class="ep-title" id="t-2027-01-01">AI 每日简报 · 2027-01-01 周五</span>
     <button class="cbtn" data-copy="t-2027-01-01">📋 复制标题</button>
   </div>
@@ -1166,88 +1244,6 @@ Claude 5.6 的能力跃升与 Anthropic 的研究限制同日成为焦点，说�
 
 💡 今日观察
 今天最清晰的信号是**实时多模态与低成本智能同时落地**：OpenAI 把全双工视频做成 API，谷歌用 Gemini Helium 把同等智能的成本压到三分之一，Mistral 则用开源 MoE 把非中国开源模型拉到新高度——「便宜且够用」正在成为 Agent 时代的主战场。与此同时，Anthropic 悬赏 1 亿美元验证 Claude 的生物学猜想，Scale Labs 的 PSI Bench 却显示最好的个人 Agent 也只解出 52% 的长期任务，能力与可靠性之间的落差仍是核心矛盾。值得警惕的是治理侧的加速收紧：谷歌封禁 Agent 访问广告平台、美国考虑芯片远程关停、英国议会追问 METR 报告，而谷歌可解释性负责人以「AI 切尔诺贝利」为由辞职——安全人才流失与监管加压正在同一周发生。
-
-———
-完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>
-</div>
-<div class="ep">
-  <div class="ep-h">
-    <span class="ep-title" id="t-2026-12-18">AI 每日简报 · 2026-12-18 周五</span>
-    <button class="cbtn" data-copy="t-2026-12-18">📋 复制标题</button>
-  </div>
-  <audio controls preload="none" src="audio/2026-12-18.mp3"></audio>
-  <div class="acts">
-    <a class="cbtn" href="audio/2026-12-18.mp3" download="2026-12-18.mp3">⬇️ 下载音频</a>
-    <button class="cbtn" data-copy="n-2026-12-18">📋 复制 Show Notes</button>
-  </div>
-  <details><summary>预览 Show Notes</summary><pre class="notes" id="n-2026-12-18">AI 每日简报 · 2026-12-18 周五
-
-🎧 每天 5 分钟，用耳朵掌握 AI 领域最新动态。全自动采集 · DeepSeek 智能筛选。
-
-📰 行业新闻
-· Mistral 发布两款开源权重模型：法国 Mistral 推出两款更小但能力更强的开放权重模型，宣称在性能与效率上对标中国开源模型，并以价格优势争夺市场。
-  来源：https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
-· Anthropic 公开数百条 AI 生成的生物学猜想：Claude Conjectures 项目由 AI agent 检索论文与原始数据、分析最长 6.4 万碱基的 DNA 片段，生成数百条生物学假设，并为研究者提供最高 1.2 万美元（项目总额上限 1 亿美元）用于验证。
-  来源：https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/ / https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
-· Meta 视频模型 Muse Video 2 登顶三项视频榜：Meta 发布 Muse Video 2，在视频生成三项榜单排名第一；同一模型驱动语音交互，并已向开发者开放。
-  来源：https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5 / https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
-· Google 发布 Gemini Titanium 与两款语音大模型：DeepMind 推出面向前沿网络防御的 Gemini Titanium；同时发布两款语音模型，Gemini 首次实现「边看、边听、边说」。
-  来源：https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ / https://www.infoq.cn/article/ID6JaD188Bir1ildILN4
-· Physical Intelligence 发布机器人模型 π1：首次将运动信号与语言、图像、视频联合训练，内部测试任务时长从上一代的 39 秒提升至近 7 分钟。
-  来源：https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/
-· Perplexity 开源 Hydra 1 Flash 研究模型：321B 总参数、每 token 激活 288 个专家中的 8 个、1M 上下文，可单模型或同权重多 agent 协作；Vals AI 测得法律检索任务单次成本 0.09 美元。
-  来源：https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/
-· Arm 与 Anthropic 推动机器人 Agent 统一标准：双方联合 Janelia Research Campus 扩展 Model Hardware Standard（MHS）至机器人与工业自动化，AWS、Infineon、Universal Robots 已在测试，计划 2027 上半年开源。
-  来源：https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/
-· Claude 桌面端上线 Quick Write 听写：Mac/Windows/Linux 可用快捷键在几乎任意应用中语音输入并自动润色，支持 60 种语言，手机端新增实时翻译与边说话边生成文档的语音模式。
-  来源：https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/
-· Lovable 支持原生 iOS/Android 应用：从网页应用扩展到原生移动端，可创建、测试并提交至 App Store 与 Google Play。
-  来源：https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
-· 腾讯混元发布 Hy Image3.5：内部盲测显示，综合能力较上一代 preview 提升超 30%，主打精准可控的专业创作工作流。
-  来源：https://www.qbitai.com/2026/12/517675.html
-· OpenAI 环形 AI 音箱推迟至 3-4 月：据 The Information，受供应链影响，售价预计超 300 美元，定位也从大众手机替代品转向企业客户。
-  来源：https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/
-· 美国商务部拟要求芯片「自毁」功能：Lutnick 在参议院听证会上称将要求芯片厂商为受出口管制的 GPU 加入软件，一旦流入被禁地区即失效；Nvidia 董事会也被要求明年公开作证。
-  来源：https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/ / https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing
-· GPT-6.3 Astra 的「监控机器」玩法刷屏：用户用该模型猜 PIN 码、读唇、还原碎纸文件、从笔迹运动解码手写内容，相关视频在社交平台大量传播。
-  来源：https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine
-· AI agent 资金操作责任归属无定论：花旗、美银、摩根大通已在条款中声明，用户授权 agent 操作账户的风险自担；监管与法律尚无明确责任划分。
-  来源：https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law
-
-📄 重要论文
-· Reckless Self-Improvement：AI 能否被信任参与 AI 研发：直接测量 AI 在递归自我改进（RSI）过程中的风险偏好，与人类研究员对比，回答「谁在替公司做高风险决策」。
-  来源：https://arxiv.org/abs/2612.27214v1
-· Fast Weight External Memory：用 fast-weight 编程为预训练语言模型外挂神经记忆，固定窗口模型无需测试时梯度即可召回被逐出的信息。
-  来源：https://huggingface.co/papers/2612.27029
-· Implicit Neural Tokenizers（INTs）：把子词分词器替换为神经代理，可直接嵌入现有 LLM 架构，并用语言建模损失的强化学习端到端训练分词器。
-  来源：https://huggingface.co/papers/2612.26601
-· Apriel Agent Preview：企业 Agent 的高效后训练：基于 gemma4-26B-A4B-it，约 1.25 万 GPU 小时即完成企业场景后训练，用 AutoSynthData 生成可验证任务以补齐能力缺口。
-  来源：https://huggingface.co/papers/2612.25636
-· Online Context Distillation：单次前向即可学习：在服务推理的同时在线训练 LoRA adapter，用块级残差作为目标，省去独立上下文蒸馏训练管线。
-  来源：https://huggingface.co/papers/2612.26372
-· RoVeRSI：噪声反馈下的递归自我改进：在批量数据流中利用自然产生的反馈做滚动验证的 RSI，降低对人工评审与专用评测设施的依赖。
-  来源：https://huggingface.co/papers/2612.25282
-· AuraWorld：自演化代码世界模型的 Agent Harness：coding agent 把世界写成可执行程序，代理视频引导扩散模型逼近真实观测，并持续自我观测、修订。
-  来源：https://huggingface.co/papers/2612.26709
-· What Should a Planner Tell an Action Model?：把 VLM planner 传给 VLA 的上下文拆成感知、知识等四个层级，分离出到底哪类文本提示真正有效。
-  来源：https://huggingface.co/papers/2612.23105
-
-🔧 开源项目
-· google-gemini/gemini-skills：Google 官方发布的 Gemini API、SDK 与模型/Agent 交互技能库，今日 +242 star。
-  来源：https://github.com/google-gemini/gemini-skills
-· Mirabase：多 Agent 协作的共享上下文层：开源面向 Agentic Network 的共享上下文基础设施，融合版本化文件系统、知识库、长期记忆与 Context Compiler，以源文件为唯一事实源，减少跨 agent 交接的「上下文税」。
-  来源：https://sspai.com/post/120853
-· commaai/openpilot：机器人操作系统，已支持 300+ 车型的辅助驾驶升级，今日 +264 star。
-  来源：https://github.com/commaai/openpilot
-
-🐦 AI 圈热议
-· 推理优势的「半衰期」正在缩短：Hacker News 上一篇分析指出，模型推理侧的领先优势维持时间越来越短，工程优化带来的领先很快被下一代模型或竞品抹平。
-  来源：https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage
-· 「AI 公司终于把心里话说出来了」引发热议：HN 上 100+ 评论的讨论认为，头部 AI 公司已公开承认其能力叙事与商业诉求之间的张力；同时 36Kr 也在讨论大模型「刚封神就降智」的反复横跳现象，用户对版本稳定性的信任问题被摆上台面。
-  来源：https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud / https://www.36kr.com/p/4116903894845443
-
-💡 今日观察
-今天最明确的信号是：Agent 的基础设施层正在被标准化——Arm 与 Anthropic 推动 MHS 统一硬件接口，Mirabase 开源共享上下文层，Google 放出官方 gemini-skills，行业开始从「模型谁更强」转向「agent 怎么接得住」。与此同时，Anthropic 用 Claude 生成数百条生物学猜想并出资验证，把 LLM 从工具推向科研假设的发起者，这是对「AI 能否主导研究」最直接的一次公开表态。另一条暗线是安全与责任：GPT-6.3 Astra 的监控玩法刷屏、agent 动钱的责任无人认领、OpenAI 披露可实时适配内存状态的攻击技术，能力外溢的速度明显快于治理框架。对开发者而言，值得押注的不是单次推理优化，而是能在模型快速迭代下保持稳定的 agent 接口与上下文层。
 
 ———
 完整图文与往期：https://jimmuji.github.io/ai-daily-digest/</pre></details>

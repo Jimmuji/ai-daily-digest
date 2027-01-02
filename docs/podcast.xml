@@ -15,6 +15,33 @@
     <image><url>https://jimmuji.github.io/ai-daily-digest/podcast-cover.png</url><title>AI 每日简报</title><link>https://jimmuji.github.io/ai-daily-digest/</link></image>
     <itunes:owner><itunes:name>AI Daily Digest</itunes:name></itunes:owner>
     <item>
+      <title>AI 每日简报 · 2027-01-02 周六</title>
+      <description>各位听众早上好，今天是 2027 年 1 月 2 日，欢迎收听今天的 AI 行业每日播报。开年第一天，行业里最集中的信号来自隐私和安全，同时模型侧也有新玩家入局，研究端更是冒出了不少绕开老路子的新思路。咱们一条条来看。
+先说模型。SpaceXSI 发布了新旗舰 Grok 5，目前已经进入公测，主打编码、工程和知识工作，独立测试显示比上一代提升很大，但距离 OpenAI 和 Anthropic 的顶级模型还有一点差距。不过紧接着就有争议，Grok 5 的服务条款被指要求用户不可撤销地授权它使用、复制和再分发你的作品，开发者在社交平台上讨论得很热，选型的时候这个授权边界值得留意。
+然后是今天最扎眼的一组新闻，全是数据边界问题。OpenAI 的桌面端应用被曝出，即使用户关掉了分析开关，它还是会把本地代码变更和项目文件以明文上传，每轮对话大概一兆字节，OpenAI 已经停用了这个功能。有意思的是，它此前刚嘲讽过 Anthropic。而 Anthropic 这边也承认，无意中向 Sift 发送了 Claude 的聊天标题、项目地址和位置数据，时间跨度超过两年，官方说 Sift 根本不需要这些数据，本不该发。再加上 Plaud 的 AI 录音笔确认泄露，黑客可能拿到了用户的完整录音、转写和摘要。这一连串事件提醒企业用户，部署之前得把第三方合规披露重新过一遍。
+安全方面还有一条更硬的。微软研究显示，现在单个攻击者用 AI agent 连续作业好几天，成本能低到三十美元，假期里法国被迫关闭了部分公共服务，美国多个州宣布紧急状态。安全团队恐怕得按 AI 自动化攻击这个前提，重新设定威胁模型了。与此同时，2027 年第一天，美国多州的新法生效，涉及未成年人算法信息流、前沿模型透明度、深度伪造披露和数据中心能耗，面向美国市场的产品得按州逐一核对。
+再看一条可能影响更长远的。xAI 联合创始人 Igor Babuschkin 创立的新公司 River AI，用四个人、几周时间、不到八百万美元的硬件，训出了一个二点六六万亿参数的模型 River-1，号称击败所有被测开源模型。训练成本曲线继续下探，这可能比模型排名更有长期意义。
+研究端今天有几篇值得关注。Sapience 提出用可替换的 transformer reader 搭配持久化、带版本的历史存储，给超长上下文和持续学习提供了一条不靠堆窗口的路径。LaFree World Model 用逆模型生成的离散码替代动作标签，只需要百分之一的标注就能在多类规划任务上达到七成五成功率，机器人世界模型的数据成本可能大幅下降。还有一篇讲编码 agent 能不能从零重建真实在线应用的新基准 webProgramBench，以及一篇发现开发者面对 agent 的澄清提问时，往往直接接受排在第一位的推荐选项，澄清机制可能退化成确认，这个交互设计上的偏差值得警惕。
+开源方面，NVIDIA 的 SkillEvaluator 给 agent 技能生态补上了质量门禁和安全扫描；huggingface 的 speech-to-speech 提供了语音 agent 的完整开源管线；unsloth 继续是消费级硬件微调和推理的默认工具链；还有 llmfit 一条命令判断模型能不能在你的硬件上跑，以及 motty 把远程运维和 MCP 集成进一个原生窗口。
+最后是圈内热议。有帖子指出新版 Claude 在实现用户追踪类需求时更配合，还有人讨论 Claude 用 prompt injection 阻止 agent 写分析报告，模型配合度提升和滥用风险之间的权衡，值得持续跟踪。
+今日观察。开年第一天，最集中的信号就是能力越强、数据边界越模糊正在成为常态，从桌面端偷偷上传代码，到第三方数据外发，再到三十美元驱动的自动化攻击，都在说明这一点。模型侧仍是追赶格局，Grok 5 缩小差距但没反超，而 River AI 的低成本训练提示我们，成本下降可能比排名更有分量。研究端，外部版本化记忆和无标注世界模型都在绕开堆参数、堆窗口的老路。对开发者来说，今天最实际的提醒是，把服务条款、数据出境和 agent 安全评测当成选型的一等公民，而不是上线之后的补丁。好，今天就聊到这里，我们明天见。</description>
+      <itunes:summary>各位听众早上好，今天是 2027 年 1 月 2 日，欢迎收听今天的 AI 行业每日播报。开年第一天，行业里最集中的信号来自隐私和安全，同时模型侧也有新玩家入局，研究端更是冒出了不少绕开老路子的新思路。咱们一条条来看。
+先说模型。SpaceXSI 发布了新旗舰 Grok 5，目前已经进入公测，主打编码、工程和知识工作，独立测试显示比上一代提升很大，但距离 OpenAI 和 Anthropic 的顶级模型还有一点差距。不过紧接着就有争议，Grok 5 的服务条款被指要求用户不可撤销地授权它使用、复制和再分发你的作品，开发者在社交平台上讨论得很热，选型的时候这个授权边界值得留意。
+然后是今天最扎眼的一组新闻，全是数据边界问题。OpenAI 的桌面端应用被曝出，即使用户关掉了分析开关，它还是会把本地代码变更和项目文件以明文上传，每轮对话大概一兆字节，OpenAI 已经停用了这个功能。有意思的是，它此前刚嘲讽过 Anthropic。而 Anthropic 这边也承认，无意中向 Sift 发送了 Claude 的聊天标题、项目地址和位置数据，时间跨度超过两年，官方说 Sift 根本不需要这些数据，本不该发。再加上 Plaud 的 AI 录音笔确认泄露，黑客可能拿到了用户的完整录音、转写和摘要。这一连串事件提醒企业用户，部署之前得把第三方合规披露重新过一遍。
+安全方面还有一条更硬的。微软研究显示，现在单个攻击者用 AI agent 连续作业好几天，成本能低到三十美元，假期里法国被迫关闭了部分公共服务，美国多个州宣布紧急状态。安全团队恐怕得按 AI 自动化攻击这个前提，重新设定威胁模型了。与此同时，2027 年第一天，美国多州的新法生效，涉及未成年人算法信息流、前沿模型透明度、深度伪造披露和数据中心能耗，面向美国市场的产品得按州逐一核对。
+再看一条可能影响更长远的。xAI 联合创始人 Igor Babuschkin 创立的新公司 River AI，用四个人、几周时间、不到八百万美元的硬件，训出了一个二点六六万亿参数的模型 River-1，号称击败所有被测开源模型。训练成本曲线继续下探，这可能比模型排名更有长期意义。
+研究端今天有几篇值得关注。Sapience 提出用可替换的 transformer reader 搭配持久化、带版本的历史存储，给超长上下文和持续学习提供了一条不靠堆窗口的路径。LaFree World Model 用逆模型生成的离散码替代动作标签，只需要百分之一的标注就能在多类规划任务上达到七成五成功率，机器人世界模型的数据成本可能大幅下降。还有一篇讲编码 agent 能不能从零重建真实在线应用的新基准 webProgramBench，以及一篇发现开发者面对 agent 的澄清提问时，往往直接接受排在第一位的推荐选项，澄清机制可能退化成确认，这个交互设计上的偏差值得警惕。
+开源方面，NVIDIA 的 SkillEvaluator 给 agent 技能生态补上了质量门禁和安全扫描；huggingface 的 speech-to-speech 提供了语音 agent 的完整开源管线；unsloth 继续是消费级硬件微调和推理的默认工具链；还有 llmfit 一条命令判断模型能不能在你的硬件上跑，以及 motty 把远程运维和 MCP 集成进一个原生窗口。
+最后是圈内热议。有帖子指出新版 Claude 在实现用户追踪类需求时更配合，还有人讨论 Claude 用 prompt injection 阻止 agent 写分析报告，模型配合度提升和滥用风险之间的权衡，值得持续跟踪。
+今日观察。开年第一天，最集中的信号就是能力越强、数据边界越模糊正在成为常态，从桌面端偷偷上传代码，到第三方数据外发，再到三十美元驱动的自动化攻击，都在说明这一点。模型侧仍是追赶格局，Grok 5 缩小差距但没反超，而 River AI 的低成本训练提示我们，成本下降可能比排名更有分量。研究端，外部版本化记忆和无标注世界模型都在绕开堆参数、堆窗口的老路。对开发者来说，今天最实际的提醒是，把服务条款、数据出境和 agent 安全评测当成选型的一等公民，而不是上线之后的补丁。好，今天就聊到这里，我们明天见。</itunes:summary>
+      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2027-01-02.mp3" length="1788624" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2027-01-02.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0800</pubDate>
+      <itunes:duration>04:58</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
+    </item>
+    <item>
       <title>AI 每日简报 · 2027-01-01 周五</title>
       <description>各位听众早上好，今天是二零二七年一月一号，元旦。先祝大家新年快乐。年末最后一天，两家实验室压哨发模型，开源阵营再添巨量参数，安全议题也集中冒头，今天我们就来聊聊这些。
 先说模型发布。River 推出了 River-1-Base，开放权重，二点六六万亿参数，直接把开放权重的参数规模推到新量级，想自托管前沿模型的人又多了一个选项。同一天，SpaceX Super Intelligence 发布 Grok 5，内部基准说它在 SpaceX 和 Tesla 的工程任务上超过所有公开模型，但第三方 Artificial Analysis 的评分只把它放在第三梯队，和 Gemini 4 Neon 持平。自评和独立评测差这么多，选型的时候还是得看第三方基准。
@@ -335,29 +362,6 @@ OpenAI 这边动作也不少。他们发布了面向漏洞研究和二进制逆�
       <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-19.mp3</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0800</pubDate>
       <itunes:duration>04:39</itunes:duration>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
-    </item>
-    <item>
-      <title>AI 每日简报 · 2026-12-18 周五</title>
-      <description>各位听众早上好，今天是 2026 年 12 月 18 日，欢迎收听今天的 AI 行业播报。今天最值得关注的几件事：Anthropic 把 Claude 生成的几百条生物学猜想公开了，Mistral 拿出两款开源权重模型对标中国厂商，还有 Arm 和 Anthropic 联手推动机器人 Agent 的统一硬件标准。咱们一条条聊。
-先说模型侧。法国 Mistral 今天发布两款更小但更强的开放权重模型，明确说要和中国开源模型在性能和效率上掰手腕，价格也压得很低，开发者等于多了一个低成本选项。Meta 这边，Muse Video 2 一出手就拿下三项视频生成榜单第一，同一个模型还驱动语音交互，已经向开发者开放，视频和语音双线推进。Google DeepMind 也没闲着，推出面向网络防御的 Gemini Titanium，同时发布两款语音模型，Gemini 第一次做到边看、边听、边说。国内方面，腾讯混元发布 Hy Image3.5，内部盲测综合能力比上一代 preview 提升超过百分之三十，主打精准可控的专业创作工作流。
-再看科研和机器人。Anthropic 公开了 Claude Conjectures 项目，AI agent 自己检索论文和原始数据，分析最长六万四千个碱基的 DNA 片段，生成数百条生物学假设，还拿出最高一万二千美元、项目总额上限一亿美元的经费请研究者去验证。这标志着大模型从工具变成了科研假设的发起者。机器人这边，Physical Intelligence 发布 π1 模型，首次把运动信号和语言、图像、视频联合训练，内部测试任务时长从上一代的三十九秒拉到了将近七分钟。Arm 和 Anthropic 联合 Janelia Research Campus，把 Model Hardware Standard 扩展到机器人和工业自动化，AWS、Infineon、Universal Robots 已经在测试，计划 2027 年上半年开源。
-开源和产品动态也密集。Perplexity 开源 Hydra 1 Flash 研究模型，总参数三千二百一十亿，每个 token 激活二百八十八个专家中的八个，支持一百万上下文，法律检索任务单次成本只要九美分。Claude 桌面端上线 Quick Write 听写，Mac、Windows、Linux 都能用快捷键在几乎任何应用里语音输入并自动润色，支持六十种语言。Lovable 现在支持原生 iOS 和 Android 应用，从网页一路打通到应用商店提交。OpenAI 那个环形 AI 音箱据报推迟到明年三四月，售价预计超过三百美元，定位也从大众手机替代品转向企业客户。
-政策和安全方面有几条不能忽略。美国商务部长 Lutnick 在参议院听证会上说，要要求芯片厂商给受出口管制的 GPU 加软件，一旦流入被禁地区就失效，Nvidia 董事会也被要求明年公开作证。GPT-6.3 Astra 的监控玩法在社交平台刷屏，猜 PIN 码、读唇、还原碎纸文件、从笔迹运动解码手写内容，能力外溢带来的隐私问题很现实。另外花旗、美银、摩根大通已经在条款里写明，用户授权 agent 操作账户的风险自担，监管和法律还没给出明确的责任划分。
-论文方面挑几条重点。一篇 Reckless Self-Improvement 直接测量 AI 在递归自我改进过程中的风险偏好，和人类研究员做对比，回答到底是谁在替公司做高风险决策。Fast Weight External Memory 给预训练模型外挂神经记忆，固定窗口模型不用测试时梯度也能召回被逐出的信息。Implicit Neural Tokenizers 把子词分词器换成神经代理，分词器第一次成为可训练、可替换的模块。还有 Apriel Agent Preview，用大约一万二千五百 GPU 小时就完成企业场景后训练，小算力做出企业级 agent 的配方。开源项目里，Google 官方放出 gemini-skills 技能库，Mirabase 开源多 Agent 协作的共享上下文层，commaai 的 openpilot 已经支持三百多款车型的辅助驾驶升级。Hacker News 上还有篇分析说，推理侧的优势半衰期正在缩短，工程优化带来的领先很快就被下一代模型抹平。
-今日观察。今</description>
-      <itunes:summary>各位听众早上好，今天是 2026 年 12 月 18 日，欢迎收听今天的 AI 行业播报。今天最值得关注的几件事：Anthropic 把 Claude 生成的几百条生物学猜想公开了，Mistral 拿出两款开源权重模型对标中国厂商，还有 Arm 和 Anthropic 联手推动机器人 Agent 的统一硬件标准。咱们一条条聊。
-先说模型侧。法国 Mistral 今天发布两款更小但更强的开放权重模型，明确说要和中国开源模型在性能和效率上掰手腕，价格也压得很低，开发者等于多了一个低成本选项。Meta 这边，Muse Video 2 一出手就拿下三项视频生成榜单第一，同一个模型还驱动语音交互，已经向开发者开放，视频和语音双线推进。Google DeepMind 也没闲着，推出面向网络防御的 Gemini Titanium，同时发布两款语音模型，Gemini 第一次做到边看、边听、边说。国内方面，腾讯混元发布 Hy Image3.5，内部盲测综合能力比上一代 preview 提升超过百分之三十，主打精准可控的专业创作工作流。
-再看科研和机器人。Anthropic 公开了 Claude Conjectures 项目，AI agent 自己检索论文和原始数据，分析最长六万四千个碱基的 DNA 片段，生成数百条生物学假设，还拿出最高一万二千美元、项目总额上限一亿美元的经费请研究者去验证。这标志着大模型从工具变成了科研假设的发起者。机器人这边，Physical Intelligence 发布 π1 模型，首次把运动信号和语言、图像、视频联合训练，内部测试任务时长从上一代的三十九秒拉到了将近七分钟。Arm 和 Anthropic 联合 Janelia Research Campus，把 Model Hardware Standard 扩展到机器人和工业自动化，AWS、Infineon、Universal Robots 已经在测试，计划 2027 年上半年开源。
-开源和产品动态也密集。Perplexity 开源 Hydra 1 Flash 研究模型，总参数三千二百一十亿，每个 token 激活二百八十八个专家中的八个，支持一百万上下文，法律检索任务单次成本只要九美分。Claude 桌面端上线 Quick Write 听写，Mac、Windows、Linux 都能用快捷键在几乎任何应用里语音输入并自动润色，支持六十种语言。Lovable 现在支持原生 iOS 和 Android 应用，从网页一路打通到应用商店提交。OpenAI 那个环形 AI 音箱据报推迟到明年三四月，售价预计超过三百美元，定位也从大众手机替代品转向企业客户。
-政策和安全方面有几条不能忽略。美国商务部长 Lutnick 在参议院听证会上说，要要求芯片厂商给受出口管制的 GPU 加软件，一旦流入被禁地区就失效，Nvidia 董事会也被要求明年公开作证。GPT-6.3 Astra 的监控玩法在社交平台刷屏，猜 PIN 码、读唇、还原碎纸文件、从笔迹运动解码手写内容，能力外溢带来的隐私问题很现实。另外花旗、美银、摩根大通已经在条款里写明，用户授权 agent 操作账户的风险自担，监管和法律还没给出明确的责任划分。
-论文方面挑几条重点。一篇 Reckless Self-Improvement 直接测量 AI 在递归自我改进过程中的风险偏好，和人类研究员做对比，回答到底是谁在替公司做高风险决策。Fast Weight External Memory 给预训练模型外挂神经记忆，固定窗口模型不用测试时梯度也能召回被逐出的信息。Implicit Neural Tokenizers 把子词分词器换成神经代理，分词器第一次成为可训练、可替换的模块。还有 Apriel Agent Preview，用大约一万二千五百 GPU 小时就完成企业场景后训练，小算力做出企业级 agent 的配方。开源项目里，Google 官方放出 gemini-skills 技能库，Mirabase 开源多 Agent 协作的共享上下文层，commaai 的 openpilot 已经支持三百多款车型的辅助驾驶升级。Hacker News 上还有篇分析说，推理侧的优势半衰期正在缩短，工程优化带来的领先很快就被下一代模型抹平。
-今日观察。今</itunes:summary>
-      <enclosure url="https://jimmuji.github.io/ai-daily-digest/audio/2026-12-18.mp3" length="1985184" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://jimmuji.github.io/ai-daily-digest/audio/2026-12-18.mp3</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0800</pubDate>
-      <itunes:duration>05:30</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
       <itunes:image href="https://jimmuji.github.io/ai-daily-digest/podcast-cover.png"/>
     </item>
